@@ -25,6 +25,16 @@ SYSTEM = """你是老挝语（万象标准语）教学专家，为中文母语�
 
 
 def ask(batch, bank):
+  for attempt in range(3):
+    try:
+        return _ask(batch, bank)
+    except Exception as e:
+        err = e
+  print("batch failed", err, file=sys.stderr)
+  return {}, {}
+
+
+def _ask(batch, bank):
     words = "\n".join(f"{w['id']}\t{w['lao']}\t{w['zh']}" for w in batch)
     user = f"词库（可用词）：{bank}\n\n请为以下单词各写一个例句（id\t老挝文\t中文）：\n{words}"
     body = json.dumps({
@@ -45,16 +55,19 @@ def ask(batch, bank):
 
 def main():
     items = json.loads((ROOT / "data" / "words.json").read_text())["items"]
-    bank = "、".join(f"{w['lao']}({w['zh']})" for w in items)
+    # Core vocabulary only (keeps the shared, cache-friendly prompt prefix small).
+    bank = "、".join(f"{w['lao']}({w['zh']})" for w in items if w.get("tier", 1) == 1)
     todo = [w for w in items if "ex" not in w]
     batches = [todo[i:i + BATCH] for i in range(0, len(todo), BATCH)]
     OUT.mkdir(parents=True, exist_ok=True)
     out, usage = {}, {"prompt_tokens": 0, "completion_tokens": 0}
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(6) as ex:
         for got, u in ex.map(lambda b: ask(b, bank), batches):
             out.update(got)
             for k in usage:
                 usage[k] += u.get(k, 0)
+    prev = json.loads((OUT / "examples_raw.json").read_text()) if (OUT / "examples_raw.json").exists() else {}
+    out = {**prev, **out}
     (OUT / "examples_raw.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(f"{len(out)}/{len(todo)} sentences", "usage", usage, file=sys.stderr)
 

@@ -46,7 +46,7 @@ async def main():
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
-    todo = [(p, t) for p, t in jobs() if args.force or not p.exists()]
+    todo = [(p, t) for p, t in jobs() if args.force or not p.exists() or p.stat().st_size == 0]
     print(f"{len(todo)} files to generate with {args.voice}")
     sem = asyncio.Semaphore(6)
 

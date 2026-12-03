@@ -8,9 +8,10 @@ import { resultView } from "./letters.js";
 const W = (id) => content.wordById[id];
 // Scene picture (falls back to the emoji if the image is missing or fails to load).
 const pic = (w, cls) => w.image
-  ? `<img class="${cls}" src="${w.image}" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${w.emoji}</span>'">`
+  ? `<img class="${cls}" src="${w.image}" alt="" loading="lazy" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${w.emoji}</span>'">`
   : `<span class="emo">${w.emoji}</span>`;
-const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪", num: "🔢", body: "🖐️", color: "🎨", time: "⏰", place: "📍" };
+const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪", num: "🔢", body: "🖐️", color: "🎨", time: "⏰", place: "📍",
+  pron: "❓", clothes: "👕", trans: "🚌", work: "💼", feel: "💗", society: "🏛️", tech: "💻", sport: "⚽", adv: "🔗" };
 
 /* ---------- 例句：词与词之间留空，词库里的词可点读 ---------- */
 let idByLao;

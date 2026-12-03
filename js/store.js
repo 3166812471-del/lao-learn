@@ -154,7 +154,9 @@ export function newWordsLeftToday() {
   return Math.max(0, state.settings.dailyNew - today().newWords);
 }
 export function unseenWords() {
-  return content.words.items.filter((w) => !state.cards[key("w", w.id)]).map((w) => w.id);
+  // Most useful words first: tier 1 (core) → 2 → 3, keeping file order within a tier.
+  return content.words.items.filter((w) => !state.cards[key("w", w.id)])
+    .sort((a, b) => (a.tier || 1) - (b.tier || 1)).map((w) => w.id);
 }
 
 /* ---------- Backup ---------- */
