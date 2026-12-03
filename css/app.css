@@ -309,6 +309,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-
 .opt .t1 { font-size: 17px; font-weight: 800; }
 .opt .t2 { font-size: 12px; color: var(--ink-3); font-weight: 700; }
 .opt .emo { font-size: 46px; line-height: 1.1; }
+.opt .pic { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; display: block; -webkit-user-drag: none; }
+.opt.dim .pic { filter: grayscale(.6); }
 .opt.right { border-color: var(--ok); background: var(--ok-bg); box-shadow: 0 4px 0 var(--ok); animation: pop 420ms var(--ease-spring); }
 .opt.wrong { border-color: var(--bad); background: var(--bad-bg); box-shadow: 0 4px 0 var(--bad); animation: shake 420ms; }
 .opt.dim { opacity: .4; }
@@ -335,6 +337,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-
 .sheet.ok .s-title { color: var(--ok); } .sheet.bad .s-title { color: var(--bad); }
 .sheet .s-body { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
 .sheet .s-glyph { font-family: var(--f-lao); font-size: 56px; line-height: 1.2; min-width: 64px; text-align: center; }
+.sheet .s-pic { width: 72px; height: 72px; border-radius: 14px; object-fit: cover; flex: none; }
 .sheet .s-text { font-size: 14px; color: var(--ink-2); }
 .sheet .s-text b { color: var(--ink); font-size: 16px; }
 .scrim { position: fixed; inset: 0; z-index: 39; background: rgba(0,0,0,.0); pointer-events: none; transition: background var(--t-med); }
@@ -427,6 +430,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-
   animation: viewIn 300ms var(--ease-out) both;
 }
 .row:active { transform: scale(.985); }
+.row .row-pic { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; flex: none; }
 .row .g1 { font-family: var(--f-lao); font-size: 34px; line-height: 1.2; min-width: 52px; text-align: center; color: var(--g, var(--ink)); }
 .row .w1 { font-family: var(--f-lao-ui); font-size: 22px; font-weight: 700; }
 .row .meta { flex: 1; min-width: 0; }

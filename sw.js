@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION whenever app files change. */
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "icons/icon.svg",
   "css/tokens.css", "css/app.css",
@@ -23,8 +23,8 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET") return;
-  // Audio + fonts: cache on first use, then serve offline forever.
-  if (url.pathname.includes("/audio/") || url.host.includes("fonts.g")) {
+  // Audio, pictures + fonts: cache on first use, then serve offline forever.
+  if (url.pathname.includes("/audio/") || url.pathname.includes("/images/") || url.host.includes("fonts.g")) {
     e.respondWith(
       caches.open("media").then(async (c) => {
         const hit = await c.match(e.request);

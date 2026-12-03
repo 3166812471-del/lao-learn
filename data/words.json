@@ -1,75 +1,4874 @@
 {
-  "version": 1,
-  "categories": [
-    { "id": "greet",  "title": "问候" },
-    { "id": "food",   "title": "吃喝" },
-    { "id": "animal", "title": "动物" },
-    { "id": "life",   "title": "生活" },
-    { "id": "nature", "title": "自然" },
-    { "id": "adj",    "title": "形容" },
-    { "id": "verb",   "title": "动作" },
-    { "id": "family", "title": "家人" }
-  ],
-  "items": [
-    { "id": "w001", "lao": "ສະບາຍດີ", "roman": "sa-baai-dii", "zh": "你好", "emoji": "👋", "cat": "greet", "syllables": [["ສະ","sa"],["ບາຍ","baai"],["ດີ","dii"]] },
-    { "id": "w002", "lao": "ຂອບໃຈ", "roman": "khop-jai", "zh": "谢谢", "emoji": "🙏", "cat": "greet", "syllables": [["ຂອບ","khop"],["ໃຈ","jai"]] },
-    { "id": "w003", "lao": "ລາກ່ອນ", "roman": "laa-kon", "zh": "再见", "emoji": "🫡", "cat": "greet", "syllables": [["ລາ","laa"],["ກ່ອນ","kon"]] },
-    { "id": "w004", "lao": "ຂໍໂທດ", "roman": "khor-thot", "zh": "对不起", "emoji": "🙇", "cat": "greet", "syllables": [["ຂໍ","khor"],["ໂທດ","thot"]] },
-    { "id": "w005", "lao": "ແມ່ນ", "roman": "maen", "zh": "是", "emoji": "✅", "cat": "greet", "syllables": [["ແມ່ນ","maen"]] },
-    { "id": "w006", "lao": "ບໍ່", "roman": "bor", "zh": "不", "emoji": "❌", "cat": "greet", "syllables": [["ບໍ່","bor"]] },
-
-    { "id": "w010", "lao": "ນ້ຳ", "roman": "nam", "zh": "水", "emoji": "💧", "cat": "food", "syllables": [["ນ້ຳ","nam"]] },
-    { "id": "w011", "lao": "ເຂົ້າ", "roman": "khao", "zh": "米饭", "emoji": "🍚", "cat": "food", "syllables": [["ເຂົ້າ","khao"]] },
-    { "id": "w012", "lao": "ເຂົ້າໜຽວ", "roman": "khao-niao", "zh": "糯米饭", "emoji": "🍙", "cat": "food", "syllables": [["ເຂົ້າ","khao"],["ໜຽວ","niao"]] },
-    { "id": "w013", "lao": "ເຝີ", "roman": "foe", "zh": "米粉（汤粉）", "emoji": "🍜", "cat": "food", "syllables": [["ເຝີ","foe"]] },
-    { "id": "w014", "lao": "ກາເຟ", "roman": "kaa-fee", "zh": "咖啡", "emoji": "☕", "cat": "food", "syllables": [["ກາ","kaa"],["ເຟ","fee"]] },
-    { "id": "w015", "lao": "ເບຍ", "roman": "bia", "zh": "啤酒", "emoji": "🍺", "cat": "food", "syllables": [["ເບຍ","bia"]] },
-    { "id": "w016", "lao": "ໝາກໄມ້", "roman": "maak-mai", "zh": "水果", "emoji": "🍎", "cat": "food", "syllables": [["ໝາກ","maak"],["ໄມ້","mai"]] },
-    { "id": "w017", "lao": "ໄຂ່", "roman": "khai", "zh": "鸡蛋", "emoji": "🥚", "cat": "food", "syllables": [["ໄຂ່","khai"]] },
-
-    { "id": "w020", "lao": "ໝາ", "roman": "maa", "zh": "狗", "emoji": "🐕", "cat": "animal", "syllables": [["ໝາ","maa"]] },
-    { "id": "w021", "lao": "ແມວ", "roman": "maew", "zh": "猫", "emoji": "🐈", "cat": "animal", "syllables": [["ແມວ","maew"]] },
-    { "id": "w022", "lao": "ໄກ່", "roman": "kai", "zh": "鸡", "emoji": "🐔", "cat": "animal", "syllables": [["ໄກ່","kai"]] },
-    { "id": "w023", "lao": "ປາ", "roman": "paa", "zh": "鱼", "emoji": "🐟", "cat": "animal", "syllables": [["ປາ","paa"]] },
-    { "id": "w024", "lao": "ຊ້າງ", "roman": "saang", "zh": "大象", "emoji": "🐘", "cat": "animal", "syllables": [["ຊ້າງ","saang"]] },
-    { "id": "w025", "lao": "ນົກ", "roman": "nok", "zh": "鸟", "emoji": "🐦", "cat": "animal", "syllables": [["ນົກ","nok"]] },
-
-    { "id": "w030", "lao": "ເຮືອນ", "roman": "huean", "zh": "房子 / 家", "emoji": "🏠", "cat": "life", "syllables": [["ເຮືອນ","huean"]] },
-    { "id": "w031", "lao": "ລົດ", "roman": "lot", "zh": "车", "emoji": "🚗", "cat": "life", "syllables": [["ລົດ","lot"]] },
-    { "id": "w032", "lao": "ເງິນ", "roman": "ngoen", "zh": "钱", "emoji": "💰", "cat": "life", "syllables": [["ເງິນ","ngoen"]] },
-    { "id": "w033", "lao": "ຕະຫຼາດ", "roman": "ta-laat", "zh": "市场", "emoji": "🏪", "cat": "life", "syllables": [["ຕະ","ta"],["ຫຼາດ","laat"]] },
-    { "id": "w034", "lao": "ໂຮງຮຽນ", "roman": "hoong-hian", "zh": "学校", "emoji": "🏫", "cat": "life", "syllables": [["ໂຮງ","hoong"],["ຮຽນ","hian"]] },
-    { "id": "w035", "lao": "ໂຮງໝໍ", "roman": "hoong-mor", "zh": "医院", "emoji": "🏥", "cat": "life", "syllables": [["ໂຮງ","hoong"],["ໝໍ","mor"]] },
-    { "id": "w036", "lao": "ປຶ້ມ", "roman": "puem", "zh": "书", "emoji": "📖", "cat": "life", "syllables": [["ປຶ້ມ","puem"]] },
-    { "id": "w037", "lao": "ໂທລະສັບ", "roman": "thoo-la-sap", "zh": "电话 / 手机", "emoji": "📱", "cat": "life", "syllables": [["ໂທ","thoo"],["ລະ","la"],["ສັບ","sap"]] },
-    { "id": "w038", "lao": "ມື້ນີ້", "roman": "mue-nii", "zh": "今天", "emoji": "📅", "cat": "life", "syllables": [["ມື້","mue"],["ນີ້","nii"]] },
-
-    { "id": "w040", "lao": "ຕາເວັນ", "roman": "taa-wen", "zh": "太阳", "emoji": "☀️", "cat": "nature", "syllables": [["ຕາ","taa"],["ເວັນ","wen"]] },
-    { "id": "w041", "lao": "ເດືອນ", "roman": "duean", "zh": "月亮 / 月份", "emoji": "🌙", "cat": "nature", "syllables": [["ເດືອນ","duean"]] },
-    { "id": "w042", "lao": "ຝົນ", "roman": "fon", "zh": "雨", "emoji": "🌧️", "cat": "nature", "syllables": [["ຝົນ","fon"]] },
-    { "id": "w043", "lao": "ດອກໄມ້", "roman": "dok-mai", "zh": "花", "emoji": "🌺", "cat": "nature", "syllables": [["ດອກ","dok"],["ໄມ້","mai"]] },
-    { "id": "w044", "lao": "ຕົ້ນໄມ້", "roman": "ton-mai", "zh": "树", "emoji": "🌳", "cat": "nature", "syllables": [["ຕົ້ນ","ton"],["ໄມ້","mai"]] },
-    { "id": "w045", "lao": "ແມ່ນ້ຳ", "roman": "mae-nam", "zh": "河", "emoji": "🏞️", "cat": "nature", "syllables": [["ແມ່","mae"],["ນ້ຳ","nam"]] },
-    { "id": "w046", "lao": "ພູ", "roman": "phuu", "zh": "山", "emoji": "⛰️", "cat": "nature", "syllables": [["ພູ","phuu"]] },
-
-    { "id": "w050", "lao": "ໃຫຍ່", "roman": "nyai", "zh": "大", "emoji": "🐋", "cat": "adj", "syllables": [["ໃຫຍ່","nyai"]] },
-    { "id": "w051", "lao": "ນ້ອຍ", "roman": "noi", "zh": "小", "emoji": "🐜", "cat": "adj", "syllables": [["ນ້ອຍ","noi"]] },
-    { "id": "w052", "lao": "ຮ້ອນ", "roman": "hon", "zh": "热", "emoji": "🥵", "cat": "adj", "syllables": [["ຮ້ອນ","hon"]] },
-    { "id": "w053", "lao": "ໜາວ", "roman": "nao", "zh": "冷", "emoji": "🥶", "cat": "adj", "syllables": [["ໜາວ","nao"]] },
-    { "id": "w054", "lao": "ດີ", "roman": "dii", "zh": "好", "emoji": "👍", "cat": "adj", "syllables": [["ດີ","dii"]] },
-    { "id": "w055", "lao": "ງາມ", "roman": "ngaam", "zh": "美丽", "emoji": "🌸", "cat": "adj", "syllables": [["ງາມ","ngaam"]] },
-    { "id": "w056", "lao": "ແຊບ", "roman": "saep", "zh": "好吃", "emoji": "😋", "cat": "adj", "syllables": [["ແຊບ","saep"]] },
-
-    { "id": "w060", "lao": "ກິນ", "roman": "kin", "zh": "吃", "emoji": "🍽️", "cat": "verb", "syllables": [["ກິນ","kin"]] },
-    { "id": "w061", "lao": "ນອນ", "roman": "non", "zh": "睡觉", "emoji": "😴", "cat": "verb", "syllables": [["ນອນ","non"]] },
-    { "id": "w062", "lao": "ໄປ", "roman": "pai", "zh": "去", "emoji": "🚶", "cat": "verb", "syllables": [["ໄປ","pai"]] },
-    { "id": "w063", "lao": "ຮຽນ", "roman": "hian", "zh": "学习", "emoji": "✍️", "cat": "verb", "syllables": [["ຮຽນ","hian"]] },
-    { "id": "w064", "lao": "ຊື້", "roman": "sue", "zh": "买", "emoji": "🛒", "cat": "verb", "syllables": [["ຊື້","sue"]] },
-    { "id": "w065", "lao": "ເວົ້າ", "roman": "wao", "zh": "说", "emoji": "🗣️", "cat": "verb", "syllables": [["ເວົ້າ","wao"]] },
-
-    { "id": "w070", "lao": "ແມ່", "roman": "mae", "zh": "妈妈", "emoji": "👩", "cat": "family", "syllables": [["ແມ່","mae"]] },
-    { "id": "w071", "lao": "ພໍ່", "roman": "phor", "zh": "爸爸", "emoji": "👨", "cat": "family", "syllables": [["ພໍ່","phor"]] },
-    { "id": "w072", "lao": "ເພື່ອນ", "roman": "phuean", "zh": "朋友", "emoji": "🤝", "cat": "family", "syllables": [["ເພື່ອນ","phuean"]] },
-    { "id": "w073", "lao": "ເດັກນ້ອຍ", "roman": "dek-noi", "zh": "小孩", "emoji": "🧒", "cat": "family", "syllables": [["ເດັກ","dek"],["ນ້ອຍ","noi"]] }
-  ]
+ "version": 1,
+ "categories": [
+  {
+   "id": "greet",
+   "title": "问候"
+  },
+  {
+   "id": "food",
+   "title": "吃喝"
+  },
+  {
+   "id": "animal",
+   "title": "动物"
+  },
+  {
+   "id": "life",
+   "title": "生活"
+  },
+  {
+   "id": "nature",
+   "title": "自然"
+  },
+  {
+   "id": "adj",
+   "title": "形容"
+  },
+  {
+   "id": "verb",
+   "title": "动作"
+  },
+  {
+   "id": "family",
+   "title": "家人"
+  },
+  {
+   "id": "num",
+   "title": "数字"
+  },
+  {
+   "id": "body",
+   "title": "身体"
+  },
+  {
+   "id": "color",
+   "title": "颜色"
+  },
+  {
+   "id": "time",
+   "title": "时间"
+  },
+  {
+   "id": "place",
+   "title": "地点"
+  }
+ ],
+ "items": [
+  {
+   "id": "w001",
+   "lao": "ສະບາຍດີ",
+   "roman": "sa-baai-dii",
+   "zh": "你好",
+   "emoji": "👋",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ບາຍ",
+     "baai"
+    ],
+    [
+     "ດີ",
+     "dii"
+    ]
+   ],
+   "image": "images/w/w001.webp"
+  },
+  {
+   "id": "w002",
+   "lao": "ຂອບໃຈ",
+   "roman": "khop-jai",
+   "zh": "谢谢",
+   "emoji": "🙏",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຂອບ",
+     "khop"
+    ],
+    [
+     "ໃຈ",
+     "jai"
+    ]
+   ],
+   "image": "images/w/w002.webp"
+  },
+  {
+   "id": "w003",
+   "lao": "ລາກ່ອນ",
+   "roman": "laa-kon",
+   "zh": "再见",
+   "emoji": "🫡",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ລາ",
+     "laa"
+    ],
+    [
+     "ກ່ອນ",
+     "kon"
+    ]
+   ],
+   "image": "images/w/w003.webp"
+  },
+  {
+   "id": "w004",
+   "lao": "ຂໍໂທດ",
+   "roman": "khor-thot",
+   "zh": "对不起",
+   "emoji": "🙇",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຂໍ",
+     "khor"
+    ],
+    [
+     "ໂທດ",
+     "thot"
+    ]
+   ],
+   "image": "images/w/w004.webp"
+  },
+  {
+   "id": "w005",
+   "lao": "ແມ່ນ",
+   "roman": "maen",
+   "zh": "是",
+   "emoji": "✅",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ແມ່ນ",
+     "maen"
+    ]
+   ],
+   "image": "images/w/w005.webp"
+  },
+  {
+   "id": "w006",
+   "lao": "ບໍ່",
+   "roman": "bor",
+   "zh": "不",
+   "emoji": "❌",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ບໍ່",
+     "bor"
+    ]
+   ],
+   "image": "images/w/w006.webp"
+  },
+  {
+   "id": "w010",
+   "lao": "ນ້ຳ",
+   "roman": "nam",
+   "zh": "水",
+   "emoji": "💧",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນ້ຳ",
+     "nam"
+    ]
+   ],
+   "image": "images/w/w010.webp"
+  },
+  {
+   "id": "w011",
+   "lao": "ເຂົ້າ",
+   "roman": "khao",
+   "zh": "米饭",
+   "emoji": "🍚",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເຂົ້າ",
+     "khao"
+    ]
+   ],
+   "image": "images/w/w011.webp"
+  },
+  {
+   "id": "w012",
+   "lao": "ເຂົ້າໜຽວ",
+   "roman": "khao-niao",
+   "zh": "糯米饭",
+   "emoji": "🍙",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເຂົ້າ",
+     "khao"
+    ],
+    [
+     "ໜຽວ",
+     "niao"
+    ]
+   ],
+   "image": "images/w/w012.webp"
+  },
+  {
+   "id": "w013",
+   "lao": "ເຝີ",
+   "roman": "foe",
+   "zh": "米粉（汤粉）",
+   "emoji": "🍜",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເຝີ",
+     "foe"
+    ]
+   ],
+   "image": "images/w/w013.webp"
+  },
+  {
+   "id": "w014",
+   "lao": "ກາເຟ",
+   "roman": "kaa-fee",
+   "zh": "咖啡",
+   "emoji": "☕",
+   "cat": "food",
+   "syllables": [
+    [
+     "ກາ",
+     "kaa"
+    ],
+    [
+     "ເຟ",
+     "fee"
+    ]
+   ],
+   "image": "images/w/w014.webp"
+  },
+  {
+   "id": "w015",
+   "lao": "ເບຍ",
+   "roman": "bia",
+   "zh": "啤酒",
+   "emoji": "🍺",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເບຍ",
+     "bia"
+    ]
+   ],
+   "image": "images/w/w015.webp"
+  },
+  {
+   "id": "w016",
+   "lao": "ໝາກໄມ້",
+   "roman": "maak-mai",
+   "zh": "水果",
+   "emoji": "🍎",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ໄມ້",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w016.webp"
+  },
+  {
+   "id": "w017",
+   "lao": "ໄຂ່",
+   "roman": "khai",
+   "zh": "鸡蛋",
+   "emoji": "🥚",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໄຂ່",
+     "khai"
+    ]
+   ],
+   "image": "images/w/w017.webp"
+  },
+  {
+   "id": "w020",
+   "lao": "ໝາ",
+   "roman": "maa",
+   "zh": "狗",
+   "emoji": "🐕",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ໝາ",
+     "maa"
+    ]
+   ],
+   "image": "images/w/w020.webp"
+  },
+  {
+   "id": "w021",
+   "lao": "ແມວ",
+   "roman": "maew",
+   "zh": "猫",
+   "emoji": "🐈",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ແມວ",
+     "maew"
+    ]
+   ],
+   "image": "images/w/w021.webp"
+  },
+  {
+   "id": "w022",
+   "lao": "ໄກ່",
+   "roman": "kai",
+   "zh": "鸡",
+   "emoji": "🐔",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ໄກ່",
+     "kai"
+    ]
+   ],
+   "image": "images/w/w022.webp"
+  },
+  {
+   "id": "w023",
+   "lao": "ປາ",
+   "roman": "paa",
+   "zh": "鱼",
+   "emoji": "🐟",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ປາ",
+     "paa"
+    ]
+   ],
+   "image": "images/w/w023.webp"
+  },
+  {
+   "id": "w024",
+   "lao": "ຊ້າງ",
+   "roman": "saang",
+   "zh": "大象",
+   "emoji": "🐘",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ຊ້າງ",
+     "saang"
+    ]
+   ],
+   "image": "images/w/w024.webp"
+  },
+  {
+   "id": "w025",
+   "lao": "ນົກ",
+   "roman": "nok",
+   "zh": "鸟",
+   "emoji": "🐦",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ນົກ",
+     "nok"
+    ]
+   ],
+   "image": "images/w/w025.webp"
+  },
+  {
+   "id": "w030",
+   "lao": "ເຮືອນ",
+   "roman": "huean",
+   "zh": "房子 / 家",
+   "emoji": "🏠",
+   "cat": "life",
+   "syllables": [
+    [
+     "ເຮືອນ",
+     "huean"
+    ]
+   ],
+   "image": "images/w/w030.webp"
+  },
+  {
+   "id": "w031",
+   "lao": "ລົດ",
+   "roman": "lot",
+   "zh": "车",
+   "emoji": "🚗",
+   "cat": "life",
+   "syllables": [
+    [
+     "ລົດ",
+     "lot"
+    ]
+   ],
+   "image": "images/w/w031.webp"
+  },
+  {
+   "id": "w032",
+   "lao": "ເງິນ",
+   "roman": "ngoen",
+   "zh": "钱",
+   "emoji": "💰",
+   "cat": "life",
+   "syllables": [
+    [
+     "ເງິນ",
+     "ngoen"
+    ]
+   ],
+   "image": "images/w/w032.webp"
+  },
+  {
+   "id": "w033",
+   "lao": "ຕະຫຼາດ",
+   "roman": "ta-laat",
+   "zh": "市场",
+   "emoji": "🏪",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຕະ",
+     "ta"
+    ],
+    [
+     "ຫຼາດ",
+     "laat"
+    ]
+   ],
+   "image": "images/w/w033.webp"
+  },
+  {
+   "id": "w034",
+   "lao": "ໂຮງຮຽນ",
+   "roman": "hoong-hian",
+   "zh": "学校",
+   "emoji": "🏫",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂຮງ",
+     "hoong"
+    ],
+    [
+     "ຮຽນ",
+     "hian"
+    ]
+   ],
+   "image": "images/w/w034.webp"
+  },
+  {
+   "id": "w035",
+   "lao": "ໂຮງໝໍ",
+   "roman": "hoong-mor",
+   "zh": "医院",
+   "emoji": "🏥",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂຮງ",
+     "hoong"
+    ],
+    [
+     "ໝໍ",
+     "mor"
+    ]
+   ],
+   "image": "images/w/w035.webp"
+  },
+  {
+   "id": "w036",
+   "lao": "ປຶ້ມ",
+   "roman": "puem",
+   "zh": "书",
+   "emoji": "📖",
+   "cat": "life",
+   "syllables": [
+    [
+     "ປຶ້ມ",
+     "puem"
+    ]
+   ],
+   "image": "images/w/w036.webp"
+  },
+  {
+   "id": "w037",
+   "lao": "ໂທລະສັບ",
+   "roman": "thoo-la-sap",
+   "zh": "电话 / 手机",
+   "emoji": "📱",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂທ",
+     "thoo"
+    ],
+    [
+     "ລະ",
+     "la"
+    ],
+    [
+     "ສັບ",
+     "sap"
+    ]
+   ],
+   "image": "images/w/w037.webp"
+  },
+  {
+   "id": "w038",
+   "lao": "ມື້ນີ້",
+   "roman": "mue-nii",
+   "zh": "今天",
+   "emoji": "📅",
+   "cat": "life",
+   "syllables": [
+    [
+     "ມື້",
+     "mue"
+    ],
+    [
+     "ນີ້",
+     "nii"
+    ]
+   ],
+   "image": "images/w/w038.webp"
+  },
+  {
+   "id": "w040",
+   "lao": "ຕາເວັນ",
+   "roman": "taa-wen",
+   "zh": "太阳",
+   "emoji": "☀️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຕາ",
+     "taa"
+    ],
+    [
+     "ເວັນ",
+     "wen"
+    ]
+   ],
+   "image": "images/w/w040.webp"
+  },
+  {
+   "id": "w041",
+   "lao": "ເດືອນ",
+   "roman": "duean",
+   "zh": "月亮 / 月份",
+   "emoji": "🌙",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ເດືອນ",
+     "duean"
+    ]
+   ],
+   "image": "images/w/w041.webp"
+  },
+  {
+   "id": "w042",
+   "lao": "ຝົນ",
+   "roman": "fon",
+   "zh": "雨",
+   "emoji": "🌧️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຝົນ",
+     "fon"
+    ]
+   ],
+   "image": "images/w/w042.webp"
+  },
+  {
+   "id": "w043",
+   "lao": "ດອກໄມ້",
+   "roman": "dok-mai",
+   "zh": "花",
+   "emoji": "🌺",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ດອກ",
+     "dok"
+    ],
+    [
+     "ໄມ້",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w043.webp"
+  },
+  {
+   "id": "w044",
+   "lao": "ຕົ້ນໄມ້",
+   "roman": "ton-mai",
+   "zh": "树",
+   "emoji": "🌳",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຕົ້ນ",
+     "ton"
+    ],
+    [
+     "ໄມ້",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w044.webp"
+  },
+  {
+   "id": "w045",
+   "lao": "ແມ່ນ້ຳ",
+   "roman": "mae-nam",
+   "zh": "河",
+   "emoji": "🏞️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ແມ່",
+     "mae"
+    ],
+    [
+     "ນ້ຳ",
+     "nam"
+    ]
+   ],
+   "image": "images/w/w045.webp"
+  },
+  {
+   "id": "w046",
+   "lao": "ພູ",
+   "roman": "phuu",
+   "zh": "山",
+   "emoji": "⛰️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ພູ",
+     "phuu"
+    ]
+   ],
+   "image": "images/w/w046.webp"
+  },
+  {
+   "id": "w050",
+   "lao": "ໃຫຍ່",
+   "roman": "nyai",
+   "zh": "大",
+   "emoji": "🐋",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໃຫຍ່",
+     "nyai"
+    ]
+   ],
+   "image": "images/w/w050.webp"
+  },
+  {
+   "id": "w051",
+   "lao": "ນ້ອຍ",
+   "roman": "noi",
+   "zh": "小",
+   "emoji": "🐜",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ນ້ອຍ",
+     "noi"
+    ]
+   ],
+   "image": "images/w/w051.webp"
+  },
+  {
+   "id": "w052",
+   "lao": "ຮ້ອນ",
+   "roman": "hon",
+   "zh": "热",
+   "emoji": "🥵",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຮ້ອນ",
+     "hon"
+    ]
+   ],
+   "image": "images/w/w052.webp"
+  },
+  {
+   "id": "w053",
+   "lao": "ໜາວ",
+   "roman": "nao",
+   "zh": "冷",
+   "emoji": "🥶",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໜາວ",
+     "nao"
+    ]
+   ],
+   "image": "images/w/w053.webp"
+  },
+  {
+   "id": "w054",
+   "lao": "ດີ",
+   "roman": "dii",
+   "zh": "好",
+   "emoji": "👍",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ດີ",
+     "dii"
+    ]
+   ],
+   "image": "images/w/w054.webp"
+  },
+  {
+   "id": "w055",
+   "lao": "ງາມ",
+   "roman": "ngaam",
+   "zh": "美丽",
+   "emoji": "🌸",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ງາມ",
+     "ngaam"
+    ]
+   ],
+   "image": "images/w/w055.webp"
+  },
+  {
+   "id": "w056",
+   "lao": "ແຊບ",
+   "roman": "saep",
+   "zh": "好吃",
+   "emoji": "😋",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ແຊບ",
+     "saep"
+    ]
+   ],
+   "image": "images/w/w056.webp"
+  },
+  {
+   "id": "w060",
+   "lao": "ກິນ",
+   "roman": "kin",
+   "zh": "吃",
+   "emoji": "🍽️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ກິນ",
+     "kin"
+    ]
+   ],
+   "image": "images/w/w060.webp"
+  },
+  {
+   "id": "w061",
+   "lao": "ນອນ",
+   "roman": "non",
+   "zh": "睡觉",
+   "emoji": "😴",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ນອນ",
+     "non"
+    ]
+   ],
+   "image": "images/w/w061.webp"
+  },
+  {
+   "id": "w062",
+   "lao": "ໄປ",
+   "roman": "pai",
+   "zh": "去",
+   "emoji": "🚶",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ໄປ",
+     "pai"
+    ]
+   ],
+   "image": "images/w/w062.webp"
+  },
+  {
+   "id": "w063",
+   "lao": "ຮຽນ",
+   "roman": "hian",
+   "zh": "学习",
+   "emoji": "✍️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຮຽນ",
+     "hian"
+    ]
+   ],
+   "image": "images/w/w063.webp"
+  },
+  {
+   "id": "w064",
+   "lao": "ຊື້",
+   "roman": "sue",
+   "zh": "买",
+   "emoji": "🛒",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຊື້",
+     "sue"
+    ]
+   ],
+   "image": "images/w/w064.webp"
+  },
+  {
+   "id": "w065",
+   "lao": "ເວົ້າ",
+   "roman": "wao",
+   "zh": "说",
+   "emoji": "🗣️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເວົ້າ",
+     "wao"
+    ]
+   ],
+   "image": "images/w/w065.webp"
+  },
+  {
+   "id": "w070",
+   "lao": "ແມ່",
+   "roman": "mae",
+   "zh": "妈妈",
+   "emoji": "👩",
+   "cat": "family",
+   "syllables": [
+    [
+     "ແມ່",
+     "mae"
+    ]
+   ],
+   "image": "images/w/w070.webp"
+  },
+  {
+   "id": "w071",
+   "lao": "ພໍ່",
+   "roman": "phor",
+   "zh": "爸爸",
+   "emoji": "👨",
+   "cat": "family",
+   "syllables": [
+    [
+     "ພໍ່",
+     "phor"
+    ]
+   ],
+   "image": "images/w/w071.webp"
+  },
+  {
+   "id": "w072",
+   "lao": "ເພື່ອນ",
+   "roman": "phuean",
+   "zh": "朋友",
+   "emoji": "🤝",
+   "cat": "family",
+   "syllables": [
+    [
+     "ເພື່ອນ",
+     "phuean"
+    ]
+   ],
+   "image": "images/w/w072.webp"
+  },
+  {
+   "id": "w073",
+   "lao": "ເດັກນ້ອຍ",
+   "roman": "dek-noi",
+   "zh": "小孩",
+   "emoji": "🧒",
+   "cat": "family",
+   "syllables": [
+    [
+     "ເດັກ",
+     "dek"
+    ],
+    [
+     "ນ້ອຍ",
+     "noi"
+    ]
+   ],
+   "image": "images/w/w073.webp"
+  },
+  {
+   "id": "w100",
+   "lao": "ສະບາຍດີບໍ່",
+   "roman": "sa-baai-dii-bor",
+   "zh": "你好吗",
+   "emoji": "🙋",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ບາຍ",
+     "baai"
+    ],
+    [
+     "ດີ",
+     "dii"
+    ],
+    [
+     "ບໍ່",
+     "bor"
+    ]
+   ],
+   "image": "images/w/w100.webp"
+  },
+  {
+   "id": "w101",
+   "lao": "ຂອບໃຈຫຼາຍ",
+   "roman": "khop-jai-laai",
+   "zh": "非常感谢",
+   "emoji": "🙏",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຂອບ",
+     "khop"
+    ],
+    [
+     "ໃຈ",
+     "jai"
+    ],
+    [
+     "ຫຼາຍ",
+     "laai"
+    ]
+   ],
+   "image": "images/w/w101.webp"
+  },
+  {
+   "id": "w102",
+   "lao": "ບໍ່ເປັນຫຍັງ",
+   "roman": "bor-ben-nyang",
+   "zh": "没关系",
+   "emoji": "👌",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ບໍ່",
+     "bor"
+    ],
+    [
+     "ເປັນ",
+     "ben"
+    ],
+    [
+     "ຫຍັງ",
+     "nyang"
+    ]
+   ],
+   "image": "images/w/w102.webp"
+  },
+  {
+   "id": "w103",
+   "lao": "ກະລຸນາ",
+   "roman": "ka-lu-naa",
+   "zh": "请",
+   "emoji": "🙏",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ກະ",
+     "ka"
+    ],
+    [
+     "ລຸ",
+     "lu"
+    ],
+    [
+     "ນາ",
+     "naa"
+    ]
+   ],
+   "image": "images/w/w103.webp"
+  },
+  {
+   "id": "w104",
+   "lao": "ຍິນດີຕ້ອນຮັບ",
+   "roman": "nyin-dii-ton-hap",
+   "zh": "欢迎",
+   "emoji": "🤗",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຍິນ",
+     "nyin"
+    ],
+    [
+     "ດີ",
+     "dii"
+    ],
+    [
+     "ຕ້ອນ",
+     "ton"
+    ],
+    [
+     "ຮັບ",
+     "hap"
+    ]
+   ],
+   "image": "images/w/w104.webp"
+  },
+  {
+   "id": "w105",
+   "lao": "ຂໍຖາມ",
+   "roman": "khor-thaam",
+   "zh": "请问",
+   "emoji": "❓",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຂໍ",
+     "khor"
+    ],
+    [
+     "ຖາມ",
+     "thaam"
+    ]
+   ],
+   "image": "images/w/w105.webp"
+  },
+  {
+   "id": "w106",
+   "lao": "ທ່ານ",
+   "roman": "thaan",
+   "zh": "您",
+   "emoji": "🧑",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ທ່ານ",
+     "thaan"
+    ]
+   ],
+   "image": "images/w/w106.webp"
+  },
+  {
+   "id": "w107",
+   "lao": "ພົບກັນໃໝ່",
+   "roman": "phop-kan-mai",
+   "zh": "回头见",
+   "emoji": "👋",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ພົບ",
+     "phop"
+    ],
+    [
+     "ກັນ",
+     "kan"
+    ],
+    [
+     "ໃໝ່",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w107.webp"
+  },
+  {
+   "id": "w108",
+   "lao": "ຍິນດີທີ່ໄດ້ຮູ້ຈັກ",
+   "roman": "nyin-dii-thii-dai-huu-jak",
+   "zh": "很高兴认识你",
+   "emoji": "🤝",
+   "cat": "greet",
+   "syllables": [
+    [
+     "ຍິນ",
+     "nyin"
+    ],
+    [
+     "ດີ",
+     "dii"
+    ],
+    [
+     "ທີ່",
+     "thii"
+    ],
+    [
+     "ໄດ້",
+     "dai"
+    ],
+    [
+     "ຮູ້",
+     "huu"
+    ],
+    [
+     "ຈັກ",
+     "jak"
+    ]
+   ],
+   "image": "images/w/w108.webp"
+  },
+  {
+   "id": "w109",
+   "lao": "ຕຳໝາກຫຸ່ງ",
+   "roman": "tam-maak-hung",
+   "zh": "青木瓜沙拉",
+   "emoji": "🥗",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຕຳ",
+     "tam"
+    ],
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ຫຸ່ງ",
+     "hung"
+    ]
+   ],
+   "image": "images/w/w109.webp"
+  },
+  {
+   "id": "w110",
+   "lao": "ລາບ",
+   "roman": "laap",
+   "zh": "拉普（肉末沙拉）",
+   "emoji": "🥩",
+   "cat": "food",
+   "syllables": [
+    [
+     "ລາບ",
+     "laap"
+    ]
+   ],
+   "image": "images/w/w110.webp"
+  },
+  {
+   "id": "w111",
+   "lao": "ຜັກ",
+   "roman": "phak",
+   "zh": "蔬菜",
+   "emoji": "🥬",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຜັກ",
+     "phak"
+    ]
+   ],
+   "image": "images/w/w111.webp"
+  },
+  {
+   "id": "w112",
+   "lao": "ໝາກເຜັດ",
+   "roman": "maak-phet",
+   "zh": "辣椒",
+   "emoji": "🌶️",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ເຜັດ",
+     "phet"
+    ]
+   ],
+   "image": "images/w/w112.webp"
+  },
+  {
+   "id": "w113",
+   "lao": "ເກືອ",
+   "roman": "kuea",
+   "zh": "盐",
+   "emoji": "🧂",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເກືອ",
+     "kuea"
+    ]
+   ],
+   "image": "images/w/w113.webp"
+  },
+  {
+   "id": "w114",
+   "lao": "ນ້ຳຕານ",
+   "roman": "nam-taan",
+   "zh": "糖",
+   "emoji": "🍬",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນ້ຳ",
+     "nam"
+    ],
+    [
+     "ຕານ",
+     "taan"
+    ]
+   ],
+   "image": "images/w/w114.webp"
+  },
+  {
+   "id": "w115",
+   "lao": "ນ້ຳປາ",
+   "roman": "nam-paa",
+   "zh": "鱼露",
+   "emoji": "🐟",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນ້ຳ",
+     "nam"
+    ],
+    [
+     "ປາ",
+     "paa"
+    ]
+   ],
+   "image": "images/w/w115.webp"
+  },
+  {
+   "id": "w116",
+   "lao": "ນ້ຳມັນ",
+   "roman": "nam-man",
+   "zh": "油",
+   "emoji": "🛢️",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນ້ຳ",
+     "nam"
+    ],
+    [
+     "ມັນ",
+     "man"
+    ]
+   ],
+   "image": "images/w/w116.webp"
+  },
+  {
+   "id": "w117",
+   "lao": "ກະທຽມ",
+   "roman": "ka-thiam",
+   "zh": "大蒜",
+   "emoji": "🧄",
+   "cat": "food",
+   "syllables": [
+    [
+     "ກະ",
+     "ka"
+    ],
+    [
+     "ທຽມ",
+     "thiam"
+    ]
+   ],
+   "image": "images/w/w117.webp"
+  },
+  {
+   "id": "w118",
+   "lao": "ຫອມບົ່ວ",
+   "roman": "hom-bua",
+   "zh": "洋葱",
+   "emoji": "🧅",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຫອມ",
+     "hom"
+    ],
+    [
+     "ບົ່ວ",
+     "bua"
+    ]
+   ],
+   "image": "images/w/w118.webp"
+  },
+  {
+   "id": "w119",
+   "lao": "ໝາກເລັ່ນ",
+   "roman": "maak-len",
+   "zh": "番茄",
+   "emoji": "🍅",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ເລັ່ນ",
+     "len"
+    ]
+   ],
+   "image": "images/w/w119.webp"
+  },
+  {
+   "id": "w120",
+   "lao": "ໝາກແຕງ",
+   "roman": "maak-taeng",
+   "zh": "黄瓜",
+   "emoji": "🥒",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ແຕງ",
+     "taeng"
+    ]
+   ],
+   "image": "images/w/w120.webp"
+  },
+  {
+   "id": "w121",
+   "lao": "ໝາກກ້ວຍ",
+   "roman": "maak-kuai",
+   "zh": "香蕉",
+   "emoji": "🍌",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ກ້ວຍ",
+     "kuai"
+    ]
+   ],
+   "image": "images/w/w121.webp"
+  },
+  {
+   "id": "w122",
+   "lao": "ໝາກພ້າວ",
+   "roman": "maak-phao",
+   "zh": "椰子",
+   "emoji": "🥥",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ພ້າວ",
+     "phao"
+    ]
+   ],
+   "image": "images/w/w122.webp"
+  },
+  {
+   "id": "w123",
+   "lao": "ໝາກມ່ວງ",
+   "roman": "maak-muang",
+   "zh": "芒果",
+   "emoji": "🥭",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ມ່ວງ",
+     "muang"
+    ]
+   ],
+   "image": "images/w/w123.webp"
+  },
+  {
+   "id": "w124",
+   "lao": "ໝາກນາວ",
+   "roman": "maak-naao",
+   "zh": "柠檬",
+   "emoji": "🍋",
+   "cat": "food",
+   "syllables": [
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ນາວ",
+     "naao"
+    ]
+   ],
+   "image": "images/w/w124.webp"
+  },
+  {
+   "id": "w125",
+   "lao": "ເຂົ້າຈີ່",
+   "roman": "khao-jii",
+   "zh": "面包",
+   "emoji": "🍞",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເຂົ້າ",
+     "khao"
+    ],
+    [
+     "ຈີ່",
+     "jii"
+    ]
+   ],
+   "image": "images/w/w125.webp"
+  },
+  {
+   "id": "w126",
+   "lao": "ຊານົມ",
+   "roman": "saa-nom",
+   "zh": "奶茶",
+   "emoji": "🧋",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຊາ",
+     "saa"
+    ],
+    [
+     "ນົມ",
+     "nom"
+    ]
+   ],
+   "image": "images/w/w126.webp"
+  },
+  {
+   "id": "w127",
+   "lao": "ນົມ",
+   "roman": "nom",
+   "zh": "牛奶",
+   "emoji": "🥛",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນົມ",
+     "nom"
+    ]
+   ],
+   "image": "images/w/w127.webp"
+  },
+  {
+   "id": "w128",
+   "lao": "ນ້ຳໝາກໄມ້",
+   "roman": "nam-maak-mai",
+   "zh": "果汁",
+   "emoji": "🧃",
+   "cat": "food",
+   "syllables": [
+    [
+     "ນ້ຳ",
+     "nam"
+    ],
+    [
+     "ໝາກ",
+     "maak"
+    ],
+    [
+     "ໄມ້",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w128.webp"
+  },
+  {
+   "id": "w129",
+   "lao": "ເຫຼົ້າ",
+   "roman": "lao",
+   "zh": "酒",
+   "emoji": "🍶",
+   "cat": "food",
+   "syllables": [
+    [
+     "ເຫຼົ້າ",
+     "lao"
+    ]
+   ],
+   "image": "images/w/w129.webp"
+  },
+  {
+   "id": "w130",
+   "lao": "ຊີ້ນ",
+   "roman": "siin",
+   "zh": "肉",
+   "emoji": "🍖",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຊີ້ນ",
+     "siin"
+    ]
+   ],
+   "image": "images/w/w130.webp"
+  },
+  {
+   "id": "w131",
+   "lao": "ກຸ້ງ",
+   "roman": "kung",
+   "zh": "虾",
+   "emoji": "🦐",
+   "cat": "food",
+   "syllables": [
+    [
+     "ກຸ້ງ",
+     "kung"
+    ]
+   ],
+   "image": "images/w/w131.webp"
+  },
+  {
+   "id": "w132",
+   "lao": "ຕົ້ມ",
+   "roman": "tom",
+   "zh": "煮 / 汤",
+   "emoji": "🍲",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຕົ້ມ",
+     "tom"
+    ]
+   ],
+   "image": "images/w/w132.webp"
+  },
+  {
+   "id": "w133",
+   "lao": "ປີ້ງ",
+   "roman": "piing",
+   "zh": "烤",
+   "emoji": "🔥",
+   "cat": "food",
+   "syllables": [
+    [
+     "ປີ້ງ",
+     "piing"
+    ]
+   ],
+   "image": "images/w/w133.webp"
+  },
+  {
+   "id": "w134",
+   "lao": "ຈອກ",
+   "roman": "jok",
+   "zh": "杯子",
+   "emoji": "🥤",
+   "cat": "food",
+   "syllables": [
+    [
+     "ຈອກ",
+     "jok"
+    ]
+   ],
+   "image": "images/w/w134.webp"
+  },
+  {
+   "id": "w135",
+   "lao": "ໝູ",
+   "roman": "muu",
+   "zh": "猪",
+   "emoji": "🐷",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ໝູ",
+     "muu"
+    ]
+   ],
+   "image": "images/w/w135.webp"
+  },
+  {
+   "id": "w136",
+   "lao": "ງົວ",
+   "roman": "ngua",
+   "zh": "牛",
+   "emoji": "🐄",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ງົວ",
+     "ngua"
+    ]
+   ],
+   "image": "images/w/w136.webp"
+  },
+  {
+   "id": "w137",
+   "lao": "ຄວາຍ",
+   "roman": "khwaai",
+   "zh": "水牛",
+   "emoji": "🐃",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ຄວາຍ",
+     "khwaai"
+    ]
+   ],
+   "image": "images/w/w137.webp"
+  },
+  {
+   "id": "w138",
+   "lao": "ແບ້",
+   "roman": "bae",
+   "zh": "山羊",
+   "emoji": "🐐",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ແບ້",
+     "bae"
+    ]
+   ],
+   "image": "images/w/w138.webp"
+  },
+  {
+   "id": "w139",
+   "lao": "ມ້າ",
+   "roman": "maa",
+   "zh": "马",
+   "emoji": "🐴",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ມ້າ",
+     "maa"
+    ]
+   ],
+   "image": "images/w/w139.webp"
+  },
+  {
+   "id": "w140",
+   "lao": "ເປັດ",
+   "roman": "pet",
+   "zh": "鸭子",
+   "emoji": "🦆",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ເປັດ",
+     "pet"
+    ]
+   ],
+   "image": "images/w/w140.webp"
+  },
+  {
+   "id": "w141",
+   "lao": "ເສືອ",
+   "roman": "suea",
+   "zh": "老虎",
+   "emoji": "🐯",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ເສືອ",
+     "suea"
+    ]
+   ],
+   "image": "images/w/w141.webp"
+  },
+  {
+   "id": "w142",
+   "lao": "ລິງ",
+   "roman": "ling",
+   "zh": "猴子",
+   "emoji": "🐒",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ລິງ",
+     "ling"
+    ]
+   ],
+   "image": "images/w/w142.webp"
+  },
+  {
+   "id": "w143",
+   "lao": "ໜູ",
+   "roman": "nuu",
+   "zh": "老鼠",
+   "emoji": "🐭",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ໜູ",
+     "nuu"
+    ]
+   ],
+   "image": "images/w/w143.webp"
+  },
+  {
+   "id": "w144",
+   "lao": "ງູ",
+   "roman": "nguu",
+   "zh": "蛇",
+   "emoji": "🐍",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ງູ",
+     "nguu"
+    ]
+   ],
+   "image": "images/w/w144.webp"
+  },
+  {
+   "id": "w145",
+   "lao": "ແມງວັນ",
+   "roman": "maeng-wan",
+   "zh": "苍蝇",
+   "emoji": "🪰",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ແມງ",
+     "maeng"
+    ],
+    [
+     "ວັນ",
+     "wan"
+    ]
+   ],
+   "image": "images/w/w145.webp"
+  },
+  {
+   "id": "w146",
+   "lao": "ມົດ",
+   "roman": "mot",
+   "zh": "蚂蚁",
+   "emoji": "🐜",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ມົດ",
+     "mot"
+    ]
+   ],
+   "image": "images/w/w146.webp"
+  },
+  {
+   "id": "w147",
+   "lao": "ເຜິ້ງ",
+   "roman": "phoeng",
+   "zh": "蜜蜂",
+   "emoji": "🐝",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ເຜິ້ງ",
+     "phoeng"
+    ]
+   ],
+   "image": "images/w/w147.webp"
+  },
+  {
+   "id": "w148",
+   "lao": "ປູ",
+   "roman": "puu",
+   "zh": "螃蟹",
+   "emoji": "🦀",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ປູ",
+     "puu"
+    ]
+   ],
+   "image": "images/w/w148.webp"
+  },
+  {
+   "id": "w149",
+   "lao": "ກົບ",
+   "roman": "kop",
+   "zh": "青蛙",
+   "emoji": "🐸",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ກົບ",
+     "kop"
+    ]
+   ],
+   "image": "images/w/w149.webp"
+  },
+  {
+   "id": "w150",
+   "lao": "ເຕົ່າ",
+   "roman": "tao",
+   "zh": "乌龟",
+   "emoji": "🐢",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ເຕົ່າ",
+     "tao"
+    ]
+   ],
+   "image": "images/w/w150.webp"
+  },
+  {
+   "id": "w151",
+   "lao": "ຫອຍ",
+   "roman": "hoi",
+   "zh": "螺 / 贝",
+   "emoji": "🐚",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ຫອຍ",
+     "hoi"
+    ]
+   ],
+   "image": "images/w/w151.webp"
+  },
+  {
+   "id": "w152",
+   "lao": "ແຂ້",
+   "roman": "khae",
+   "zh": "鳄鱼",
+   "emoji": "🐊",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ແຂ້",
+     "khae"
+    ]
+   ],
+   "image": "images/w/w152.webp"
+  },
+  {
+   "id": "w153",
+   "lao": "ກວາງ",
+   "roman": "kwaang",
+   "zh": "鹿",
+   "emoji": "🦌",
+   "cat": "animal",
+   "syllables": [
+    [
+     "ກວາງ",
+     "kwaang"
+    ]
+   ],
+   "image": "images/w/w153.webp"
+  },
+  {
+   "id": "w154",
+   "lao": "ໂຕະ",
+   "roman": "to",
+   "zh": "桌子",
+   "emoji": "🪑",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂຕະ",
+     "to"
+    ]
+   ],
+   "image": "images/w/w154.webp"
+  },
+  {
+   "id": "w155",
+   "lao": "ຕັ່ງ",
+   "roman": "tang",
+   "zh": "椅子",
+   "emoji": "🪑",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຕັ່ງ",
+     "tang"
+    ]
+   ],
+   "image": "images/w/w155.webp"
+  },
+  {
+   "id": "w156",
+   "lao": "ຕຽງ",
+   "roman": "tiang",
+   "zh": "床",
+   "emoji": "🛏️",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຕຽງ",
+     "tiang"
+    ]
+   ],
+   "image": "images/w/w156.webp"
+  },
+  {
+   "id": "w157",
+   "lao": "ປະຕູ",
+   "roman": "pa-tuu",
+   "zh": "门",
+   "emoji": "🚪",
+   "cat": "life",
+   "syllables": [
+    [
+     "ປະ",
+     "pa"
+    ],
+    [
+     "ຕູ",
+     "tuu"
+    ]
+   ],
+   "image": "images/w/w157.webp"
+  },
+  {
+   "id": "w158",
+   "lao": "ໜ້າຕ່າງ",
+   "roman": "naa-taang",
+   "zh": "窗户",
+   "emoji": "🪟",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໜ້າ",
+     "naa"
+    ],
+    [
+     "ຕ່າງ",
+     "taang"
+    ]
+   ],
+   "image": "images/w/w158.webp"
+  },
+  {
+   "id": "w159",
+   "lao": "ໂຄມໄຟ",
+   "roman": "khoom-fai",
+   "zh": "电灯",
+   "emoji": "💡",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂຄມ",
+     "khoom"
+    ],
+    [
+     "ໄຟ",
+     "fai"
+    ]
+   ],
+   "image": "images/w/w159.webp"
+  },
+  {
+   "id": "w160",
+   "lao": "ພັດລົມ",
+   "roman": "phat-lom",
+   "zh": "电风扇",
+   "emoji": "🌀",
+   "cat": "life",
+   "syllables": [
+    [
+     "ພັດ",
+     "phat"
+    ],
+    [
+     "ລົມ",
+     "lom"
+    ]
+   ],
+   "image": "images/w/w160.webp"
+  },
+  {
+   "id": "w161",
+   "lao": "ຕູ້ເຢັນ",
+   "roman": "tuu-yen",
+   "zh": "冰箱",
+   "emoji": "🧊",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຕູ້",
+     "tuu"
+    ],
+    [
+     "ເຢັນ",
+     "yen"
+    ]
+   ],
+   "image": "images/w/w161.webp"
+  },
+  {
+   "id": "w162",
+   "lao": "ໂທລະທັດ",
+   "roman": "thoo-la-that",
+   "zh": "电视",
+   "emoji": "📺",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໂທ",
+     "thoo"
+    ],
+    [
+     "ລະ",
+     "la"
+    ],
+    [
+     "ທັດ",
+     "that"
+    ]
+   ],
+   "image": "images/w/w162.webp"
+  },
+  {
+   "id": "w163",
+   "lao": "ຄອມພິວເຕີ",
+   "roman": "khom-phiu-toe",
+   "zh": "电脑",
+   "emoji": "💻",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຄອມ",
+     "khom"
+    ],
+    [
+     "ພິວ",
+     "phiu"
+    ],
+    [
+     "ເຕີ",
+     "toe"
+    ]
+   ],
+   "image": "images/w/w163.webp"
+  },
+  {
+   "id": "w164",
+   "lao": "ຈານ",
+   "roman": "jaan",
+   "zh": "盘子",
+   "emoji": "🍽️",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຈານ",
+     "jaan"
+    ]
+   ],
+   "image": "images/w/w164.webp"
+  },
+  {
+   "id": "w165",
+   "lao": "ບ່ວງ",
+   "roman": "buang",
+   "zh": "勺子",
+   "emoji": "🥄",
+   "cat": "life",
+   "syllables": [
+    [
+     "ບ່ວງ",
+     "buang"
+    ]
+   ],
+   "image": "images/w/w165.webp"
+  },
+  {
+   "id": "w166",
+   "lao": "ສ້ອມ",
+   "roman": "som",
+   "zh": "叉子",
+   "emoji": "🍴",
+   "cat": "life",
+   "syllables": [
+    [
+     "ສ້ອມ",
+     "som"
+    ]
+   ],
+   "image": "images/w/w166.webp"
+  },
+  {
+   "id": "w167",
+   "lao": "ມີດ",
+   "roman": "miit",
+   "zh": "刀",
+   "emoji": "🔪",
+   "cat": "life",
+   "syllables": [
+    [
+     "ມີດ",
+     "miit"
+    ]
+   ],
+   "image": "images/w/w167.webp"
+  },
+  {
+   "id": "w168",
+   "lao": "ແກ້ວ",
+   "roman": "kaew",
+   "zh": "玻璃杯",
+   "emoji": "🥛",
+   "cat": "life",
+   "syllables": [
+    [
+     "ແກ້ວ",
+     "kaew"
+    ]
+   ],
+   "image": "images/w/w168.webp"
+  },
+  {
+   "id": "w169",
+   "lao": "ໝໍ້",
+   "roman": "mor",
+   "zh": "锅",
+   "emoji": "🍲",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໝໍ້",
+     "mor"
+    ]
+   ],
+   "image": "images/w/w169.webp"
+  },
+  {
+   "id": "w170",
+   "lao": "ເສື້ອ",
+   "roman": "suea",
+   "zh": "衣服 / 上衣",
+   "emoji": "👕",
+   "cat": "life",
+   "syllables": [
+    [
+     "ເສື້ອ",
+     "suea"
+    ]
+   ],
+   "image": "images/w/w170.webp"
+  },
+  {
+   "id": "w171",
+   "lao": "ສົ້ງ",
+   "roman": "song",
+   "zh": "裤子",
+   "emoji": "👖",
+   "cat": "life",
+   "syllables": [
+    [
+     "ສົ້ງ",
+     "song"
+    ]
+   ],
+   "image": "images/w/w171.webp"
+  },
+  {
+   "id": "w172",
+   "lao": "ເກີບ",
+   "roman": "koep",
+   "zh": "鞋子",
+   "emoji": "👟",
+   "cat": "life",
+   "syllables": [
+    [
+     "ເກີບ",
+     "koep"
+    ]
+   ],
+   "image": "images/w/w172.webp"
+  },
+  {
+   "id": "w173",
+   "lao": "ໝວກ",
+   "roman": "muak",
+   "zh": "帽子",
+   "emoji": "🧢",
+   "cat": "life",
+   "syllables": [
+    [
+     "ໝວກ",
+     "muak"
+    ]
+   ],
+   "image": "images/w/w173.webp"
+  },
+  {
+   "id": "w174",
+   "lao": "ຜ້າເຊັດໂຕ",
+   "roman": "phaa-set-too",
+   "zh": "毛巾",
+   "emoji": "🧻",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຜ້າ",
+     "phaa"
+    ],
+    [
+     "ເຊັດ",
+     "set"
+    ],
+    [
+     "ໂຕ",
+     "too"
+    ]
+   ],
+   "image": "images/w/w174.webp"
+  },
+  {
+   "id": "w175",
+   "lao": "ສະບູ",
+   "roman": "sa-buu",
+   "zh": "肥皂",
+   "emoji": "🧼",
+   "cat": "life",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ບູ",
+     "buu"
+    ]
+   ],
+   "image": "images/w/w175.webp"
+  },
+  {
+   "id": "w176",
+   "lao": "ຢາສີແຂ້ວ",
+   "roman": "yaa-sii-khaew",
+   "zh": "牙膏",
+   "emoji": "🪥",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຢາ",
+     "yaa"
+    ],
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ແຂ້ວ",
+     "khaew"
+    ]
+   ],
+   "image": "images/w/w176.webp"
+  },
+  {
+   "id": "w177",
+   "lao": "ກະເປົາ",
+   "roman": "ka-pao",
+   "zh": "包 / 袋子",
+   "emoji": "👜",
+   "cat": "life",
+   "syllables": [
+    [
+     "ກະ",
+     "ka"
+    ],
+    [
+     "ເປົາ",
+     "pao"
+    ]
+   ],
+   "image": "images/w/w177.webp"
+  },
+  {
+   "id": "w178",
+   "lao": "ຟ້າ",
+   "roman": "faa",
+   "zh": "天空",
+   "emoji": "🌤️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຟ້າ",
+     "faa"
+    ]
+   ],
+   "image": "images/w/w178.webp"
+  },
+  {
+   "id": "w179",
+   "lao": "ດາວ",
+   "roman": "daao",
+   "zh": "星星",
+   "emoji": "⭐",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ດາວ",
+     "daao"
+    ]
+   ],
+   "image": "images/w/w179.webp"
+  },
+  {
+   "id": "w180",
+   "lao": "ເມກ",
+   "roman": "meek",
+   "zh": "云",
+   "emoji": "☁️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ເມກ",
+     "meek"
+    ]
+   ],
+   "image": "images/w/w180.webp"
+  },
+  {
+   "id": "w181",
+   "lao": "ລົມ",
+   "roman": "lom",
+   "zh": "风",
+   "emoji": "💨",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ລົມ",
+     "lom"
+    ]
+   ],
+   "image": "images/w/w181.webp"
+  },
+  {
+   "id": "w182",
+   "lao": "ຟ້າຮ້ອງ",
+   "roman": "faa-hong",
+   "zh": "打雷",
+   "emoji": "⛈️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຟ້າ",
+     "faa"
+    ],
+    [
+     "ຮ້ອງ",
+     "hong"
+    ]
+   ],
+   "image": "images/w/w182.webp"
+  },
+  {
+   "id": "w183",
+   "lao": "ແດດ",
+   "roman": "daet",
+   "zh": "阳光 / 晒",
+   "emoji": "☀️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ແດດ",
+     "daet"
+    ]
+   ],
+   "image": "images/w/w183.webp"
+  },
+  {
+   "id": "w184",
+   "lao": "ປ່າ",
+   "roman": "paa",
+   "zh": "森林",
+   "emoji": "🌳",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ປ່າ",
+     "paa"
+    ]
+   ],
+   "image": "images/w/w184.webp"
+  },
+  {
+   "id": "w185",
+   "lao": "ດິນ",
+   "roman": "din",
+   "zh": "土 / 地",
+   "emoji": "🟫",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ດິນ",
+     "din"
+    ]
+   ],
+   "image": "images/w/w185.webp"
+  },
+  {
+   "id": "w186",
+   "lao": "ຫີນ",
+   "roman": "hiin",
+   "zh": "石头",
+   "emoji": "🪨",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ຫີນ",
+     "hiin"
+    ]
+   ],
+   "image": "images/w/w186.webp"
+  },
+  {
+   "id": "w187",
+   "lao": "ທະເລ",
+   "roman": "tha-lee",
+   "zh": "海",
+   "emoji": "🌊",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ທະ",
+     "tha"
+    ],
+    [
+     "ເລ",
+     "lee"
+    ]
+   ],
+   "image": "images/w/w187.webp"
+  },
+  {
+   "id": "w188",
+   "lao": "ໜອງ",
+   "roman": "nong",
+   "zh": "湖 / 池塘",
+   "emoji": "🏞️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ໜອງ",
+     "nong"
+    ]
+   ],
+   "image": "images/w/w188.webp"
+  },
+  {
+   "id": "w189",
+   "lao": "ທົ່ງນາ",
+   "roman": "thong-naa",
+   "zh": "稻田",
+   "emoji": "🌾",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ທົ່ງ",
+     "thong"
+    ],
+    [
+     "ນາ",
+     "naa"
+    ]
+   ],
+   "image": "images/w/w189.webp"
+  },
+  {
+   "id": "w190",
+   "lao": "ຫຼັງຄາ",
+   "roman": "lang-khaa",
+   "zh": "屋顶",
+   "emoji": "🏠",
+   "cat": "life",
+   "syllables": [
+    [
+     "ຫຼັງ",
+     "lang"
+    ],
+    [
+     "ຄາ",
+     "khaa"
+    ]
+   ],
+   "image": "images/w/w190.webp"
+  },
+  {
+   "id": "w191",
+   "lao": "ໃບໄມ້",
+   "roman": "bai-mai",
+   "zh": "树叶",
+   "emoji": "🍃",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ໃບ",
+     "bai"
+    ],
+    [
+     "ໄມ້",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w191.webp"
+  },
+  {
+   "id": "w192",
+   "lao": "ລະດູຝົນ",
+   "roman": "la-duu-fon",
+   "zh": "雨季",
+   "emoji": "🌧️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ລະ",
+     "la"
+    ],
+    [
+     "ດູ",
+     "duu"
+    ],
+    [
+     "ຝົນ",
+     "fon"
+    ]
+   ],
+   "image": "images/w/w192.webp"
+  },
+  {
+   "id": "w193",
+   "lao": "ລະດູແລ້ງ",
+   "roman": "la-duu-laeng",
+   "zh": "旱季",
+   "emoji": "🏜️",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ລະ",
+     "la"
+    ],
+    [
+     "ດູ",
+     "duu"
+    ],
+    [
+     "ແລ້ງ",
+     "laeng"
+    ]
+   ],
+   "image": "images/w/w193.webp"
+  },
+  {
+   "id": "w194",
+   "lao": "ແຜ່ນດິນໄຫວ",
+   "roman": "phaen-din-wai",
+   "zh": "地震",
+   "emoji": "🌋",
+   "cat": "nature",
+   "syllables": [
+    [
+     "ແຜ່ນ",
+     "phaen"
+    ],
+    [
+     "ດິນ",
+     "din"
+    ],
+    [
+     "ໄຫວ",
+     "wai"
+    ]
+   ],
+   "image": "images/w/w194.webp"
+  },
+  {
+   "id": "w195",
+   "lao": "ສູງ",
+   "roman": "suung",
+   "zh": "高",
+   "emoji": "🦒",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ສູງ",
+     "suung"
+    ]
+   ],
+   "image": "images/w/w195.webp"
+  },
+  {
+   "id": "w196",
+   "lao": "ຕ່ຳ",
+   "roman": "tam",
+   "zh": "矮 / 低",
+   "emoji": "📏",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຕ່ຳ",
+     "tam"
+    ]
+   ],
+   "image": "images/w/w196.webp"
+  },
+  {
+   "id": "w197",
+   "lao": "ຍາວ",
+   "roman": "nyaao",
+   "zh": "长",
+   "emoji": "📐",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຍາວ",
+     "nyaao"
+    ]
+   ],
+   "image": "images/w/w197.webp"
+  },
+  {
+   "id": "w198",
+   "lao": "ສັ້ນ",
+   "roman": "san",
+   "zh": "短",
+   "emoji": "✂️",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ສັ້ນ",
+     "san"
+    ]
+   ],
+   "image": "images/w/w198.webp"
+  },
+  {
+   "id": "w199",
+   "lao": "ໜັກ",
+   "roman": "nak",
+   "zh": "重",
+   "emoji": "🏋️",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໜັກ",
+     "nak"
+    ]
+   ],
+   "image": "images/w/w199.webp"
+  },
+  {
+   "id": "w200",
+   "lao": "ເບົາ",
+   "roman": "bao",
+   "zh": "轻",
+   "emoji": "🪶",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ເບົາ",
+     "bao"
+    ]
+   ],
+   "image": "images/w/w200.webp"
+  },
+  {
+   "id": "w201",
+   "lao": "ໄວ",
+   "roman": "wai",
+   "zh": "快",
+   "emoji": "⚡",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໄວ",
+     "wai"
+    ]
+   ],
+   "image": "images/w/w201.webp"
+  },
+  {
+   "id": "w202",
+   "lao": "ຊ້າ",
+   "roman": "saa",
+   "zh": "慢",
+   "emoji": "🐢",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຊ້າ",
+     "saa"
+    ]
+   ],
+   "image": "images/w/w202.webp"
+  },
+  {
+   "id": "w203",
+   "lao": "ແພງ",
+   "roman": "phaeng",
+   "zh": "贵",
+   "emoji": "💎",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ແພງ",
+     "phaeng"
+    ]
+   ],
+   "image": "images/w/w203.webp"
+  },
+  {
+   "id": "w204",
+   "lao": "ຖືກ",
+   "roman": "thuek",
+   "zh": "便宜",
+   "emoji": "🏷️",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຖືກ",
+     "thuek"
+    ]
+   ],
+   "image": "images/w/w204.webp"
+  },
+  {
+   "id": "w205",
+   "lao": "ໃໝ່",
+   "roman": "mai",
+   "zh": "新",
+   "emoji": "✨",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໃໝ່",
+     "mai"
+    ]
+   ],
+   "image": "images/w/w205.webp"
+  },
+  {
+   "id": "w206",
+   "lao": "ເກົ່າ",
+   "roman": "kao",
+   "zh": "旧",
+   "emoji": "📦",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ເກົ່າ",
+     "kao"
+    ]
+   ],
+   "image": "images/w/w206.webp"
+  },
+  {
+   "id": "w207",
+   "lao": "ໄກ",
+   "roman": "kai",
+   "zh": "远",
+   "emoji": "🛣️",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໄກ",
+     "kai"
+    ]
+   ],
+   "image": "images/w/w207.webp"
+  },
+  {
+   "id": "w208",
+   "lao": "ໃກ້",
+   "roman": "kai",
+   "zh": "近",
+   "emoji": "📍",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໃກ້",
+     "kai"
+    ]
+   ],
+   "image": "images/w/w208.webp"
+  },
+  {
+   "id": "w209",
+   "lao": "ຫຼາຍ",
+   "roman": "laai",
+   "zh": "多",
+   "emoji": "🔢",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຫຼາຍ",
+     "laai"
+    ]
+   ],
+   "image": "images/w/w209.webp"
+  },
+  {
+   "id": "w210",
+   "lao": "ໜ້ອຍ",
+   "roman": "noi",
+   "zh": "少",
+   "emoji": "🤏",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ໜ້ອຍ",
+     "noi"
+    ]
+   ],
+   "image": "images/w/w210.webp"
+  },
+  {
+   "id": "w211",
+   "lao": "ກວ້າງ",
+   "roman": "kwaang",
+   "zh": "宽",
+   "emoji": "🌊",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ກວ້າງ",
+     "kwaang"
+    ]
+   ],
+   "image": "images/w/w211.webp"
+  },
+  {
+   "id": "w212",
+   "lao": "ແຄບ",
+   "roman": "khaep",
+   "zh": "窄",
+   "emoji": "🚪",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ແຄບ",
+     "khaep"
+    ]
+   ],
+   "image": "images/w/w212.webp"
+  },
+  {
+   "id": "w213",
+   "lao": "ອ້ວນ",
+   "roman": "uan",
+   "zh": "胖",
+   "emoji": "🐷",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ອ້ວນ",
+     "uan"
+    ]
+   ],
+   "image": "images/w/w213.webp"
+  },
+  {
+   "id": "w214",
+   "lao": "ຜອມ",
+   "roman": "phom",
+   "zh": "瘦",
+   "emoji": "🥢",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຜອມ",
+     "phom"
+    ]
+   ],
+   "image": "images/w/w214.webp"
+  },
+  {
+   "id": "w215",
+   "lao": "ສະອາດ",
+   "roman": "sa-aat",
+   "zh": "干净",
+   "emoji": "🧼",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ອາດ",
+     "aat"
+    ]
+   ],
+   "image": "images/w/w215.webp"
+  },
+  {
+   "id": "w216",
+   "lao": "ເປື້ອນ",
+   "roman": "puean",
+   "zh": "脏",
+   "emoji": "🪣",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ເປື້ອນ",
+     "puean"
+    ]
+   ],
+   "image": "images/w/w216.webp"
+  },
+  {
+   "id": "w217",
+   "lao": "ງ່າຍ",
+   "roman": "ngaai",
+   "zh": "容易",
+   "emoji": "👌",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ງ່າຍ",
+     "ngaai"
+    ]
+   ],
+   "image": "images/w/w217.webp"
+  },
+  {
+   "id": "w218",
+   "lao": "ຍາກ",
+   "roman": "nyaak",
+   "zh": "难",
+   "emoji": "🧗",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ຍາກ",
+     "nyaak"
+    ]
+   ],
+   "image": "images/w/w218.webp"
+  },
+  {
+   "id": "w219",
+   "lao": "ແຂງ",
+   "roman": "khaeng",
+   "zh": "硬",
+   "emoji": "🪨",
+   "cat": "adj",
+   "syllables": [
+    [
+     "ແຂງ",
+     "khaeng"
+    ]
+   ],
+   "image": "images/w/w219.webp"
+  },
+  {
+   "id": "w220",
+   "lao": "ມາ",
+   "roman": "maa",
+   "zh": "来",
+   "emoji": "🫱",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ມາ",
+     "maa"
+    ]
+   ],
+   "image": "images/w/w220.webp"
+  },
+  {
+   "id": "w221",
+   "lao": "ເຫັນ",
+   "roman": "hen",
+   "zh": "看见",
+   "emoji": "👀",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເຫັນ",
+     "hen"
+    ]
+   ],
+   "image": "images/w/w221.webp"
+  },
+  {
+   "id": "w222",
+   "lao": "ຟັງ",
+   "roman": "fang",
+   "zh": "听",
+   "emoji": "👂",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຟັງ",
+     "fang"
+    ]
+   ],
+   "image": "images/w/w222.webp"
+  },
+  {
+   "id": "w223",
+   "lao": "ດື່ມ",
+   "roman": "duem",
+   "zh": "喝",
+   "emoji": "🥤",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ດື່ມ",
+     "duem"
+    ]
+   ],
+   "image": "images/w/w223.webp"
+  },
+  {
+   "id": "w224",
+   "lao": "ຍ່າງ",
+   "roman": "nyaang",
+   "zh": "走",
+   "emoji": "🚶",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຍ່າງ",
+     "nyaang"
+    ]
+   ],
+   "image": "images/w/w224.webp"
+  },
+  {
+   "id": "w225",
+   "lao": "ແລ່ນ",
+   "roman": "laen",
+   "zh": "跑",
+   "emoji": "🏃",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ແລ່ນ",
+     "laen"
+    ]
+   ],
+   "image": "images/w/w225.webp"
+  },
+  {
+   "id": "w226",
+   "lao": "ນັ່ງ",
+   "roman": "nang",
+   "zh": "坐",
+   "emoji": "🪑",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ນັ່ງ",
+     "nang"
+    ]
+   ],
+   "image": "images/w/w226.webp"
+  },
+  {
+   "id": "w227",
+   "lao": "ຂຽນ",
+   "roman": "khian",
+   "zh": "写",
+   "emoji": "✍️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຂຽນ",
+     "khian"
+    ]
+   ],
+   "image": "images/w/w227.webp"
+  },
+  {
+   "id": "w228",
+   "lao": "ອ່ານ",
+   "roman": "aan",
+   "zh": "读",
+   "emoji": "📖",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ອ່ານ",
+     "aan"
+    ]
+   ],
+   "image": "images/w/w228.webp"
+  },
+  {
+   "id": "w229",
+   "lao": "ລ້າງ",
+   "roman": "laang",
+   "zh": "洗",
+   "emoji": "🧼",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ລ້າງ",
+     "laang"
+    ]
+   ],
+   "image": "images/w/w229.webp"
+  },
+  {
+   "id": "w230",
+   "lao": "ເຮັດ",
+   "roman": "het",
+   "zh": "做",
+   "emoji": "🛠️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເຮັດ",
+     "het"
+    ]
+   ],
+   "image": "images/w/w230.webp"
+  },
+  {
+   "id": "w231",
+   "lao": "ໃຫ້",
+   "roman": "hai",
+   "zh": "给",
+   "emoji": "🎁",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ໃຫ້",
+     "hai"
+    ]
+   ],
+   "image": "images/w/w231.webp"
+  },
+  {
+   "id": "w232",
+   "lao": "ຢືນ",
+   "roman": "yuen",
+   "zh": "站",
+   "emoji": "🧍",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຢືນ",
+     "yuen"
+    ]
+   ],
+   "image": "images/w/w232.webp"
+  },
+  {
+   "id": "w233",
+   "lao": "ຢູ່",
+   "roman": "yuu",
+   "zh": "在 / 住",
+   "emoji": "🏠",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຢູ່",
+     "yuu"
+    ]
+   ],
+   "image": "images/w/w233.webp"
+  },
+  {
+   "id": "w234",
+   "lao": "ເປີດ",
+   "roman": "poet",
+   "zh": "打开 / 开",
+   "emoji": "🔓",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເປີດ",
+     "poet"
+    ]
+   ],
+   "image": "images/w/w234.webp"
+  },
+  {
+   "id": "w235",
+   "lao": "ປິດ",
+   "roman": "pit",
+   "zh": "关闭 / 关",
+   "emoji": "🔒",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ປິດ",
+     "pit"
+    ]
+   ],
+   "image": "images/w/w235.webp"
+  },
+  {
+   "id": "w236",
+   "lao": "ເຂົ້າໄປ",
+   "roman": "khao-pai",
+   "zh": "进去",
+   "emoji": "🚪",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເຂົ້າ",
+     "khao"
+    ],
+    [
+     "ໄປ",
+     "pai"
+    ]
+   ],
+   "image": "images/w/w236.webp"
+  },
+  {
+   "id": "w237",
+   "lao": "ອອກ",
+   "roman": "ook",
+   "zh": "出去 / 出",
+   "emoji": "🚪",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ອອກ",
+     "ook"
+    ]
+   ],
+   "image": "images/w/w237.webp"
+  },
+  {
+   "id": "w238",
+   "lao": "ຂຶ້ນ",
+   "roman": "khuen",
+   "zh": "上 / 上去",
+   "emoji": "⬆️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຂຶ້ນ",
+     "khuen"
+    ]
+   ],
+   "image": "images/w/w238.webp"
+  },
+  {
+   "id": "w239",
+   "lao": "ລົງ",
+   "roman": "long",
+   "zh": "下 / 下来",
+   "emoji": "⬇️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ລົງ",
+     "long"
+    ]
+   ],
+   "image": "images/w/w239.webp"
+  },
+  {
+   "id": "w240",
+   "lao": "ມອງ",
+   "roman": "mong",
+   "zh": "看 / 望",
+   "emoji": "👁️",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ມອງ",
+     "mong"
+    ]
+   ],
+   "image": "images/w/w240.webp"
+  },
+  {
+   "id": "w241",
+   "lao": "ຮ້ອງໄຫ້",
+   "roman": "hong-hai",
+   "zh": "哭",
+   "emoji": "😭",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຮ້ອງ",
+     "hong"
+    ],
+    [
+     "ໄຫ້",
+     "hai"
+    ]
+   ],
+   "image": "images/w/w241.webp"
+  },
+  {
+   "id": "w242",
+   "lao": "ຮ້ອງເພງ",
+   "roman": "hong-pheng",
+   "zh": "唱歌",
+   "emoji": "🎤",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຮ້ອງ",
+     "hong"
+    ],
+    [
+     "ເພງ",
+     "pheng"
+    ]
+   ],
+   "image": "images/w/w242.webp"
+  },
+  {
+   "id": "w243",
+   "lao": "ເຕັ້ນ",
+   "roman": "ten",
+   "zh": "跳舞",
+   "emoji": "💃",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ເຕັ້ນ",
+     "ten"
+    ]
+   ],
+   "image": "images/w/w243.webp"
+  },
+  {
+   "id": "w244",
+   "lao": "ຫຼິ້ນ",
+   "roman": "lin",
+   "zh": "玩",
+   "emoji": "🎮",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຫຼິ້ນ",
+     "lin"
+    ]
+   ],
+   "image": "images/w/w244.webp"
+  },
+  {
+   "id": "w245",
+   "lao": "ຊອກຫາ",
+   "roman": "sok-haa",
+   "zh": "寻找",
+   "emoji": "🔍",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຊອກ",
+     "sok"
+    ],
+    [
+     "ຫາ",
+     "haa"
+    ]
+   ],
+   "image": "images/w/w245.webp"
+  },
+  {
+   "id": "w246",
+   "lao": "ພົບ",
+   "roman": "phop",
+   "zh": "遇见 / 找到",
+   "emoji": "🤝",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ພົບ",
+     "phop"
+    ]
+   ],
+   "image": "images/w/w246.webp"
+  },
+  {
+   "id": "w247",
+   "lao": "ຖາມ",
+   "roman": "thaam",
+   "zh": "问",
+   "emoji": "❓",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຖາມ",
+     "thaam"
+    ]
+   ],
+   "image": "images/w/w247.webp"
+  },
+  {
+   "id": "w248",
+   "lao": "ຕອບ",
+   "roman": "top",
+   "zh": "回答",
+   "emoji": "💬",
+   "cat": "verb",
+   "syllables": [
+    [
+     "ຕອບ",
+     "top"
+    ]
+   ],
+   "image": "images/w/w248.webp"
+  },
+  {
+   "id": "w249",
+   "lao": "ອ້າຍ",
+   "roman": "aai",
+   "zh": "哥哥",
+   "emoji": "👨",
+   "cat": "family",
+   "syllables": [
+    [
+     "ອ້າຍ",
+     "aai"
+    ]
+   ],
+   "image": "images/w/w249.webp"
+  },
+  {
+   "id": "w250",
+   "lao": "ເອື້ອຍ",
+   "roman": "ueai",
+   "zh": "姐姐",
+   "emoji": "👩",
+   "cat": "family",
+   "syllables": [
+    [
+     "ເອື້ອຍ",
+     "ueai"
+    ]
+   ],
+   "image": "images/w/w250.webp"
+  },
+  {
+   "id": "w251",
+   "lao": "ນ້ອງ",
+   "roman": "noong",
+   "zh": "弟弟 / 妹妹",
+   "emoji": "🧒",
+   "cat": "family",
+   "syllables": [
+    [
+     "ນ້ອງ",
+     "noong"
+    ]
+   ],
+   "image": "images/w/w251.webp"
+  },
+  {
+   "id": "w252",
+   "lao": "ປູ່",
+   "roman": "puu",
+   "zh": "爷爷",
+   "emoji": "👴",
+   "cat": "family",
+   "syllables": [
+    [
+     "ປູ່",
+     "puu"
+    ]
+   ],
+   "image": "images/w/w252.webp"
+  },
+  {
+   "id": "w253",
+   "lao": "ຍ່າ",
+   "roman": "nyaa",
+   "zh": "奶奶",
+   "emoji": "👵",
+   "cat": "family",
+   "syllables": [
+    [
+     "ຍ່າ",
+     "nyaa"
+    ]
+   ],
+   "image": "images/w/w253.webp"
+  },
+  {
+   "id": "w254",
+   "lao": "ຍາຍ",
+   "roman": "nyaai",
+   "zh": "外婆",
+   "emoji": "👵",
+   "cat": "family",
+   "syllables": [
+    [
+     "ຍາຍ",
+     "nyaai"
+    ]
+   ],
+   "image": "images/w/w254.webp"
+  },
+  {
+   "id": "w255",
+   "lao": "ລູກ",
+   "roman": "luuk",
+   "zh": "孩子 / 子女",
+   "emoji": "👶",
+   "cat": "family",
+   "syllables": [
+    [
+     "ລູກ",
+     "luuk"
+    ]
+   ],
+   "image": "images/w/w255.webp"
+  },
+  {
+   "id": "w256",
+   "lao": "ຜົວ",
+   "roman": "phua",
+   "zh": "丈夫",
+   "emoji": "🤵",
+   "cat": "family",
+   "syllables": [
+    [
+     "ຜົວ",
+     "phua"
+    ]
+   ],
+   "image": "images/w/w256.webp"
+  },
+  {
+   "id": "w257",
+   "lao": "ເມຍ",
+   "roman": "mia",
+   "zh": "妻子",
+   "emoji": "👰",
+   "cat": "family",
+   "syllables": [
+    [
+     "ເມຍ",
+     "mia"
+    ]
+   ],
+   "image": "images/w/w257.webp"
+  },
+  {
+   "id": "w258",
+   "lao": "ຄູ",
+   "roman": "khuu",
+   "zh": "老师",
+   "emoji": "🧑‍🏫",
+   "cat": "family",
+   "syllables": [
+    [
+     "ຄູ",
+     "khuu"
+    ]
+   ],
+   "image": "images/w/w258.webp"
+  },
+  {
+   "id": "w259",
+   "lao": "ໝໍ",
+   "roman": "mor",
+   "zh": "医生",
+   "emoji": "🧑‍⚕️",
+   "cat": "family",
+   "syllables": [
+    [
+     "ໝໍ",
+     "mor"
+    ]
+   ],
+   "image": "images/w/w259.webp"
+  },
+  {
+   "id": "w260",
+   "lao": "ຕຳຫຼວດ",
+   "roman": "tam-luat",
+   "zh": "警察",
+   "emoji": "👮",
+   "cat": "family",
+   "syllables": [
+    [
+     "ຕຳ",
+     "tam"
+    ],
+    [
+     "ຫຼວດ",
+     "luat"
+    ]
+   ],
+   "image": "images/w/w260.webp"
+  },
+  {
+   "id": "w261",
+   "lao": "ທະຫານ",
+   "roman": "tha-haan",
+   "zh": "军人",
+   "emoji": "🪖",
+   "cat": "family",
+   "syllables": [
+    [
+     "ທະ",
+     "tha"
+    ],
+    [
+     "ຫານ",
+     "haan"
+    ]
+   ],
+   "image": "images/w/w261.webp"
+  },
+  {
+   "id": "w262",
+   "lao": "ພະນັກງານ",
+   "roman": "pha-nak-ngaan",
+   "zh": "职员 / 公务员",
+   "emoji": "🧑‍💼",
+   "cat": "family",
+   "syllables": [
+    [
+     "ພະ",
+     "pha"
+    ],
+    [
+     "ນັກ",
+     "nak"
+    ],
+    [
+     "ງານ",
+     "ngaan"
+    ]
+   ],
+   "image": "images/w/w262.webp"
+  },
+  {
+   "id": "w263",
+   "lao": "ກຳມະກອນ",
+   "roman": "kam-ma-kon",
+   "zh": "工人",
+   "emoji": "👷",
+   "cat": "family",
+   "syllables": [
+    [
+     "ກຳ",
+     "kam"
+    ],
+    [
+     "ມະ",
+     "ma"
+    ],
+    [
+     "ກອນ",
+     "kon"
+    ]
+   ],
+   "image": "images/w/w263.webp"
+  },
+  {
+   "id": "w264",
+   "lao": "ສູນ",
+   "roman": "suun",
+   "zh": "零",
+   "emoji": "0️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ສູນ",
+     "suun"
+    ]
+   ],
+   "image": "images/w/w264.webp"
+  },
+  {
+   "id": "w265",
+   "lao": "ໜຶ່ງ",
+   "roman": "nueng",
+   "zh": "一",
+   "emoji": "1️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ໜຶ່ງ",
+     "nueng"
+    ]
+   ],
+   "image": "images/w/w265.webp"
+  },
+  {
+   "id": "w266",
+   "lao": "ສອງ",
+   "roman": "soong",
+   "zh": "二",
+   "emoji": "2️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ສອງ",
+     "soong"
+    ]
+   ],
+   "image": "images/w/w266.webp"
+  },
+  {
+   "id": "w267",
+   "lao": "ສາມ",
+   "roman": "saam",
+   "zh": "三",
+   "emoji": "3️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ສາມ",
+     "saam"
+    ]
+   ],
+   "image": "images/w/w267.webp"
+  },
+  {
+   "id": "w268",
+   "lao": "ສີ່",
+   "roman": "sii",
+   "zh": "四",
+   "emoji": "4️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ສີ່",
+     "sii"
+    ]
+   ],
+   "image": "images/w/w268.webp"
+  },
+  {
+   "id": "w269",
+   "lao": "ຫ້າ",
+   "roman": "haa",
+   "zh": "五",
+   "emoji": "5️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ຫ້າ",
+     "haa"
+    ]
+   ],
+   "image": "images/w/w269.webp"
+  },
+  {
+   "id": "w270",
+   "lao": "ຫົກ",
+   "roman": "hok",
+   "zh": "六",
+   "emoji": "6️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ຫົກ",
+     "hok"
+    ]
+   ],
+   "image": "images/w/w270.webp"
+  },
+  {
+   "id": "w271",
+   "lao": "ເຈັດ",
+   "roman": "jet",
+   "zh": "七",
+   "emoji": "7️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ເຈັດ",
+     "jet"
+    ]
+   ],
+   "image": "images/w/w271.webp"
+  },
+  {
+   "id": "w272",
+   "lao": "ແປດ",
+   "roman": "paet",
+   "zh": "八",
+   "emoji": "8️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ແປດ",
+     "paet"
+    ]
+   ],
+   "image": "images/w/w272.webp"
+  },
+  {
+   "id": "w273",
+   "lao": "ເກົ້າ",
+   "roman": "kao",
+   "zh": "九",
+   "emoji": "9️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ເກົ້າ",
+     "kao"
+    ]
+   ],
+   "image": "images/w/w273.webp"
+  },
+  {
+   "id": "w274",
+   "lao": "ສິບ",
+   "roman": "sip",
+   "zh": "十",
+   "emoji": "🔟",
+   "cat": "num",
+   "syllables": [
+    [
+     "ສິບ",
+     "sip"
+    ]
+   ],
+   "image": "images/w/w274.webp"
+  },
+  {
+   "id": "w275",
+   "lao": "ຊາວ",
+   "roman": "saao",
+   "zh": "二十",
+   "emoji": "2️⃣0️⃣",
+   "cat": "num",
+   "syllables": [
+    [
+     "ຊາວ",
+     "saao"
+    ]
+   ],
+   "image": "images/w/w275.webp"
+  },
+  {
+   "id": "w276",
+   "lao": "ຮ້ອຍ",
+   "roman": "hooi",
+   "zh": "百",
+   "emoji": "💯",
+   "cat": "num",
+   "syllables": [
+    [
+     "ຮ້ອຍ",
+     "hooi"
+    ]
+   ],
+   "image": "images/w/w276.webp"
+  },
+  {
+   "id": "w277",
+   "lao": "ພັນ",
+   "roman": "phan",
+   "zh": "千",
+   "emoji": "🔢",
+   "cat": "num",
+   "syllables": [
+    [
+     "ພັນ",
+     "phan"
+    ]
+   ],
+   "image": "images/w/w277.webp"
+  },
+  {
+   "id": "w278",
+   "lao": "ຈັກ",
+   "roman": "jak",
+   "zh": "多少",
+   "emoji": "❓",
+   "cat": "num",
+   "syllables": [
+    [
+     "ຈັກ",
+     "jak"
+    ]
+   ],
+   "image": "images/w/w278.webp"
+  },
+  {
+   "id": "w279",
+   "lao": "ທີ່ໜຶ່ງ",
+   "roman": "thii-nueng",
+   "zh": "第一",
+   "emoji": "🥇",
+   "cat": "num",
+   "syllables": [
+    [
+     "ທີ່",
+     "thii"
+    ],
+    [
+     "ໜຶ່ງ",
+     "nueng"
+    ]
+   ],
+   "image": "images/w/w279.webp"
+  },
+  {
+   "id": "w280",
+   "lao": "ເຄິ່ງ",
+   "roman": "khoeng",
+   "zh": "一半",
+   "emoji": "➗",
+   "cat": "num",
+   "syllables": [
+    [
+     "ເຄິ່ງ",
+     "khoeng"
+    ]
+   ],
+   "image": "images/w/w280.webp"
+  },
+  {
+   "id": "w281",
+   "lao": "ທັງໝົດ",
+   "roman": "thang-mot",
+   "zh": "全部",
+   "emoji": "🧮",
+   "cat": "num",
+   "syllables": [
+    [
+     "ທັງ",
+     "thang"
+    ],
+    [
+     "ໝົດ",
+     "mot"
+    ]
+   ],
+   "image": "images/w/w281.webp"
+  },
+  {
+   "id": "w282",
+   "lao": "ຫົວ",
+   "roman": "hua",
+   "zh": "头",
+   "emoji": "🧠",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຫົວ",
+     "hua"
+    ]
+   ],
+   "image": "images/w/w282.webp"
+  },
+  {
+   "id": "w283",
+   "lao": "ຕາ",
+   "roman": "taa",
+   "zh": "眼睛",
+   "emoji": "👁️",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຕາ",
+     "taa"
+    ]
+   ],
+   "image": "images/w/w283.webp"
+  },
+  {
+   "id": "w284",
+   "lao": "ຫູ",
+   "roman": "huu",
+   "zh": "耳朵",
+   "emoji": "👂",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຫູ",
+     "huu"
+    ]
+   ],
+   "image": "images/w/w284.webp"
+  },
+  {
+   "id": "w285",
+   "lao": "ດັງ",
+   "roman": "dang",
+   "zh": "鼻子",
+   "emoji": "👃",
+   "cat": "body",
+   "syllables": [
+    [
+     "ດັງ",
+     "dang"
+    ]
+   ],
+   "image": "images/w/w285.webp"
+  },
+  {
+   "id": "w286",
+   "lao": "ປາກ",
+   "roman": "paak",
+   "zh": "嘴",
+   "emoji": "👄",
+   "cat": "body",
+   "syllables": [
+    [
+     "ປາກ",
+     "paak"
+    ]
+   ],
+   "image": "images/w/w286.webp"
+  },
+  {
+   "id": "w287",
+   "lao": "ແຂ້ວ",
+   "roman": "khaew",
+   "zh": "牙齿",
+   "emoji": "🦷",
+   "cat": "body",
+   "syllables": [
+    [
+     "ແຂ້ວ",
+     "khaew"
+    ]
+   ],
+   "image": "images/w/w287.webp"
+  },
+  {
+   "id": "w288",
+   "lao": "ລີ້ນ",
+   "roman": "liin",
+   "zh": "舌头",
+   "emoji": "👅",
+   "cat": "body",
+   "syllables": [
+    [
+     "ລີ້ນ",
+     "liin"
+    ]
+   ],
+   "image": "images/w/w288.webp"
+  },
+  {
+   "id": "w289",
+   "lao": "ຄໍ",
+   "roman": "khor",
+   "zh": "脖子",
+   "emoji": "🧣",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຄໍ",
+     "khor"
+    ]
+   ],
+   "image": "images/w/w289.webp"
+  },
+  {
+   "id": "w290",
+   "lao": "ມື",
+   "roman": "mue",
+   "zh": "手",
+   "emoji": "✋",
+   "cat": "body",
+   "syllables": [
+    [
+     "ມື",
+     "mue"
+    ]
+   ],
+   "image": "images/w/w290.webp"
+  },
+  {
+   "id": "w291",
+   "lao": "ນິ້ວມື",
+   "roman": "niu-mue",
+   "zh": "手指",
+   "emoji": "👆",
+   "cat": "body",
+   "syllables": [
+    [
+     "ນິ້ວ",
+     "niu"
+    ],
+    [
+     "ມື",
+     "mue"
+    ]
+   ],
+   "image": "images/w/w291.webp"
+  },
+  {
+   "id": "w292",
+   "lao": "ແຂນ",
+   "roman": "khaen",
+   "zh": "胳膊",
+   "emoji": "💪",
+   "cat": "body",
+   "syllables": [
+    [
+     "ແຂນ",
+     "khaen"
+    ]
+   ],
+   "image": "images/w/w292.webp"
+  },
+  {
+   "id": "w293",
+   "lao": "ຕີນ",
+   "roman": "tiin",
+   "zh": "脚",
+   "emoji": "🦶",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຕີນ",
+     "tiin"
+    ]
+   ],
+   "image": "images/w/w293.webp"
+  },
+  {
+   "id": "w294",
+   "lao": "ຂາ",
+   "roman": "khaa",
+   "zh": "腿",
+   "emoji": "🦵",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຂາ",
+     "khaa"
+    ]
+   ],
+   "image": "images/w/w294.webp"
+  },
+  {
+   "id": "w295",
+   "lao": "ເຂົ່າ",
+   "roman": "khao",
+   "zh": "膝盖",
+   "emoji": "🦵",
+   "cat": "body",
+   "syllables": [
+    [
+     "ເຂົ່າ",
+     "khao"
+    ]
+   ],
+   "image": "images/w/w295.webp"
+  },
+  {
+   "id": "w296",
+   "lao": "ຫຼັງ",
+   "roman": "lang",
+   "zh": "背",
+   "emoji": "🔙",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຫຼັງ",
+     "lang"
+    ]
+   ],
+   "image": "images/w/w296.webp"
+  },
+  {
+   "id": "w297",
+   "lao": "ທ້ອງ",
+   "roman": "thong",
+   "zh": "肚子",
+   "emoji": "🫃",
+   "cat": "body",
+   "syllables": [
+    [
+     "ທ້ອງ",
+     "thong"
+    ]
+   ],
+   "image": "images/w/w297.webp"
+  },
+  {
+   "id": "w298",
+   "lao": "ໃຈ",
+   "roman": "jai",
+   "zh": "心",
+   "emoji": "❤️",
+   "cat": "body",
+   "syllables": [
+    [
+     "ໃຈ",
+     "jai"
+    ]
+   ],
+   "image": "images/w/w298.webp"
+  },
+  {
+   "id": "w299",
+   "lao": "ຜົມ",
+   "roman": "phom",
+   "zh": "头发",
+   "emoji": "💇",
+   "cat": "body",
+   "syllables": [
+    [
+     "ຜົມ",
+     "phom"
+    ]
+   ],
+   "image": "images/w/w299.webp"
+  },
+  {
+   "id": "w300",
+   "lao": "ສີແດງ",
+   "roman": "sii-daeng",
+   "zh": "红色",
+   "emoji": "🔴",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ແດງ",
+     "daeng"
+    ]
+   ],
+   "image": "images/w/w300.webp"
+  },
+  {
+   "id": "w301",
+   "lao": "ສີຂຽວ",
+   "roman": "sii-khiao",
+   "zh": "绿色",
+   "emoji": "🟢",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ຂຽວ",
+     "khiao"
+    ]
+   ],
+   "image": "images/w/w301.webp"
+  },
+  {
+   "id": "w302",
+   "lao": "ສີເຫຼືອງ",
+   "roman": "sii-lueang",
+   "zh": "黄色",
+   "emoji": "🟡",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ເຫຼືອງ",
+     "lueang"
+    ]
+   ],
+   "image": "images/w/w302.webp"
+  },
+  {
+   "id": "w303",
+   "lao": "ສີຟ້າ",
+   "roman": "sii-faa",
+   "zh": "蓝色",
+   "emoji": "🔵",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ຟ້າ",
+     "faa"
+    ]
+   ],
+   "image": "images/w/w303.webp"
+  },
+  {
+   "id": "w304",
+   "lao": "ສີດຳ",
+   "roman": "sii-dam",
+   "zh": "黑色",
+   "emoji": "⚫",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ດຳ",
+     "dam"
+    ]
+   ],
+   "image": "images/w/w304.webp"
+  },
+  {
+   "id": "w305",
+   "lao": "ສີຂາວ",
+   "roman": "sii-khaao",
+   "zh": "白色",
+   "emoji": "⚪",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ຂາວ",
+     "khaao"
+    ]
+   ],
+   "image": "images/w/w305.webp"
+  },
+  {
+   "id": "w306",
+   "lao": "ສີບົວ",
+   "roman": "sii-bua",
+   "zh": "粉色",
+   "emoji": "🌸",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ບົວ",
+     "bua"
+    ]
+   ],
+   "image": "images/w/w306.webp"
+  },
+  {
+   "id": "w307",
+   "lao": "ສີສົ້ມ",
+   "roman": "sii-som",
+   "zh": "橙色",
+   "emoji": "🟠",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ສົ້ມ",
+     "som"
+    ]
+   ],
+   "image": "images/w/w307.webp"
+  },
+  {
+   "id": "w308",
+   "lao": "ສີມ່ວງ",
+   "roman": "sii-muang",
+   "zh": "紫色",
+   "emoji": "🟣",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ມ່ວງ",
+     "muang"
+    ]
+   ],
+   "image": "images/w/w308.webp"
+  },
+  {
+   "id": "w309",
+   "lao": "ສີນ້ຳຕານ",
+   "roman": "sii-nam-taan",
+   "zh": "棕色",
+   "emoji": "🟤",
+   "cat": "color",
+   "syllables": [
+    [
+     "ສີ",
+     "sii"
+    ],
+    [
+     "ນ້ຳ",
+     "nam"
+    ],
+    [
+     "ຕານ",
+     "taan"
+    ]
+   ],
+   "image": "images/w/w309.webp"
+  },
+  {
+   "id": "w310",
+   "lao": "ມື້ອື່ນ",
+   "roman": "mue-uen",
+   "zh": "明天",
+   "emoji": "🌅",
+   "cat": "time",
+   "syllables": [
+    [
+     "ມື້",
+     "mue"
+    ],
+    [
+     "ອື່ນ",
+     "uen"
+    ]
+   ],
+   "image": "images/w/w310.webp"
+  },
+  {
+   "id": "w311",
+   "lao": "ມື້ວານ",
+   "roman": "mue-waan",
+   "zh": "昨天",
+   "emoji": "🌇",
+   "cat": "time",
+   "syllables": [
+    [
+     "ມື້",
+     "mue"
+    ],
+    [
+     "ວານ",
+     "waan"
+    ]
+   ],
+   "image": "images/w/w311.webp"
+  },
+  {
+   "id": "w312",
+   "lao": "ຕອນເຊົ້າ",
+   "roman": "ton-sao",
+   "zh": "早上",
+   "emoji": "🌄",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຕອນ",
+     "ton"
+    ],
+    [
+     "ເຊົ້າ",
+     "sao"
+    ]
+   ],
+   "image": "images/w/w312.webp"
+  },
+  {
+   "id": "w313",
+   "lao": "ຕອນແລງ",
+   "roman": "ton-laeng",
+   "zh": "晚上",
+   "emoji": "🌃",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຕອນ",
+     "ton"
+    ],
+    [
+     "ແລງ",
+     "laeng"
+    ]
+   ],
+   "image": "images/w/w313.webp"
+  },
+  {
+   "id": "w314",
+   "lao": "ອາທິດ",
+   "roman": "aa-thit",
+   "zh": "星期 / 周",
+   "emoji": "📅",
+   "cat": "time",
+   "syllables": [
+    [
+     "ອາ",
+     "aa"
+    ],
+    [
+     "ທິດ",
+     "thit"
+    ]
+   ],
+   "image": "images/w/w314.webp"
+  },
+  {
+   "id": "w315",
+   "lao": "ປີ",
+   "roman": "pii",
+   "zh": "年",
+   "emoji": "🗓️",
+   "cat": "time",
+   "syllables": [
+    [
+     "ປີ",
+     "pii"
+    ]
+   ],
+   "image": "images/w/w315.webp"
+  },
+  {
+   "id": "w316",
+   "lao": "ຕອນນີ້",
+   "roman": "ton-nii",
+   "zh": "现在",
+   "emoji": "⏰",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຕອນ",
+     "ton"
+    ],
+    [
+     "ນີ້",
+     "nii"
+    ]
+   ],
+   "image": "images/w/w316.webp"
+  },
+  {
+   "id": "w317",
+   "lao": "ຊົ່ວໂມງ",
+   "roman": "sua-moong",
+   "zh": "小时",
+   "emoji": "🕐",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຊົ່ວ",
+     "sua"
+    ],
+    [
+     "ໂມງ",
+     "moong"
+    ]
+   ],
+   "image": "images/w/w317.webp"
+  },
+  {
+   "id": "w318",
+   "lao": "ມື້ຄືນ",
+   "roman": "mue-khuen",
+   "zh": "昨晚",
+   "emoji": "🌙",
+   "cat": "time",
+   "syllables": [
+    [
+     "ມື້",
+     "mue"
+    ],
+    [
+     "ຄືນ",
+     "khuen"
+    ]
+   ],
+   "image": "images/w/w318.webp"
+  },
+  {
+   "id": "w319",
+   "lao": "ຕອນບ່າຍ",
+   "roman": "ton-baai",
+   "zh": "下午",
+   "emoji": "🌞",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຕອນ",
+     "ton"
+    ],
+    [
+     "ບ່າຍ",
+     "baai"
+    ]
+   ],
+   "image": "images/w/w319.webp"
+  },
+  {
+   "id": "w320",
+   "lao": "ຕອນທ່ຽງ",
+   "roman": "ton-thiang",
+   "zh": "中午",
+   "emoji": "☀️",
+   "cat": "time",
+   "syllables": [
+    [
+     "ຕອນ",
+     "ton"
+    ],
+    [
+     "ທ່ຽງ",
+     "thiang"
+    ]
+   ],
+   "image": "images/w/w320.webp"
+  },
+  {
+   "id": "w321",
+   "lao": "ອາທິດໜ້າ",
+   "roman": "aa-thit-naa",
+   "zh": "下周",
+   "emoji": "📆",
+   "cat": "time",
+   "syllables": [
+    [
+     "ອາ",
+     "aa"
+    ],
+    [
+     "ທິດ",
+     "thit"
+    ],
+    [
+     "ໜ້າ",
+     "naa"
+    ]
+   ],
+   "image": "images/w/w321.webp"
+  },
+  {
+   "id": "w322",
+   "lao": "ປີໜ້າ",
+   "roman": "pii-naa",
+   "zh": "明年",
+   "emoji": "🎆",
+   "cat": "time",
+   "syllables": [
+    [
+     "ປີ",
+     "pii"
+    ],
+    [
+     "ໜ້າ",
+     "naa"
+    ]
+   ],
+   "image": "images/w/w322.webp"
+  },
+  {
+   "id": "w323",
+   "lao": "ສະໜາມບິນ",
+   "roman": "sa-naam-bin",
+   "zh": "机场",
+   "emoji": "✈️",
+   "cat": "place",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ໜາມ",
+     "naam"
+    ],
+    [
+     "ບິນ",
+     "bin"
+    ]
+   ],
+   "image": "images/w/w323.webp"
+  },
+  {
+   "id": "w324",
+   "lao": "ທະນາຄານ",
+   "roman": "tha-naa-khaan",
+   "zh": "银行",
+   "emoji": "🏦",
+   "cat": "place",
+   "syllables": [
+    [
+     "ທະ",
+     "tha"
+    ],
+    [
+     "ນາ",
+     "naa"
+    ],
+    [
+     "ຄານ",
+     "khaan"
+    ]
+   ],
+   "image": "images/w/w324.webp"
+  },
+  {
+   "id": "w325",
+   "lao": "ຮ້ານອາຫານ",
+   "roman": "haan-aa-haan",
+   "zh": "餐厅",
+   "emoji": "🍽️",
+   "cat": "place",
+   "syllables": [
+    [
+     "ຮ້ານ",
+     "haan"
+    ],
+    [
+     "ອາ",
+     "aa"
+    ],
+    [
+     "ຫານ",
+     "haan"
+    ]
+   ],
+   "image": "images/w/w325.webp"
+  },
+  {
+   "id": "w326",
+   "lao": "ວັດ",
+   "roman": "wat",
+   "zh": "寺庙",
+   "emoji": "🛕",
+   "cat": "place",
+   "syllables": [
+    [
+     "ວັດ",
+     "wat"
+    ]
+   ],
+   "image": "images/w/w326.webp"
+  },
+  {
+   "id": "w327",
+   "lao": "ໂຮງແຮມ",
+   "roman": "hoong-haem",
+   "zh": "酒店",
+   "emoji": "🏨",
+   "cat": "place",
+   "syllables": [
+    [
+     "ໂຮງ",
+     "hoong"
+    ],
+    [
+     "ແຮມ",
+     "haem"
+    ]
+   ],
+   "image": "images/w/w327.webp"
+  },
+  {
+   "id": "w328",
+   "lao": "ຫ້ອງນ້ຳ",
+   "roman": "hong-nam",
+   "zh": "厕所",
+   "emoji": "🚻",
+   "cat": "place",
+   "syllables": [
+    [
+     "ຫ້ອງ",
+     "hong"
+    ],
+    [
+     "ນ້ຳ",
+     "nam"
+    ]
+   ],
+   "image": "images/w/w328.webp"
+  },
+  {
+   "id": "w329",
+   "lao": "ຖະໜົນ",
+   "roman": "tha-non",
+   "zh": "道路 / 街",
+   "emoji": "🛣️",
+   "cat": "place",
+   "syllables": [
+    [
+     "ຖະ",
+     "tha"
+    ],
+    [
+     "ໜົນ",
+     "non"
+    ]
+   ],
+   "image": "images/w/w329.webp"
+  },
+  {
+   "id": "w330",
+   "lao": "ຮ້ານກາເຟ",
+   "roman": "haan-kaa-fee",
+   "zh": "咖啡馆",
+   "emoji": "☕",
+   "cat": "place",
+   "syllables": [
+    [
+     "ຮ້ານ",
+     "haan"
+    ],
+    [
+     "ກາ",
+     "kaa"
+    ],
+    [
+     "ເຟ",
+     "fee"
+    ]
+   ],
+   "image": "images/w/w330.webp"
+  },
+  {
+   "id": "w331",
+   "lao": "ສະຖານີ",
+   "roman": "sa-thaa-nii",
+   "zh": "车站",
+   "emoji": "🚉",
+   "cat": "place",
+   "syllables": [
+    [
+     "ສະ",
+     "sa"
+    ],
+    [
+     "ຖາ",
+     "thaa"
+    ],
+    [
+     "ນີ",
+     "nii"
+    ]
+   ],
+   "image": "images/w/w331.webp"
+  }
+ ]
 }

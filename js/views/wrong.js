@@ -40,7 +40,7 @@ export function wrongView() {
       }
       const w = content.wordById[id];
       return `<button class="row" data-id="${id}" style="animation-delay:${i * 30}ms">
-        <span class="g1" style="font-family:inherit">${w.emoji}</span>
+        ${w.image ? `<img class="row-pic" src="${w.image}" alt="" loading="lazy">` : `<span class="g1" style="font-family:inherit">${w.emoji}</span>`}
         <span class="meta"><div class="w1">${esc(w.lao)}</div><div class="b">${esc(w.roman)} · ${esc(w.zh)} · ${ago(card.lastWrong)}</div></span>
         <span class="cnt">错 ${card.wrong}</span></button>`;
     }).join("");

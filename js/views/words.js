@@ -6,7 +6,11 @@ import { go } from "../router.js";
 import { resultView } from "./letters.js";
 
 const W = (id) => content.wordById[id];
-const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪" };
+// Scene picture (falls back to the emoji if the image is missing or fails to load).
+const pic = (w, cls) => w.image
+  ? `<img class="${cls}" src="${w.image}" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${w.emoji}</span>'">`
+  : `<span class="emo">${w.emoji}</span>`;
+const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪", num: "🔢", body: "🖐️", color: "🎨", time: "⏰", place: "📍" };
 
 /* ============================================================
    单词首页
@@ -119,7 +123,7 @@ export function studyView({ mode }) {
           <button class="speak sm slow" data-slow aria-label="慢速">🐢</button>
         </div>
       </div>
-      <div class="options">${opts.map((o) => `<button class="opt" data-id="${o}"><span class="emo">${W(o).emoji}</span><span class="t1">${esc(W(o).zh)}</span><span class="mark"></span></button>`).join("")}</div>
+      <div class="options">${opts.map((o) => `<button class="opt" data-id="${o}">${pic(W(o), "pic")}<span class="t1">${esc(W(o).zh)}</span><span class="mark"></span></button>`).join("")}</div>
     </div>`);
     stage.replaceChildren(node);
     if (state.settings.autoplay) setTimeout(() => play(wordUrl(id)), 250);
@@ -171,7 +175,7 @@ export function studyView({ mode }) {
       await sheet({
         tone: ok ? "ok" : "bad",
         title: ok ? "✓ 答对了" : "✕ 已加入错题本",
-        glyphHtml: `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
+        glyphHtml: w.image ? pic(w, "s-pic") : `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
         bodyHtml: `<b class="lao" style="font-size:24px">${esc(w.lao)}</b><br>${esc(w.roman)} · <b>${esc(w.zh)}</b>${ok ? "" : `<br><span class="muted">你选的是“${esc(W(b.dataset.id).zh)}”</span>`}`,
         button: queue.length ? "下一个" : "查看结果",
       });
