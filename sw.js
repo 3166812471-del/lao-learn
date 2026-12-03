@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION whenever app files change. */
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "icons/icon.svg",
   "css/tokens.css", "css/app.css",
@@ -39,7 +39,8 @@ self.addEventListener("fetch", (e) => {
   // App shell: network first (so edits show up), cache as fallback.
   if (url.origin === location.origin) {
     e.respondWith(
-      fetch(e.request)
+      // no-cache: always revalidate with the server (cheap 304s), never a stale HTTP-cache copy.
+      fetch(e.request, { cache: "no-cache" })
         .then((res) => { const copy = res.clone(); caches.open("shell-" + VERSION).then((c) => c.put(e.request, copy)); return res; })
         .catch(() => caches.match(e.request, { ignoreSearch: true }))
     );

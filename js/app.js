@@ -2,7 +2,7 @@ import { loadContent, wrongBook } from "./store.js";
 import { requestPersist } from "./storage.js";
 import { route, start, go } from "./router.js";
 import { lettersHome, learnView, quizView, letterReviewView } from "./views/letters.js";
-import { wordsHome, studyView } from "./views/words.js";
+import { wordsHome, studyView, categoryView } from "./views/words.js";
 import { wrongView } from "./views/wrong.js";
 import { meView } from "./views/me.js";
 
@@ -15,6 +15,7 @@ route("#/quiz/:levelId", quizView);
 route("#/lreview/:mode", letterReviewView);
 route("#/words", wordsHome, { tab: "words" });
 route("#/study/:mode", studyView);
+route("#/cat/:id", categoryView, { tab: "words" });
 route("#/wrong", wrongView, { tab: "wrong" });
 route("#/me", meView, { tab: "me" });
 

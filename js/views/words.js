@@ -26,7 +26,7 @@ export function wordsHome() {
     const ws = content.words.items.filter((w) => w.cat === c.id);
     const m = ws.filter((w) => (card("w", w.id)?.lv || 0) >= MASTERED_LEVEL).length;
     const seen = ws.filter((w) => card("w", w.id)).length;
-    return `<div class="cat"><div class="e">${CAT_EMOJI[c.id] || "📚"}</div><div class="n">${esc(c.title)}</div><div class="c">${seen}/${ws.length}</div><div class="ring"><i style="width:${(m / ws.length) * 100}%"></i></div></div>`;
+    return `<button class="cat" data-go="#/cat/${c.id}"><div class="e">${CAT_EMOJI[c.id] || "📚"}</div><div class="n">${esc(c.title)}</div><div class="c">${seen}/${ws.length}</div><div class="ring"><i style="width:${(m / ws.length) * 100}%"></i></div></button>`;
   }).join("");
 
   const el = h(`<div>
@@ -48,6 +48,46 @@ export function wordsHome() {
     <div class="group-title">词库 · ${content.words.items.length} 词</div>
     <div class="cat-grid">${cats}</div>
   </div>`);
+  return { el };
+}
+
+/* ============================================================
+   分类词表：点卡片听发音
+   ============================================================ */
+export function categoryView({ id }) {
+  const c = content.words.categories.find((x) => x.id === id);
+  if (!c) return go("#/words");
+  const ws = content.words.items.filter((w) => w.cat === id);
+  const status = (w) => {
+    const k = card("w", w.id);
+    if (!k) return ["", "未学"];
+    if (k.inWrong) return ["bad", "错题"];
+    return k.lv >= MASTERED_LEVEL ? ["ok", "已掌握"] : ["mid", "学习中"];
+  };
+  const el = h(`<div>
+    <header class="page-head">
+      <div><button class="icon-btn" data-go="#/words" aria-label="返回">←</button></div>
+      <div style="text-align:right"><h1>${CAT_EMOJI[id] || "📚"} ${esc(c.title)}</h1><div class="sub">${ws.length} 词 · 点卡片听发音</div></div>
+    </header>
+    <div class="word-grid">${ws.map((w) => {
+      const [cls, label] = status(w);
+      return `<button class="wtile" data-id="${w.id}">
+        ${pic(w, "pic")}
+        <span class="dot ${cls}" title="${label}"></span>
+        <span class="w1">${esc(w.lao)}</span>
+        <span class="w2">${esc(w.roman)}</span>
+        <span class="w3">${esc(w.zh)}</span>
+      </button>`;
+    }).join("")}</div>
+  </div>`);
+  el.querySelector(".word-grid").onclick = async (e) => {
+    const t = e.target.closest(".wtile");
+    if (!t) return;
+    el.querySelectorAll(".wtile.playing").forEach((x) => x.classList.remove("playing"));
+    t.classList.add("playing");
+    await play(wordUrl(t.dataset.id));
+    t.classList.remove("playing");
+  };
   return { el };
 }
 
@@ -111,10 +151,12 @@ export function studyView({ mode }) {
     const w = W(id);
     const isNew = !card("w", id);
     const opts = shuffle([id, ...pickDistractors(w)]);
-    const node = h(`<div class="view-enter">
-      ${isNew ? `<button class="zhan" data-zhan title="已经会了，直接斩掉">⚔️ 斩</button>` : ""}
-      <div class="word-head">
-        <div class="quiz-kind">${isNew ? "新词" : card("w", id).inWrong ? "错题" : "复习"}</div>
+    // New words: see the word, pick the meaning. Reviews rotate through three drills.
+    const type = isNew ? "meaning" : ["meaning", "listen", "reverse"][Math.floor(Math.random() * 3)];
+    const kindLabel = isNew ? "新词" : card("w", id).inWrong ? "错题" : "复习";
+    const head = {
+      meaning: `<div class="word-head">
+        <div class="quiz-kind">${kindLabel} · 看词选义</div>
         <div class="word-lao">${esc(w.lao)}</div>
         <div class="word-roman">${esc(w.roman)}</div>
         ${w.syllables.length > 1 ? `<div class="syls">${w.syllables.map(([s, r], i) => `<button class="syl" data-syl="${i}"><span class="s1">${esc(s)}</span><span class="s2">${esc(r)}</span></button>`).join("")}</div>` : ""}
@@ -122,14 +164,43 @@ export function studyView({ mode }) {
           <button class="speak" data-say aria-label="播放">🔊</button>
           <button class="speak sm slow" data-slow aria-label="慢速">🐢</button>
         </div>
-      </div>
-      <div class="options">${opts.map((o) => `<button class="opt" data-id="${o}">${pic(W(o), "pic")}<span class="t1">${esc(W(o).zh)}</span><span class="mark"></span></button>`).join("")}</div>
+      </div>`,
+      listen: `<div class="quiz-prompt">
+        <div class="quiz-kind">${kindLabel} · 听音选义</div>
+        <button class="big-speaker" data-say aria-label="再听一次">🔊</button>
+        <div class="quiz-sub">点喇叭再听 · 长按慢速</div>
+      </div>`,
+      reverse: `<div class="quiz-prompt">
+        <div class="quiz-kind">${kindLabel} · 看图选词</div>
+        <div class="prompt-pic">${pic(w, "big-pic")}</div>
+        <div class="prompt-zh">${esc(w.zh)}</div>
+      </div>`,
+    }[type];
+    const optHtml = opts.map((o) => type === "reverse"
+      ? `<button class="opt opt-lao" data-id="${o}"><span class="w1">${esc(W(o).lao)}</span><span class="mark"></span></button>`
+      : `<button class="opt" data-id="${o}">${pic(W(o), "pic")}<span class="t1">${esc(W(o).zh)}</span><span class="mark"></span></button>`).join("");
+    const node = h(`<div class="view-enter">
+      ${isNew ? `<button class="zhan" data-zhan title="已经会了，直接斩掉">⚔️ 斩</button>` : ""}
+      ${head}
+      <div class="options">${optHtml}</div>
     </div>`);
     stage.replaceChildren(node);
-    if (state.settings.autoplay) setTimeout(() => play(wordUrl(id)), 250);
+    // Reverse drill would give the answer away if it spoke first.
+    if (type === "listen" || (type === "meaning" && state.settings.autoplay)) setTimeout(() => say(), 250);
 
-    node.querySelector("[data-say]").onclick = () => play(wordUrl(id));
-    node.querySelector("[data-slow]").onclick = () => play(wordUrl(id), { slow: true });
+    async function say(slow) {
+      const b = node.querySelector(".big-speaker");
+      b?.classList.add("playing"); await play(wordUrl(id), { slow }); b?.classList.remove("playing");
+    }
+    const sayBtn = node.querySelector("[data-say]");
+    if (sayBtn) {
+      sayBtn.onclick = () => say();
+      if (type === "listen") {
+        let lp; sayBtn.onpointerdown = () => (lp = setTimeout(() => say(true), 450));
+        sayBtn.onpointerup = sayBtn.onpointerleave = () => clearTimeout(lp);
+      }
+    }
+    node.querySelector("[data-slow]")?.addEventListener("click", () => say(true));
     node.querySelectorAll("[data-syl]").forEach((b) => (b.onclick = async () => {
       b.classList.add("playing"); await play(sylUrl(id, b.dataset.syl)); b.classList.remove("playing");
     }));
@@ -176,7 +247,7 @@ export function studyView({ mode }) {
         tone: ok ? "ok" : "bad",
         title: ok ? "✓ 答对了" : "✕ 已加入错题本",
         glyphHtml: w.image ? pic(w, "s-pic") : `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
-        bodyHtml: `<b class="lao" style="font-size:24px">${esc(w.lao)}</b><br>${esc(w.roman)} · <b>${esc(w.zh)}</b>${ok ? "" : `<br><span class="muted">你选的是“${esc(W(b.dataset.id).zh)}”</span>`}`,
+        bodyHtml: `<b class="lao" style="font-size:24px">${esc(w.lao)}</b><br>${esc(w.roman)} · <b>${esc(w.zh)}</b>${ok ? "" : `<br><span class="muted">你选的是“${esc(type === "reverse" ? `${W(b.dataset.id).lao} ${W(b.dataset.id).zh}` : W(b.dataset.id).zh)}”</span>`}`,
         button: queue.length ? "下一个" : "查看结果",
       });
       next();
@@ -188,7 +259,7 @@ export function studyView({ mode }) {
 }
 
 function pickDistractors(w) {
-  const others = content.words.items.filter((x) => x.id !== w.id && x.zh !== w.zh);
+  const others = content.words.items.filter((x) => x.id !== w.id && x.zh !== w.zh && x.lao !== w.lao);
   const same = others.filter((x) => x.cat === w.cat);
   const diff = others.filter((x) => x.cat !== w.cat);
   const a = sample(same, 2);
