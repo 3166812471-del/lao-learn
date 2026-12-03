@@ -8,6 +8,10 @@ python3 -m http.server 5173
 ```
 打开 http://localhost:5173 。改了 app 文件后，把 `sw.js` 里的 `VERSION` 加一。
 
+## 发布
+线上地址：https://3166812471-del.github.io/lao-learn/ （GitHub Pages，main 分支根目录）。
+发布 = 把 `sw.js` 的 `VERSION` 加一 → commit → `git push`，约 1 分钟后生效。`gh` 在 `tools/bin/gh`（不进仓库）。
+
 ## 结构
 - `data/letters.json` 字母（groups / levels / items），`data/words.json` 单词。**内容只改这两个文件。**
 - `audio/l/<id>.mp3`、`<id>_kw.mp3`，`audio/w/<id>.mp3`、`<id>_s<n>.mp3`：由 `tools/gen_audio.py`（edge-tts，lo-LA-KeomanyNeural）生成。加了新字母/单词后运行 `tools/.venv/bin/python tools/gen_audio.py`，只会补缺的文件。
