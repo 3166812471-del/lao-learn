@@ -1,6 +1,6 @@
 import { content, state, card, answer, killWord, dueCards, wrongBook, newWordsLeftToday, unseenWords, today } from "../store.js";
 import { MASTERED_LEVEL } from "../srs.js";
-import { play, wordUrl, sylUrl, sfx } from "../audio.js";
+import { play, wordUrl, sylUrl, exUrl, sfx } from "../audio.js";
 import { h, esc, shuffle, sample, wait, haptic, toast, confetti, sheet } from "../fx.js";
 import { go } from "../router.js";
 import { resultView } from "./letters.js";
@@ -11,6 +11,30 @@ const pic = (w, cls) => w.image
   ? `<img class="${cls}" src="${w.image}" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${w.emoji}</span>'">`
   : `<span class="emo">${w.emoji}</span>`;
 const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪", num: "🔢", body: "🖐️", color: "🎨", time: "⏰", place: "📍" };
+
+/* ---------- 例句：词与词之间留空，词库里的词可点读 ---------- */
+let idByLao;
+function exampleHtml(w) {
+  if (!w.ex) return "";
+  idByLao ||= Object.fromEntries(content.words.items.map((x) => [x.lao, x.id]));
+  const chips = w.ex.words.map(([l, r]) => {
+    const id = idByLao[l];
+    return `<button class="ex-w${l === w.lao ? " hit" : ""}${id ? "" : " plain"}" ${id ? `data-wid="${id}"` : "disabled"}><span class="l">${esc(l)}</span><span class="r">${esc(r)}</span></button>`;
+  }).join("");
+  return `<div class="ex">
+    <div class="ex-head"><span>例句</span><button class="ex-play" data-ex aria-label="播放例句">🔊 听例句</button></div>
+    <div class="ex-words">${chips}</div>
+    <div class="ex-zh">${esc(w.ex.zh)}</div>
+  </div>`;
+}
+function wireExample(root, w) {
+  const btn = root.querySelector("[data-ex]");
+  if (!btn) return;
+  btn.onclick = async () => { btn.classList.add("playing"); await play(exUrl(w.id)); btn.classList.remove("playing"); };
+  root.querySelectorAll("[data-wid]").forEach((b) => (b.onclick = async () => {
+    b.classList.add("playing"); await play(wordUrl(b.dataset.wid)); b.classList.remove("playing");
+  }));
+}
 
 /* ============================================================
    单词首页
@@ -80,13 +104,19 @@ export function categoryView({ id }) {
       </button>`;
     }).join("")}</div>
   </div>`);
-  el.querySelector(".word-grid").onclick = async (e) => {
+  el.querySelector(".word-grid").onclick = (e) => {
     const t = e.target.closest(".wtile");
     if (!t) return;
-    el.querySelectorAll(".wtile.playing").forEach((x) => x.classList.remove("playing"));
-    t.classList.add("playing");
-    await play(wordUrl(t.dataset.id));
-    t.classList.remove("playing");
+    const w = W(t.dataset.id);
+    play(wordUrl(w.id));
+    sheet({
+      tone: "", title: `${CAT_EMOJI[id] || "📚"} ${esc(c.title)}`,
+      glyphHtml: w.image ? pic(w, "s-pic") : `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
+      bodyHtml: `<span style="display:flex;align-items:center;gap:10px"><b class="lao" style="font-size:24px">${esc(w.lao)}</b><button class="speak sm" data-say aria-label="播放" style="--g:var(--ink)">🔊</button></span>${esc(w.roman)} · <b>${esc(w.zh)}</b>`,
+      extraHtml: exampleHtml(w),
+      onShow: (sh) => { wireExample(sh, w); sh.querySelector("[data-say]").onclick = () => play(wordUrl(w.id)); },
+      button: "关闭",
+    });
   };
   return { el };
 }
@@ -248,6 +278,8 @@ export function studyView({ mode }) {
         title: ok ? "✓ 答对了" : "✕ 已加入错题本",
         glyphHtml: w.image ? pic(w, "s-pic") : `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
         bodyHtml: `<b class="lao" style="font-size:24px">${esc(w.lao)}</b><br>${esc(w.roman)} · <b>${esc(w.zh)}</b>${ok ? "" : `<br><span class="muted">你选的是“${esc(type === "reverse" ? `${W(b.dataset.id).lao} ${W(b.dataset.id).zh}` : W(b.dataset.id).zh)}”</span>`}`,
+        extraHtml: exampleHtml(w),
+        onShow: (el) => wireExample(el, w),
         button: queue.length ? "下一个" : "查看结果",
       });
       next();

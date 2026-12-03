@@ -76,7 +76,20 @@
      "dii"
     ]
    ],
-   "image": "images/w/w001.webp"
+   "image": "images/w/w001.webp",
+   "ex": {
+    "words": [
+     [
+      "ສະບາຍດີ",
+      "sa-baai-dii"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "您好"
+   }
   },
   {
    "id": "w002",
@@ -95,7 +108,20 @@
      "jai"
     ]
    ],
-   "image": "images/w/w002.webp"
+   "image": "images/w/w002.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂອບໃຈ",
+      "khop-jai"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "非常感谢"
+   }
   },
   {
    "id": "w003",
@@ -114,7 +140,20 @@
      "kon"
     ]
    ],
-   "image": "images/w/w003.webp"
+   "image": "images/w/w003.webp",
+   "ex": {
+    "words": [
+     [
+      "ລາກ່ອນ",
+      "laa-kon"
+     ],
+     [
+      "ເພື່ອນ",
+      "phuean"
+     ]
+    ],
+    "zh": "再见朋友"
+   }
   },
   {
    "id": "w004",
@@ -133,7 +172,20 @@
      "thot"
     ]
    ],
-   "image": "images/w/w004.webp"
+   "image": "images/w/w004.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍໂທດ",
+      "khor-thot"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "对不起您"
+   }
   },
   {
    "id": "w005",
@@ -148,7 +200,24 @@
      "maen"
     ]
    ],
-   "image": "images/w/w005.webp"
+   "image": "images/w/w005.webp",
+   "ex": {
+    "words": [
+     [
+      "ອັນນີ້",
+      "an-nii"
+     ],
+     [
+      "ແມ່ນ",
+      "maen"
+     ],
+     [
+      "ຫຍັງ",
+      "nyang"
+     ]
+    ],
+    "zh": "这是什么"
+   }
   },
   {
    "id": "w006",
@@ -163,7 +232,20 @@
      "bor"
     ]
    ],
-   "image": "images/w/w006.webp"
+   "image": "images/w/w006.webp",
+   "ex": {
+    "words": [
+     [
+      "ບໍ່",
+      "bor"
+     ],
+     [
+      "ແຊບ",
+      "saep"
+     ]
+    ],
+    "zh": "不好吃"
+   }
   },
   {
    "id": "w010",
@@ -178,7 +260,28 @@
      "nam"
     ]
    ],
-   "image": "images/w/w010.webp"
+   "image": "images/w/w010.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍ",
+      "khor"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ],
+     [
+      "ແກ້ວ",
+      "kaew"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ]
+    ],
+    "zh": "请给一杯水"
+   }
   },
   {
    "id": "w011",
@@ -193,7 +296,28 @@
      "khao"
     ]
    ],
-   "image": "images/w/w011.webp"
+   "image": "images/w/w011.webp",
+   "ex": {
+    "words": [
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າ",
+      "khao"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ],
+     [
+      "ບໍ່",
+      "bor"
+     ]
+    ],
+    "zh": "吃饭了吗"
+   }
   },
   {
    "id": "w012",
@@ -212,7 +336,24 @@
      "niao"
     ]
    ],
-   "image": "images/w/w012.webp"
+   "image": "images/w/w012.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າໜຽວ",
+      "khao-niao"
+     ]
+    ],
+    "zh": "今天吃糯米饭"
+   }
   },
   {
    "id": "w013",
@@ -227,7 +368,28 @@
      "foe"
     ]
    ],
-   "image": "images/w/w013.webp"
+   "image": "images/w/w013.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຢາກ",
+      "yaak"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຝີ",
+      "foe"
+     ]
+    ],
+    "zh": "我想吃米粉"
+   }
   },
   {
    "id": "w014",
@@ -246,7 +408,28 @@
      "fee"
     ]
    ],
-   "image": "images/w/w014.webp"
+   "image": "images/w/w014.webp",
+   "ex": {
+    "words": [
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ກາເຟ",
+      "kaa-fee"
+     ],
+     [
+      "ຈອກ",
+      "jok"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ]
+    ],
+    "zh": "喝一杯咖啡"
+   }
   },
   {
    "id": "w015",
@@ -261,7 +444,28 @@
      "bia"
     ]
    ],
-   "image": "images/w/w015.webp"
+   "image": "images/w/w015.webp",
+   "ex": {
+    "words": [
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ເບຍ",
+      "bia"
+     ],
+     [
+      "ສອງ",
+      "soong"
+     ],
+     [
+      "ກະປ໋ອງ",
+      "ka-pong"
+     ]
+    ],
+    "zh": "买两罐啤酒"
+   }
   },
   {
    "id": "w016",
@@ -280,7 +484,28 @@
      "mai"
     ]
    ],
-   "image": "images/w/w016.webp"
+   "image": "images/w/w016.webp",
+   "ex": {
+    "words": [
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ໝາກໄມ້",
+      "maak-mai"
+     ],
+     [
+      "ທຸກ",
+      "thuk"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ]
+    ],
+    "zh": "每天吃水果"
+   }
   },
   {
    "id": "w017",
@@ -295,7 +520,28 @@
      "khai"
     ]
    ],
-   "image": "images/w/w017.webp"
+   "image": "images/w/w017.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕົ້ມ",
+      "tom"
+     ],
+     [
+      "ໄຂ່",
+      "khai"
+     ],
+     [
+      "ສອງ",
+      "soong"
+     ],
+     [
+      "ຟອງ",
+      "fong"
+     ]
+    ],
+    "zh": "煮两个鸡蛋"
+   }
   },
   {
    "id": "w020",
@@ -310,7 +556,28 @@
      "maa"
     ]
    ],
-   "image": "images/w/w020.webp"
+   "image": "images/w/w020.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາ",
+      "maa"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "狗在屋里"
+   }
   },
   {
    "id": "w021",
@@ -325,7 +592,24 @@
      "maew"
     ]
    ],
-   "image": "images/w/w021.webp"
+   "image": "images/w/w021.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມວ",
+      "maew"
+     ],
+     [
+      "ນ້ອຍ",
+      "noi"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "小猫很漂亮"
+   }
   },
   {
    "id": "w022",
@@ -340,7 +624,28 @@
      "kai"
     ]
    ],
-   "image": "images/w/w022.webp"
+   "image": "images/w/w022.webp",
+   "ex": {
+    "words": [
+     [
+      "ໄກ່",
+      "kai"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ສວນ",
+      "suan"
+     ]
+    ],
+    "zh": "鸡在园子里"
+   }
   },
   {
    "id": "w023",
@@ -355,7 +660,28 @@
      "paa"
     ]
    ],
-   "image": "images/w/w023.webp"
+   "image": "images/w/w023.webp",
+   "ex": {
+    "words": [
+     [
+      "ປາ",
+      "paa"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ແມ່ນ້ຳ",
+      "mae-nam"
+     ]
+    ],
+    "zh": "鱼在河里"
+   }
   },
   {
    "id": "w024",
@@ -370,7 +696,24 @@
      "saang"
     ]
    ],
-   "image": "images/w/w024.webp"
+   "image": "images/w/w024.webp",
+   "ex": {
+    "words": [
+     [
+      "ຊ້າງ",
+      "saang"
+     ],
+     [
+      "ໂຕ",
+      "to"
+     ],
+     [
+      "ໃຫຍ່",
+      "nyai"
+     ]
+    ],
+    "zh": "大象很大"
+   }
   },
   {
    "id": "w025",
@@ -385,7 +728,28 @@
      "nok"
     ]
    ],
-   "image": "images/w/w025.webp"
+   "image": "images/w/w025.webp",
+   "ex": {
+    "words": [
+     [
+      "ນົກ",
+      "nok"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ຕົ້ນໄມ້",
+      "ton-mai"
+     ]
+    ],
+    "zh": "鸟在树上"
+   }
   },
   {
    "id": "w030",
@@ -400,7 +764,28 @@
      "huean"
     ]
    ],
-   "image": "images/w/w030.webp"
+   "image": "images/w/w030.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຮືອນ",
+      "huean"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "我的家很漂亮"
+   }
   },
   {
    "id": "w031",
@@ -415,7 +800,28 @@
      "lot"
     ]
    ],
-   "image": "images/w/w031.webp"
+   "image": "images/w/w031.webp",
+   "ex": {
+    "words": [
+     [
+      "ລົດ",
+      "lot"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ພໍ່",
+      "phor"
+     ],
+     [
+      "ໃໝ່",
+      "mai"
+     ]
+    ],
+    "zh": "爸爸的车是新的"
+   }
   },
   {
    "id": "w032",
@@ -430,7 +836,28 @@
      "ngoen"
     ]
    ],
-   "image": "images/w/w032.webp"
+   "image": "images/w/w032.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ເງິນ",
+      "ngoen"
+     ],
+     [
+      "ໜ້ອຍ",
+      "noi"
+     ]
+    ],
+    "zh": "我钱少"
+   }
   },
   {
    "id": "w033",
@@ -449,7 +876,28 @@
      "laat"
     ]
    ],
-   "image": "images/w/w033.webp"
+   "image": "images/w/w033.webp",
+   "ex": {
+    "words": [
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ],
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ຜັກ",
+      "phak"
+     ]
+    ],
+    "zh": "去市场买菜"
+   }
   },
   {
    "id": "w034",
@@ -468,7 +916,24 @@
      "hian"
     ]
    ],
-   "image": "images/w/w034.webp"
+   "image": "images/w/w034.webp",
+   "ex": {
+    "words": [
+     [
+      "ລູກ",
+      "luuk"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ໂຮງຮຽນ",
+      "hoong-hian"
+     ]
+    ],
+    "zh": "孩子去学校"
+   }
   },
   {
    "id": "w035",
@@ -487,7 +952,24 @@
      "mor"
     ]
    ],
-   "image": "images/w/w035.webp"
+   "image": "images/w/w035.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມ່",
+      "mae"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໂຮງໝໍ",
+      "hoong-mor"
+     ]
+    ],
+    "zh": "妈妈在医院"
+   }
   },
   {
    "id": "w036",
@@ -502,7 +984,28 @@
      "puem"
     ]
    ],
-   "image": "images/w/w036.webp"
+   "image": "images/w/w036.webp",
+   "ex": {
+    "words": [
+     [
+      "ອ່ານ",
+      "aan"
+     ],
+     [
+      "ປຶ້ມ",
+      "puem"
+     ],
+     [
+      "ທຸກ",
+      "thuk"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ]
+    ],
+    "zh": "每天读书"
+   }
   },
   {
    "id": "w037",
@@ -525,7 +1028,28 @@
      "sap"
     ]
    ],
-   "image": "images/w/w037.webp"
+   "image": "images/w/w037.webp",
+   "ex": {
+    "words": [
+     [
+      "ໂທລະສັບ",
+      "thoo-la-sap"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ກະເປົາ",
+      "ka-pao"
+     ]
+    ],
+    "zh": "手机在包里"
+   }
   },
   {
    "id": "w038",
@@ -544,7 +1068,24 @@
      "nii"
     ]
    ],
-   "image": "images/w/w038.webp"
+   "image": "images/w/w038.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ຮ້ອນ",
+      "hon"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "今天很热"
+   }
   },
   {
    "id": "w040",
@@ -563,7 +1104,24 @@
      "wen"
     ]
    ],
-   "image": "images/w/w040.webp"
+   "image": "images/w/w040.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕາເວັນ",
+      "taa-wen"
+     ],
+     [
+      "ຂຶ້ນ",
+      "khuen"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ]
+    ],
+    "zh": "太阳出来了"
+   }
   },
   {
    "id": "w041",
@@ -578,7 +1136,32 @@
      "duean"
     ]
    ],
-   "image": "images/w/w041.webp"
+   "image": "images/w/w041.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດືອນ",
+      "duean"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ສາມສິບ",
+      "saam-sip"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ]
+    ],
+    "zh": "这个月有三十天"
+   }
   },
   {
    "id": "w042",
@@ -593,7 +1176,24 @@
      "fon"
     ]
    ],
-   "image": "images/w/w042.webp"
+   "image": "images/w/w042.webp",
+   "ex": {
+    "words": [
+     [
+      "ຝົນ",
+      "fon"
+     ],
+     [
+      "ຕົກ",
+      "tok"
+     ],
+     [
+      "ໜັກ",
+      "nak"
+     ]
+    ],
+    "zh": "雨下得大"
+   }
   },
   {
    "id": "w043",
@@ -612,7 +1212,24 @@
      "mai"
     ]
    ],
-   "image": "images/w/w043.webp"
+   "image": "images/w/w043.webp",
+   "ex": {
+    "words": [
+     [
+      "ດອກໄມ້",
+      "dok-mai"
+     ],
+     [
+      "ສີແດງ",
+      "sii-daeng"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "红花很美"
+   }
   },
   {
    "id": "w044",
@@ -631,7 +1248,24 @@
      "mai"
     ]
    ],
-   "image": "images/w/w044.webp"
+   "image": "images/w/w044.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕົ້ນໄມ້",
+      "ton-mai"
+     ],
+     [
+      "ສູງ",
+      "suung"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "树很高"
+   }
   },
   {
    "id": "w045",
@@ -650,7 +1284,28 @@
      "nam"
     ]
    ],
-   "image": "images/w/w045.webp"
+   "image": "images/w/w045.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມ່ນ້ຳ",
+      "mae-nam"
+     ],
+     [
+      "ກວ້າງ",
+      "kwaang"
+     ],
+     [
+      "ແລະ",
+      "lae"
+     ],
+     [
+      "ຍາວ",
+      "nyaao"
+     ]
+    ],
+    "zh": "河又宽又长"
+   }
   },
   {
    "id": "w046",
@@ -665,7 +1320,28 @@
      "phuu"
     ]
    ],
-   "image": "images/w/w046.webp"
+   "image": "images/w/w046.webp",
+   "ex": {
+    "words": [
+     [
+      "ພູ",
+      "phuu"
+     ],
+     [
+      "ສູງ",
+      "suung"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໄກ",
+      "kai"
+     ]
+    ],
+    "zh": "高山在远处"
+   }
   },
   {
    "id": "w050",
@@ -680,7 +1356,24 @@
      "nyai"
     ]
    ],
-   "image": "images/w/w050.webp"
+   "image": "images/w/w050.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຮືອນ",
+      "huean"
+     ],
+     [
+      "ໃຫຍ່",
+      "nyai"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "房子很大"
+   }
   },
   {
    "id": "w051",
@@ -695,7 +1388,24 @@
      "noi"
     ]
    ],
-   "image": "images/w/w051.webp"
+   "image": "images/w/w051.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດັກນ້ອຍ",
+      "dek-noi"
+     ],
+     [
+      "ນ້ອຍ",
+      "noi"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "小孩很小"
+   }
   },
   {
    "id": "w052",
@@ -710,7 +1420,24 @@
      "hon"
     ]
    ],
-   "image": "images/w/w052.webp"
+   "image": "images/w/w052.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ຮ້ອນ",
+      "hon"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "今天很热"
+   }
   },
   {
    "id": "w053",
@@ -725,7 +1452,24 @@
      "nao"
     ]
    ],
-   "image": "images/w/w053.webp"
+   "image": "images/w/w053.webp",
+   "ex": {
+    "words": [
+     [
+      "ລະດູໜາວ",
+      "la-duu-naao"
+     ],
+     [
+      "ໜາວ",
+      "nao"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "冬天很冷"
+   }
   },
   {
    "id": "w054",
@@ -740,7 +1484,24 @@
      "dii"
     ]
    ],
-   "image": "images/w/w054.webp"
+   "image": "images/w/w054.webp",
+   "ex": {
+    "words": [
+     [
+      "ອາຫານ",
+      "aa-haan"
+     ],
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ດີ",
+      "dii"
+     ]
+    ],
+    "zh": "今天的饭好/很好"
+   }
   },
   {
    "id": "w055",
@@ -755,7 +1516,24 @@
      "ngaam"
     ]
    ],
-   "image": "images/w/w055.webp"
+   "image": "images/w/w055.webp",
+   "ex": {
+    "words": [
+     [
+      "ດອກໄມ້",
+      "dok-mai"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "这朵花很美丽"
+   }
   },
   {
    "id": "w056",
@@ -770,7 +1548,24 @@
      "saep"
     ]
    ],
-   "image": "images/w/w056.webp"
+   "image": "images/w/w056.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຝີ",
+      "foe"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຊບ",
+      "saep"
+     ]
+    ],
+    "zh": "这碗米粉很好吃"
+   }
   },
   {
    "id": "w060",
@@ -785,7 +1580,24 @@
      "kin"
     ]
    ],
-   "image": "images/w/w060.webp"
+   "image": "images/w/w060.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າ",
+      "khao"
+     ]
+    ],
+    "zh": "我吃饭"
+   }
   },
   {
    "id": "w061",
@@ -800,7 +1612,24 @@
      "non"
     ]
    ],
-   "image": "images/w/w061.webp"
+   "image": "images/w/w061.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ຕອນແລງ",
+      "ton-laeng"
+     ]
+    ],
+    "zh": "我晚上睡觉"
+   }
   },
   {
    "id": "w062",
@@ -815,7 +1644,24 @@
      "pai"
     ]
    ],
-   "image": "images/w/w062.webp"
+   "image": "images/w/w062.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "我去市场"
+   }
   },
   {
    "id": "w063",
@@ -830,7 +1676,24 @@
      "hian"
     ]
    ],
-   "image": "images/w/w063.webp"
+   "image": "images/w/w063.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຮຽນ",
+      "hian"
+     ],
+     [
+      "ພາສາລາວ",
+      "phaa-saa-laao"
+     ]
+    ],
+    "zh": "我学老挝语"
+   }
   },
   {
    "id": "w064",
@@ -845,7 +1708,24 @@
      "sue"
     ]
    ],
-   "image": "images/w/w064.webp"
+   "image": "images/w/w064.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ໝາກໄມ້",
+      "maak-mai"
+     ]
+    ],
+    "zh": "我买水果"
+   }
   },
   {
    "id": "w065",
@@ -860,7 +1740,24 @@
      "wao"
     ]
    ],
-   "image": "images/w/w065.webp"
+   "image": "images/w/w065.webp",
+   "ex": {
+    "words": [
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ເວົ້າ",
+      "wao"
+     ],
+     [
+      "ພາສາລາວ",
+      "phaa-saa-laao"
+     ]
+    ],
+    "zh": "他说老挝语"
+   }
   },
   {
    "id": "w070",
@@ -875,7 +1772,28 @@
      "mae"
     ]
    ],
-   "image": "images/w/w070.webp"
+   "image": "images/w/w070.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມ່",
+      "mae"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "我妈妈在家"
+   }
   },
   {
    "id": "w071",
@@ -890,7 +1808,24 @@
      "phor"
     ]
    ],
-   "image": "images/w/w071.webp"
+   "image": "images/w/w071.webp",
+   "ex": {
+    "words": [
+     [
+      "ພໍ່",
+      "phor"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນເຂົ້າ",
+      "kin-khao"
+     ]
+    ],
+    "zh": "我爸爸吃饭"
+   }
   },
   {
    "id": "w072",
@@ -905,7 +1840,24 @@
      "phuean"
     ]
    ],
-   "image": "images/w/w072.webp"
+   "image": "images/w/w072.webp",
+   "ex": {
+    "words": [
+     [
+      "ເພື່ອນ",
+      "phuean"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "我朋友很漂亮"
+   }
   },
   {
    "id": "w073",
@@ -924,7 +1876,28 @@
      "noi"
     ]
    ],
-   "image": "images/w/w073.webp"
+   "image": "images/w/w073.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດັກນ້ອຍ",
+      "dek-noi"
+     ],
+     [
+      "ຫຼິ້ນ",
+      "lin"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "小孩在家玩"
+   }
   },
   {
    "id": "w100",
@@ -951,7 +1924,20 @@
      "bor"
     ]
    ],
-   "image": "images/w/w100.webp"
+   "image": "images/w/w100.webp",
+   "ex": {
+    "words": [
+     [
+      "ທ່ານ",
+      "thaan"
+     ],
+     [
+      "ສະບາຍດີບໍ່",
+      "sa-baai-dii-bor"
+     ]
+    ],
+    "zh": "您好吗"
+   }
   },
   {
    "id": "w101",
@@ -974,7 +1960,20 @@
      "laai"
     ]
    ],
-   "image": "images/w/w101.webp"
+   "image": "images/w/w101.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂອບໃຈຫຼາຍ",
+      "khop-jai-laai"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "非常感谢您"
+   }
   },
   {
    "id": "w102",
@@ -997,7 +1996,20 @@
      "nyang"
     ]
    ],
-   "image": "images/w/w102.webp"
+   "image": "images/w/w102.webp",
+   "ex": {
+    "words": [
+     [
+      "ບໍ່ເປັນຫຍັງ",
+      "bor-ben-nyang"
+     ],
+     [
+      "ຂອບໃຈ",
+      "khop-jai"
+     ]
+    ],
+    "zh": "没关系，谢谢"
+   }
   },
   {
    "id": "w103",
@@ -1020,7 +2032,20 @@
      "naa"
     ]
    ],
-   "image": "images/w/w103.webp"
+   "image": "images/w/w103.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ນັ່ງ",
+      "nang"
+     ]
+    ],
+    "zh": "请坐"
+   }
   },
   {
    "id": "w104",
@@ -1047,7 +2072,20 @@
      "hap"
     ]
    ],
-   "image": "images/w/w104.webp"
+   "image": "images/w/w104.webp",
+   "ex": {
+    "words": [
+     [
+      "ຍິນດີຕ້ອນຮັບ",
+      "nyin-dii-ton-hap"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "欢迎您"
+   }
   },
   {
    "id": "w105",
@@ -1066,7 +2104,20 @@
      "thaam"
     ]
    ],
-   "image": "images/w/w105.webp"
+   "image": "images/w/w105.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍຖາມ",
+      "khor-thaam"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "请问您"
+   }
   },
   {
    "id": "w106",
@@ -1081,7 +2132,20 @@
      "thaan"
     ]
    ],
-   "image": "images/w/w106.webp"
+   "image": "images/w/w106.webp",
+   "ex": {
+    "words": [
+     [
+      "ທ່ານ",
+      "thaan"
+     ],
+     [
+      "ສະບາຍດີບໍ່",
+      "sa-baai-dii-bor"
+     ]
+    ],
+    "zh": "您好吗"
+   }
   },
   {
    "id": "w107",
@@ -1104,7 +2168,20 @@
      "mai"
     ]
    ],
-   "image": "images/w/w107.webp"
+   "image": "images/w/w107.webp",
+   "ex": {
+    "words": [
+     [
+      "ພົບກັນໃໝ່",
+      "phop-kan-mai"
+     ],
+     [
+      "ເພື່ອນ",
+      "phuean"
+     ]
+    ],
+    "zh": "回头见，朋友"
+   }
   },
   {
    "id": "w108",
@@ -1139,7 +2216,20 @@
      "jak"
     ]
    ],
-   "image": "images/w/w108.webp"
+   "image": "images/w/w108.webp",
+   "ex": {
+    "words": [
+     [
+      "ຍິນດີທີ່ໄດ້ຮູ້ຈັກ",
+      "nyin-dii-thii-dai-huu-jak"
+     ],
+     [
+      "ທ່ານ",
+      "thaan"
+     ]
+    ],
+    "zh": "很高兴认识您"
+   }
   },
   {
    "id": "w109",
@@ -1162,7 +2252,24 @@
      "hung"
     ]
    ],
-   "image": "images/w/w109.webp"
+   "image": "images/w/w109.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ຕຳໝາກຫຸ່ງ",
+      "tam-maak-hung"
+     ]
+    ],
+    "zh": "我吃青木瓜沙拉"
+   }
   },
   {
    "id": "w110",
@@ -1177,7 +2284,24 @@
      "laap"
     ]
    ],
-   "image": "images/w/w110.webp"
+   "image": "images/w/w110.webp",
+   "ex": {
+    "words": [
+     [
+      "ລາບ",
+      "laap"
+     ],
+     [
+      "ແຊບ",
+      "saep"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "拉普很好吃"
+   }
   },
   {
    "id": "w111",
@@ -1192,7 +2316,32 @@
      "phak"
     ]
    ],
-   "image": "images/w/w111.webp"
+   "image": "images/w/w111.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ຜັກ",
+      "phak"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "我在市场买蔬菜"
+   }
   },
   {
    "id": "w112",
@@ -1211,7 +2360,24 @@
      "phet"
     ]
    ],
-   "image": "images/w/w112.webp"
+   "image": "images/w/w112.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກເຜັດ",
+      "maak-phet"
+     ],
+     [
+      "ເຜັດ",
+      "phet"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "辣椒很辣"
+   }
   },
   {
    "id": "w113",
@@ -1226,7 +2392,24 @@
      "kuea"
     ]
    ],
-   "image": "images/w/w113.webp"
+   "image": "images/w/w113.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃສ່",
+      "sai"
+     ],
+     [
+      "ເກືອ",
+      "kuea"
+     ],
+     [
+      "ໜ້ອຍໜຶ່ງ",
+      "noi-nueng"
+     ]
+    ],
+    "zh": "放一点盐"
+   }
   },
   {
    "id": "w114",
@@ -1245,7 +2428,28 @@
      "taan"
     ]
    ],
-   "image": "images/w/w114.webp"
+   "image": "images/w/w114.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ບໍ່",
+      "bor"
+     ],
+     [
+      "ມັກ",
+      "mak"
+     ],
+     [
+      "ນ້ຳຕານ",
+      "nam-taan"
+     ]
+    ],
+    "zh": "我不喜欢糖"
+   }
   },
   {
    "id": "w115",
@@ -1264,7 +2468,24 @@
      "paa"
     ]
    ],
-   "image": "images/w/w115.webp"
+   "image": "images/w/w115.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃສ່",
+      "sai"
+     ],
+     [
+      "ນ້ຳປາ",
+      "nam-paa"
+     ],
+     [
+      "ໜ້ອຍໜຶ່ງ",
+      "noi-nueng"
+     ]
+    ],
+    "zh": "放一点鱼露"
+   }
   },
   {
    "id": "w116",
@@ -1283,7 +2504,24 @@
      "man"
     ]
    ],
-   "image": "images/w/w116.webp"
+   "image": "images/w/w116.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ນ້ຳມັນ",
+      "nam-man"
+     ]
+    ],
+    "zh": "我买油"
+   }
   },
   {
    "id": "w117",
@@ -1302,7 +2540,24 @@
      "thiam"
     ]
    ],
-   "image": "images/w/w117.webp"
+   "image": "images/w/w117.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃສ່",
+      "sai"
+     ],
+     [
+      "ກະທຽມ",
+      "ka-thiam"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "放很多大蒜"
+   }
   },
   {
    "id": "w118",
@@ -1321,7 +2576,28 @@
      "bua"
     ]
    ],
-   "image": "images/w/w118.webp"
+   "image": "images/w/w118.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ບໍ່",
+      "bor"
+     ],
+     [
+      "ມັກ",
+      "mak"
+     ],
+     [
+      "ຫອມບົ່ວ",
+      "hom-bua"
+     ]
+    ],
+    "zh": "我不喜欢洋葱"
+   }
   },
   {
    "id": "w119",
@@ -1340,7 +2616,20 @@
      "len"
     ]
    ],
-   "image": "images/w/w119.webp"
+   "image": "images/w/w119.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກເລັ່ນ",
+      "maak-len"
+     ],
+     [
+      "ສີແດງ",
+      "sii-daeng"
+     ]
+    ],
+    "zh": "番茄是红色的"
+   }
   },
   {
    "id": "w120",
@@ -1359,7 +2648,24 @@
      "taeng"
     ]
    ],
-   "image": "images/w/w120.webp"
+   "image": "images/w/w120.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ໝາກແຕງ",
+      "maak-taeng"
+     ]
+    ],
+    "zh": "我吃黄瓜"
+   }
   },
   {
    "id": "w121",
@@ -1378,7 +2684,24 @@
      "kuai"
     ]
    ],
-   "image": "images/w/w121.webp"
+   "image": "images/w/w121.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດັກນ້ອຍ",
+      "dek-noi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ໝາກກ້ວຍ",
+      "maak-kuai"
+     ]
+    ],
+    "zh": "小孩吃香蕉"
+   }
   },
   {
    "id": "w122",
@@ -1397,7 +2720,28 @@
      "phao"
     ]
    ],
-   "image": "images/w/w122.webp"
+   "image": "images/w/w122.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ],
+     [
+      "ໝາກພ້າວ",
+      "maak-phao"
+     ]
+    ],
+    "zh": "我喝椰子水"
+   }
   },
   {
    "id": "w123",
@@ -1416,7 +2760,24 @@
      "muang"
     ]
    ],
-   "image": "images/w/w123.webp"
+   "image": "images/w/w123.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກມ່ວງ",
+      "maak-muang"
+     ],
+     [
+      "ແຊບ",
+      "saep"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "芒果很好吃"
+   }
   },
   {
    "id": "w124",
@@ -1435,7 +2796,24 @@
      "naao"
     ]
    ],
-   "image": "images/w/w124.webp"
+   "image": "images/w/w124.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃສ່",
+      "sai"
+     ],
+     [
+      "ໝາກນາວ",
+      "maak-naao"
+     ],
+     [
+      "ໜ້ອຍໜຶ່ງ",
+      "noi-nueng"
+     ]
+    ],
+    "zh": "放一点柠檬"
+   }
   },
   {
    "id": "w125",
@@ -1454,7 +2832,28 @@
      "jii"
     ]
    ],
-   "image": "images/w/w125.webp"
+   "image": "images/w/w125.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າຈີ່",
+      "khao-jii"
+     ],
+     [
+      "ຕອນເຊົ້າ",
+      "ton-sao"
+     ]
+    ],
+    "zh": "我早上吃面包"
+   }
   },
   {
    "id": "w126",
@@ -1473,7 +2872,24 @@
      "nom"
     ]
    ],
-   "image": "images/w/w126.webp"
+   "image": "images/w/w126.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ຊານົມ",
+      "saa-nom"
+     ]
+    ],
+    "zh": "我喝奶茶"
+   }
   },
   {
    "id": "w127",
@@ -1488,7 +2904,28 @@
      "nom"
     ]
    ],
-   "image": "images/w/w127.webp"
+   "image": "images/w/w127.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ນົມ",
+      "nom"
+     ],
+     [
+      "ທຸກມື້",
+      "thuk-mue"
+     ]
+    ],
+    "zh": "我每天喝牛奶"
+   }
   },
   {
    "id": "w128",
@@ -1511,7 +2948,28 @@
      "mai"
     ]
    ],
-   "image": "images/w/w128.webp"
+   "image": "images/w/w128.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມັກ",
+      "mak"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ນ້ຳໝາກໄມ້",
+      "nam-maak-mai"
+     ]
+    ],
+    "zh": "我喜欢喝果汁"
+   }
   },
   {
    "id": "w129",
@@ -1526,7 +2984,32 @@
      "lao"
     ]
    ],
-   "image": "images/w/w129.webp"
+   "image": "images/w/w129.webp",
+   "ex": {
+    "words": [
+     [
+      "ພໍ່",
+      "phor"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມັກ",
+      "mak"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ເຫຼົ້າ",
+      "lao"
+     ]
+    ],
+    "zh": "我爸爸喜欢喝酒"
+   }
   },
   {
    "id": "w130",
@@ -1541,7 +3024,28 @@
      "siin"
     ]
    ],
-   "image": "images/w/w130.webp"
+   "image": "images/w/w130.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ຊີ້ນ",
+      "siin"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "我吃很多肉"
+   }
   },
   {
    "id": "w131",
@@ -1556,7 +3060,32 @@
      "kung"
     ]
    ],
-   "image": "images/w/w131.webp"
+   "image": "images/w/w131.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມ່",
+      "mae"
+     ],
+     [
+      "ຊື້",
+      "sue"
+     ],
+     [
+      "ກຸ້ງ",
+      "kung"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "妈妈在市场买虾"
+   }
   },
   {
    "id": "w132",
@@ -1571,7 +3100,28 @@
      "tom"
     ]
    ],
-   "image": "images/w/w132.webp"
+   "image": "images/w/w132.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຢາກ",
+      "yaak"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ຕົ້ມ",
+      "tom"
+     ]
+    ],
+    "zh": "我想吃汤/煮的东西"
+   }
   },
   {
    "id": "w133",
@@ -1586,7 +3136,24 @@
      "piing"
     ]
    ],
-   "image": "images/w/w133.webp"
+   "image": "images/w/w133.webp",
+   "ex": {
+    "words": [
+     [
+      "ພວກເຮົາ",
+      "phuak-hao"
+     ],
+     [
+      "ປີ້ງ",
+      "piing"
+     ],
+     [
+      "ປາ",
+      "paa"
+     ]
+    ],
+    "zh": "我们烤鱼"
+   }
   },
   {
    "id": "w134",
@@ -1601,7 +3168,28 @@
      "jok"
     ]
    ],
-   "image": "images/w/w134.webp"
+   "image": "images/w/w134.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍ",
+      "khor"
+     ],
+     [
+      "ຈອກ",
+      "jok"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ]
+    ],
+    "zh": "请给我一杯水"
+   }
   },
   {
    "id": "w135",
@@ -1616,7 +3204,28 @@
      "muu"
     ]
    ],
-   "image": "images/w/w135.webp"
+   "image": "images/w/w135.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝູ",
+      "muu"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ປ່າ",
+      "paa"
+     ]
+    ],
+    "zh": "猪在森林里"
+   }
   },
   {
    "id": "w136",
@@ -1631,7 +3240,24 @@
      "ngua"
     ]
    ],
-   "image": "images/w/w136.webp"
+   "image": "images/w/w136.webp",
+   "ex": {
+    "words": [
+     [
+      "ງົວ",
+      "ngua"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ຫຍ້າ",
+      "nyaa"
+     ]
+    ],
+    "zh": "牛吃草"
+   }
   },
   {
    "id": "w137",
@@ -1646,7 +3272,24 @@
      "khwaai"
     ]
    ],
-   "image": "images/w/w137.webp"
+   "image": "images/w/w137.webp",
+   "ex": {
+    "words": [
+     [
+      "ຄວາຍ",
+      "khwaai"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ທົ່ງນາ",
+      "thong-naa"
+     ]
+    ],
+    "zh": "水牛在稻田里"
+   }
   },
   {
    "id": "w138",
@@ -1661,7 +3304,28 @@
      "bae"
     ]
    ],
-   "image": "images/w/w138.webp"
+   "image": "images/w/w138.webp",
+   "ex": {
+    "words": [
+     [
+      "ແບ້",
+      "bae"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ພູ",
+      "phuu"
+     ]
+    ],
+    "zh": "山羊在山上"
+   }
   },
   {
    "id": "w139",
@@ -1676,7 +3340,24 @@
      "maa"
     ]
    ],
-   "image": "images/w/w139.webp"
+   "image": "images/w/w139.webp",
+   "ex": {
+    "words": [
+     [
+      "ມ້າ",
+      "maa"
+     ],
+     [
+      "ແລ່ນ",
+      "laen"
+     ],
+     [
+      "ໄວ",
+      "wai"
+     ]
+    ],
+    "zh": "马跑得快"
+   }
   },
   {
    "id": "w140",
@@ -1691,7 +3372,28 @@
      "pet"
     ]
    ],
-   "image": "images/w/w140.webp"
+   "image": "images/w/w140.webp",
+   "ex": {
+    "words": [
+     [
+      "ເປັດ",
+      "pet"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ໜອງ",
+      "nong"
+     ]
+    ],
+    "zh": "鸭子在池塘里"
+   }
   },
   {
    "id": "w141",
@@ -1706,7 +3408,28 @@
      "suea"
     ]
    ],
-   "image": "images/w/w141.webp"
+   "image": "images/w/w141.webp",
+   "ex": {
+    "words": [
+     [
+      "ເສືອ",
+      "suea"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ປ່າ",
+      "paa"
+     ]
+    ],
+    "zh": "老虎在森林里"
+   }
   },
   {
    "id": "w142",
@@ -1721,7 +3444,28 @@
      "ling"
     ]
    ],
-   "image": "images/w/w142.webp"
+   "image": "images/w/w142.webp",
+   "ex": {
+    "words": [
+     [
+      "ລິງ",
+      "ling"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ຕົ້ນໄມ້",
+      "ton-mai"
+     ]
+    ],
+    "zh": "猴子在树上"
+   }
   },
   {
    "id": "w143",
@@ -1736,7 +3480,28 @@
      "nuu"
     ]
    ],
-   "image": "images/w/w143.webp"
+   "image": "images/w/w143.webp",
+   "ex": {
+    "words": [
+     [
+      "ໜູ",
+      "nuu"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "老鼠在房子里"
+   }
   },
   {
    "id": "w144",
@@ -1751,7 +3516,28 @@
      "nguu"
     ]
    ],
-   "image": "images/w/w144.webp"
+   "image": "images/w/w144.webp",
+   "ex": {
+    "words": [
+     [
+      "ງູ",
+      "nguu"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ປ່າ",
+      "paa"
+     ]
+    ],
+    "zh": "蛇在森林里"
+   }
   },
   {
    "id": "w145",
@@ -1770,7 +3556,28 @@
      "wan"
     ]
    ],
-   "image": "images/w/w145.webp"
+   "image": "images/w/w145.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມງວັນ",
+      "maeng-wan"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ໂຕະ",
+      "to"
+     ]
+    ],
+    "zh": "苍蝇在桌子上"
+   }
   },
   {
    "id": "w146",
@@ -1785,7 +3592,28 @@
      "mot"
     ]
    ],
-   "image": "images/w/w146.webp"
+   "image": "images/w/w146.webp",
+   "ex": {
+    "words": [
+     [
+      "ມົດ",
+      "mot"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ພື້ນ",
+      "phuen"
+     ]
+    ],
+    "zh": "蚂蚁在地上"
+   }
   },
   {
    "id": "w147",
@@ -1800,7 +3628,28 @@
      "phoeng"
     ]
    ],
-   "image": "images/w/w147.webp"
+   "image": "images/w/w147.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຜິ້ງ",
+      "phoeng"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ດອກໄມ້",
+      "dok-mai"
+     ]
+    ],
+    "zh": "蜜蜂在花里"
+   }
   },
   {
    "id": "w148",
@@ -1815,7 +3664,28 @@
      "puu"
     ]
    ],
-   "image": "images/w/w148.webp"
+   "image": "images/w/w148.webp",
+   "ex": {
+    "words": [
+     [
+      "ປູ",
+      "puu"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ]
+    ],
+    "zh": "螃蟹在水里"
+   }
   },
   {
    "id": "w149",
@@ -1830,7 +3700,28 @@
      "kop"
     ]
    ],
-   "image": "images/w/w149.webp"
+   "image": "images/w/w149.webp",
+   "ex": {
+    "words": [
+     [
+      "ກົບ",
+      "kop"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ໜອງ",
+      "nong"
+     ]
+    ],
+    "zh": "青蛙在池塘里"
+   }
   },
   {
    "id": "w150",
@@ -1845,7 +3736,28 @@
      "tao"
     ]
    ],
-   "image": "images/w/w150.webp"
+   "image": "images/w/w150.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຕົ່າ",
+      "tao"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ]
+    ],
+    "zh": "乌龟在水里"
+   }
   },
   {
    "id": "w151",
@@ -1860,7 +3772,28 @@
      "hoi"
     ]
    ],
-   "image": "images/w/w151.webp"
+   "image": "images/w/w151.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫອຍ",
+      "hoi"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ທະເລ",
+      "tha-lee"
+     ]
+    ],
+    "zh": "螺在海里"
+   }
   },
   {
    "id": "w152",
@@ -1875,7 +3808,28 @@
      "khae"
     ]
    ],
-   "image": "images/w/w152.webp"
+   "image": "images/w/w152.webp",
+   "ex": {
+    "words": [
+     [
+      "ແຂ້",
+      "khae"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ແມ່ນ້ຳ",
+      "mae-nam"
+     ]
+    ],
+    "zh": "鳄鱼在河里"
+   }
   },
   {
    "id": "w153",
@@ -1890,7 +3844,28 @@
      "kwaang"
     ]
    ],
-   "image": "images/w/w153.webp"
+   "image": "images/w/w153.webp",
+   "ex": {
+    "words": [
+     [
+      "ກວາງ",
+      "kwaang"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ປ່າ",
+      "paa"
+     ]
+    ],
+    "zh": "鹿在森林里"
+   }
   },
   {
    "id": "w154",
@@ -1905,7 +3880,28 @@
      "to"
     ]
    ],
-   "image": "images/w/w154.webp"
+   "image": "images/w/w154.webp",
+   "ex": {
+    "words": [
+     [
+      "ປຶ້ມ",
+      "puem"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ໂຕະ",
+      "to"
+     ]
+    ],
+    "zh": "书在桌子上"
+   }
   },
   {
    "id": "w155",
@@ -1920,7 +3916,24 @@
      "tang"
     ]
    ],
-   "image": "images/w/w155.webp"
+   "image": "images/w/w155.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນັ່ງ",
+      "nang"
+     ],
+     [
+      "ຕັ່ງ",
+      "tang"
+     ]
+    ],
+    "zh": "我坐椅子"
+   }
   },
   {
    "id": "w156",
@@ -1935,7 +3948,32 @@
      "tiang"
     ]
    ],
-   "image": "images/w/w156.webp"
+   "image": "images/w/w156.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມວ",
+      "maew"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ຕຽງ",
+      "tiang"
+     ]
+    ],
+    "zh": "猫睡在床上"
+   }
   },
   {
    "id": "w157",
@@ -1954,7 +3992,24 @@
      "tuu"
     ]
    ],
-   "image": "images/w/w157.webp"
+   "image": "images/w/w157.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ປິດ",
+      "pit"
+     ],
+     [
+      "ປະຕູ",
+      "pa-tuu"
+     ]
+    ],
+    "zh": "请关门"
+   }
   },
   {
    "id": "w158",
@@ -1973,7 +4028,24 @@
      "taang"
     ]
    ],
-   "image": "images/w/w158.webp"
+   "image": "images/w/w158.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ເປີດ",
+      "poet"
+     ],
+     [
+      "ໜ້າຕ່າງ",
+      "naa-taang"
+     ]
+    ],
+    "zh": "请打开窗户"
+   }
   },
   {
    "id": "w159",
@@ -1992,7 +4064,24 @@
      "fai"
     ]
    ],
-   "image": "images/w/w159.webp"
+   "image": "images/w/w159.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ເປີດ",
+      "poet"
+     ],
+     [
+      "ໂຄມໄຟ",
+      "khoom-fai"
+     ]
+    ],
+    "zh": "请开灯"
+   }
   },
   {
    "id": "w160",
@@ -2011,7 +4100,24 @@
      "lom"
     ]
    ],
-   "image": "images/w/w160.webp"
+   "image": "images/w/w160.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ເປີດ",
+      "poet"
+     ],
+     [
+      "ພັດລົມ",
+      "phat-lom"
+     ]
+    ],
+    "zh": "请开电风扇"
+   }
   },
   {
    "id": "w161",
@@ -2030,7 +4136,28 @@
      "yen"
     ]
    ],
-   "image": "images/w/w161.webp"
+   "image": "images/w/w161.webp",
+   "ex": {
+    "words": [
+     [
+      "ນ້ຳ",
+      "nam"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ຕູ້ເຢັນ",
+      "tuu-yen"
+     ]
+    ],
+    "zh": "水在冰箱里"
+   }
   },
   {
    "id": "w162",
@@ -2053,7 +4180,24 @@
      "that"
     ]
    ],
-   "image": "images/w/w162.webp"
+   "image": "images/w/w162.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເບິ່ງ",
+      "boeng"
+     ],
+     [
+      "ໂທລະທັດ",
+      "thoo-la-that"
+     ]
+    ],
+    "zh": "我看电视"
+   }
   },
   {
    "id": "w163",
@@ -2076,7 +4220,24 @@
      "toe"
     ]
    ],
-   "image": "images/w/w163.webp"
+   "image": "images/w/w163.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຫຼິ້ນ",
+      "lin"
+     ],
+     [
+      "ຄອມພິວເຕີ",
+      "khom-phiu-toe"
+     ]
+    ],
+    "zh": "我玩电脑"
+   }
   },
   {
    "id": "w164",
@@ -2091,7 +4252,28 @@
      "jaan"
     ]
    ],
-   "image": "images/w/w164.webp"
+   "image": "images/w/w164.webp",
+   "ex": {
+    "words": [
+     [
+      "ຈານ",
+      "jaan"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ],
+     [
+      "ໂຕະ",
+      "to"
+     ]
+    ],
+    "zh": "盘子在桌子上"
+   }
   },
   {
    "id": "w165",
@@ -2106,7 +4288,28 @@
      "buang"
     ]
    ],
-   "image": "images/w/w165.webp"
+   "image": "images/w/w165.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນເຂົ້າ",
+      "kin-khao"
+     ],
+     [
+      "ດ້ວຍ",
+      "duai"
+     ],
+     [
+      "ບ່ວງ",
+      "buang"
+     ]
+    ],
+    "zh": "我用勺子吃饭"
+   }
   },
   {
    "id": "w166",
@@ -2121,7 +4324,32 @@
      "som"
     ]
    ],
-   "image": "images/w/w166.webp"
+   "image": "images/w/w166.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ຊີ້ນ",
+      "siin"
+     ],
+     [
+      "ດ້ວຍ",
+      "duai"
+     ],
+     [
+      "ສ້ອມ",
+      "som"
+     ]
+    ],
+    "zh": "我用叉子吃肉"
+   }
   },
   {
    "id": "w167",
@@ -2136,7 +4364,28 @@
      "miit"
     ]
    ],
-   "image": "images/w/w167.webp"
+   "image": "images/w/w167.webp",
+   "ex": {
+    "words": [
+     [
+      "ມີດ",
+      "miit"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຫຼມ",
+      "laem"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这把刀很锋利"
+   }
   },
   {
    "id": "w168",
@@ -2151,7 +4400,24 @@
      "kaew"
     ]
    ],
-   "image": "images/w/w168.webp"
+   "image": "images/w/w168.webp",
+   "ex": {
+    "words": [
+     [
+      "ແກ້ວ",
+      "kaew"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ສະອາດ",
+      "sa-aat"
+     ]
+    ],
+    "zh": "这个玻璃杯很干净"
+   }
   },
   {
    "id": "w169",
@@ -2166,7 +4432,28 @@
      "mor"
     ]
    ],
-   "image": "images/w/w169.webp"
+   "image": "images/w/w169.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝໍ້",
+      "mor"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ເຮືອນຄົວ",
+      "huean-khua"
+     ]
+    ],
+    "zh": "锅在厨房里"
+   }
   },
   {
    "id": "w170",
@@ -2181,7 +4468,28 @@
      "suea"
     ]
    ],
-   "image": "images/w/w170.webp"
+   "image": "images/w/w170.webp",
+   "ex": {
+    "words": [
+     [
+      "ເສື້ອ",
+      "suea"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这件衣服很漂亮"
+   }
   },
   {
    "id": "w171",
@@ -2196,7 +4504,28 @@
      "song"
     ]
    ],
-   "image": "images/w/w171.webp"
+   "image": "images/w/w171.webp",
+   "ex": {
+    "words": [
+     [
+      "ສົ້ງ",
+      "song"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຍາວ",
+      "nyaao"
+     ],
+     [
+      "ເກີນໄປ",
+      "koen-pai"
+     ]
+    ],
+    "zh": "这条裤子太长了"
+   }
   },
   {
    "id": "w172",
@@ -2211,7 +4540,24 @@
      "koep"
     ]
    ],
-   "image": "images/w/w172.webp"
+   "image": "images/w/w172.webp",
+   "ex": {
+    "words": [
+     [
+      "ເກີບ",
+      "koep"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ໃໝ່",
+      "mai"
+     ]
+    ],
+    "zh": "这双鞋是新的"
+   }
   },
   {
    "id": "w173",
@@ -2226,7 +4572,24 @@
      "muak"
     ]
    ],
-   "image": "images/w/w173.webp"
+   "image": "images/w/w173.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃສ່",
+      "sai"
+     ],
+     [
+      "ໝວກ",
+      "muak"
+     ],
+     [
+      "ກັນແດດ",
+      "kan-daet"
+     ]
+    ],
+    "zh": "戴帽子防晒"
+   }
   },
   {
    "id": "w174",
@@ -2249,7 +4612,24 @@
      "too"
     ]
    ],
-   "image": "images/w/w174.webp"
+   "image": "images/w/w174.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍ",
+      "khor"
+     ],
+     [
+      "ຜ້າເຊັດໂຕ",
+      "phaa-set-too"
+     ],
+     [
+      "ໜ່ອຍ",
+      "noi"
+     ]
+    ],
+    "zh": "请给一条毛巾"
+   }
   },
   {
    "id": "w175",
@@ -2268,7 +4648,28 @@
      "buu"
     ]
    ],
-   "image": "images/w/w175.webp"
+   "image": "images/w/w175.webp",
+   "ex": {
+    "words": [
+     [
+      "ລ້າງ",
+      "laang"
+     ],
+     [
+      "ມື",
+      "mue"
+     ],
+     [
+      "ດ້ວຍ",
+      "duai"
+     ],
+     [
+      "ສະບູ",
+      "sa-buu"
+     ]
+    ],
+    "zh": "用肥皂洗手"
+   }
   },
   {
    "id": "w176",
@@ -2291,7 +4692,24 @@
      "khaew"
     ]
    ],
-   "image": "images/w/w176.webp"
+   "image": "images/w/w176.webp",
+   "ex": {
+    "words": [
+     [
+      "ຢາສີແຂ້ວ",
+      "yaa-sii-khaew"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃສ",
+      "sai"
+     ]
+    ],
+    "zh": "牙膏在哪里"
+   }
   },
   {
    "id": "w177",
@@ -2310,7 +4728,28 @@
      "pao"
     ]
    ],
-   "image": "images/w/w177.webp"
+   "image": "images/w/w177.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະເປົາ",
+      "ka-pao"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ໜັກ",
+      "nak"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这个包很重"
+   }
   },
   {
    "id": "w178",
@@ -2325,7 +4764,24 @@
      "faa"
     ]
    ],
-   "image": "images/w/w178.webp"
+   "image": "images/w/w178.webp",
+   "ex": {
+    "words": [
+     [
+      "ຟ້າ",
+      "faa"
+     ],
+     [
+      "ສີຟ້າ",
+      "sii-faa"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "蓝天很美"
+   }
   },
   {
    "id": "w179",
@@ -2340,7 +4796,28 @@
      "daao"
     ]
    ],
-   "image": "images/w/w179.webp"
+   "image": "images/w/w179.webp",
+   "ex": {
+    "words": [
+     [
+      "ກາງຄືນ",
+      "kaang-khuen"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ດາວ",
+      "daao"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "晚上有很多星星"
+   }
   },
   {
    "id": "w180",
@@ -2355,7 +4832,28 @@
      "meek"
     ]
    ],
-   "image": "images/w/w180.webp"
+   "image": "images/w/w180.webp",
+   "ex": {
+    "words": [
+     [
+      "ເມກ",
+      "meek"
+     ],
+     [
+      "ຂາວ",
+      "khaao"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຟ້າ",
+      "faa"
+     ]
+    ],
+    "zh": "白云在天空"
+   }
   },
   {
    "id": "w181",
@@ -2370,7 +4868,24 @@
      "lom"
     ]
    ],
-   "image": "images/w/w181.webp"
+   "image": "images/w/w181.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ລົມ",
+      "lom"
+     ],
+     [
+      "ແຮງ",
+      "haeng"
+     ]
+    ],
+    "zh": "今天风很大"
+   }
   },
   {
    "id": "w182",
@@ -2389,7 +4904,20 @@
      "hong"
     ]
    ],
-   "image": "images/w/w182.webp"
+   "image": "images/w/w182.webp",
+   "ex": {
+    "words": [
+     [
+      "ຟ້າຮ້ອງ",
+      "faa-hong"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ]
+    ],
+    "zh": "打雷了"
+   }
   },
   {
    "id": "w183",
@@ -2404,7 +4932,24 @@
      "daet"
     ]
    ],
-   "image": "images/w/w183.webp"
+   "image": "images/w/w183.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ນີ້",
+      "mue-nii"
+     ],
+     [
+      "ແດດ",
+      "daet"
+     ],
+     [
+      "ຮ້ອນ",
+      "hon"
+     ]
+    ],
+    "zh": "今天太阳很热"
+   }
   },
   {
    "id": "w184",
@@ -2419,7 +4964,28 @@
      "paa"
     ]
    ],
-   "image": "images/w/w184.webp"
+   "image": "images/w/w184.webp",
+   "ex": {
+    "words": [
+     [
+      "ປ່າ",
+      "paa"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ສັດ",
+      "sat"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "森林里有很多动物"
+   }
   },
   {
    "id": "w185",
@@ -2434,7 +5000,24 @@
      "din"
     ]
    ],
-   "image": "images/w/w185.webp"
+   "image": "images/w/w185.webp",
+   "ex": {
+    "words": [
+     [
+      "ດິນ",
+      "din"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຂງ",
+      "khaeng"
+     ]
+    ],
+    "zh": "这土很硬"
+   }
   },
   {
    "id": "w186",
@@ -2449,7 +5032,28 @@
      "hiin"
     ]
    ],
-   "image": "images/w/w186.webp"
+   "image": "images/w/w186.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫີນ",
+      "hiin"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ແຄມ",
+      "khaem"
+     ],
+     [
+      "ແມ່ນ້ຳ",
+      "mae-nam"
+     ]
+    ],
+    "zh": "石头在河边"
+   }
   },
   {
    "id": "w187",
@@ -2468,7 +5072,24 @@
      "lee"
     ]
    ],
-   "image": "images/w/w187.webp"
+   "image": "images/w/w187.webp",
+   "ex": {
+    "words": [
+     [
+      "ທະເລ",
+      "tha-lee"
+     ],
+     [
+      "ກວ້າງ",
+      "kwaang"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "海很宽"
+   }
   },
   {
    "id": "w188",
@@ -2483,7 +5104,28 @@
      "nong"
     ]
    ],
-   "image": "images/w/w188.webp"
+   "image": "images/w/w188.webp",
+   "ex": {
+    "words": [
+     [
+      "ໜອງ",
+      "nong"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ປາ",
+      "paa"
+     ]
+    ],
+    "zh": "这个池塘有鱼"
+   }
   },
   {
    "id": "w189",
@@ -2502,7 +5144,20 @@
      "naa"
     ]
    ],
-   "image": "images/w/w189.webp"
+   "image": "images/w/w189.webp",
+   "ex": {
+    "words": [
+     [
+      "ທົ່ງນາ",
+      "thong-naa"
+     ],
+     [
+      "ສີຂຽວ",
+      "sii-khiao"
+     ]
+    ],
+    "zh": "稻田是绿色的"
+   }
   },
   {
    "id": "w190",
@@ -2521,7 +5176,20 @@
      "khaa"
     ]
    ],
-   "image": "images/w/w190.webp"
+   "image": "images/w/w190.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫຼັງຄາ",
+      "lang-khaa"
+     ],
+     [
+      "ສີແດງ",
+      "sii-daeng"
+     ]
+    ],
+    "zh": "屋顶是红色的"
+   }
   },
   {
    "id": "w191",
@@ -2540,7 +5208,20 @@
      "mai"
     ]
    ],
-   "image": "images/w/w191.webp"
+   "image": "images/w/w191.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃບໄມ້",
+      "bai-mai"
+     ],
+     [
+      "ຕົກ",
+      "tok"
+     ]
+    ],
+    "zh": "树叶落了"
+   }
   },
   {
    "id": "w192",
@@ -2563,7 +5244,24 @@
      "fon"
     ]
    ],
-   "image": "images/w/w192.webp"
+   "image": "images/w/w192.webp",
+   "ex": {
+    "words": [
+     [
+      "ລະດູຝົນ",
+      "la-duu-fon"
+     ],
+     [
+      "ຝົນຕົກ",
+      "fon-tok"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "雨季下雨很多"
+   }
   },
   {
    "id": "w193",
@@ -2586,7 +5284,24 @@
      "laeng"
     ]
    ],
-   "image": "images/w/w193.webp"
+   "image": "images/w/w193.webp",
+   "ex": {
+    "words": [
+     [
+      "ລະດູແລ້ງ",
+      "la-duu-laeng"
+     ],
+     [
+      "ຮ້ອນ",
+      "hon"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "旱季很热"
+   }
   },
   {
    "id": "w194",
@@ -2609,7 +5324,28 @@
      "wai"
     ]
    ],
-   "image": "images/w/w194.webp"
+   "image": "images/w/w194.webp",
+   "ex": {
+    "words": [
+     [
+      "ເກີດ",
+      "koet"
+     ],
+     [
+      "ແຜ່ນດິນໄຫວ",
+      "phaen-din-wai"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຍີ່ປຸ່ນ",
+      "yii-pun"
+     ]
+    ],
+    "zh": "日本发生了地震"
+   }
   },
   {
    "id": "w195",
@@ -2624,7 +5360,24 @@
      "suung"
     ]
    ],
-   "image": "images/w/w195.webp"
+   "image": "images/w/w195.webp",
+   "ex": {
+    "words": [
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ສູງ",
+      "suung"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "他很高"
+   }
   },
   {
    "id": "w196",
@@ -2639,7 +5392,28 @@
      "tam"
     ]
    ],
-   "image": "images/w/w196.webp"
+   "image": "images/w/w196.webp",
+   "ex": {
+    "words": [
+     [
+      "ໂຕະ",
+      "to"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຕ່ຳ",
+      "tam"
+     ],
+     [
+      "ເກີນໄປ",
+      "koen-pai"
+     ]
+    ],
+    "zh": "这张桌子太矮了"
+   }
   },
   {
    "id": "w197",
@@ -2654,7 +5428,28 @@
      "nyaao"
     ]
    ],
-   "image": "images/w/w197.webp"
+   "image": "images/w/w197.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມ່ນ້ຳ",
+      "mae-nam"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຍາວ",
+      "nyaao"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这条河很长"
+   }
   },
   {
    "id": "w198",
@@ -2669,7 +5464,28 @@
      "san"
     ]
    ],
-   "image": "images/w/w198.webp"
+   "image": "images/w/w198.webp",
+   "ex": {
+    "words": [
+     [
+      "ສົ້ງ",
+      "song"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ສັ້ນ",
+      "san"
+     ],
+     [
+      "ເກີນໄປ",
+      "koen-pai"
+     ]
+    ],
+    "zh": "这条裤子太短了"
+   }
   },
   {
    "id": "w199",
@@ -2684,7 +5500,28 @@
      "nak"
     ]
    ],
-   "image": "images/w/w199.webp"
+   "image": "images/w/w199.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະເປົາ",
+      "ka-pao"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ໜັກ",
+      "nak"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这个包很重"
+   }
   },
   {
    "id": "w200",
@@ -2699,7 +5536,24 @@
      "bao"
     ]
    ],
-   "image": "images/w/w200.webp"
+   "image": "images/w/w200.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະເປົາ",
+      "ka-pao"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ເບົາ",
+      "bao"
+     ]
+    ],
+    "zh": "这个包很轻"
+   }
   },
   {
    "id": "w201",
@@ -2714,7 +5568,28 @@
      "wai"
     ]
    ],
-   "image": "images/w/w201.webp"
+   "image": "images/w/w201.webp",
+   "ex": {
+    "words": [
+     [
+      "ລົດ",
+      "lot"
+     ],
+     [
+      "ແລ່ນ",
+      "laen"
+     ],
+     [
+      "ໄວ",
+      "wai"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "车跑得很快"
+   }
   },
   {
    "id": "w202",
@@ -2729,7 +5604,24 @@
      "saa"
     ]
    ],
-   "image": "images/w/w202.webp"
+   "image": "images/w/w202.webp",
+   "ex": {
+    "words": [
+     [
+      "ລົດ",
+      "lot"
+     ],
+     [
+      "ແລ່ນ",
+      "laen"
+     ],
+     [
+      "ຊ້າ",
+      "saa"
+     ]
+    ],
+    "zh": "车开得慢"
+   }
   },
   {
    "id": "w203",
@@ -2744,7 +5636,28 @@
      "phaeng"
     ]
    ],
-   "image": "images/w/w203.webp"
+   "image": "images/w/w203.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຮືອນ",
+      "huean"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແພງ",
+      "phaeng"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这房子很贵"
+   }
   },
   {
    "id": "w204",
@@ -2759,7 +5672,24 @@
      "thuek"
     ]
    ],
-   "image": "images/w/w204.webp"
+   "image": "images/w/w204.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກໄມ້",
+      "maak-mai"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຖືກ",
+      "thuek"
+     ]
+    ],
+    "zh": "这水果很便宜"
+   }
   },
   {
    "id": "w205",
@@ -2774,7 +5704,24 @@
      "mai"
     ]
    ],
-   "image": "images/w/w205.webp"
+   "image": "images/w/w205.webp",
+   "ex": {
+    "words": [
+     [
+      "ເກີບ",
+      "koep"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ໃໝ່",
+      "mai"
+     ]
+    ],
+    "zh": "这双鞋是新的"
+   }
   },
   {
    "id": "w206",
@@ -2789,7 +5736,28 @@
      "kao"
     ]
    ],
-   "image": "images/w/w206.webp"
+   "image": "images/w/w206.webp",
+   "ex": {
+    "words": [
+     [
+      "ລົດ",
+      "lot"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ເກົ່າ",
+      "kao"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ]
+    ],
+    "zh": "这辆车旧了"
+   }
   },
   {
    "id": "w207",
@@ -2804,7 +5772,28 @@
      "kai"
     ]
    ],
-   "image": "images/w/w207.webp"
+   "image": "images/w/w207.webp",
+   "ex": {
+    "words": [
+     [
+      "ໂຮງຮຽນ",
+      "hoong-hian"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໄກ",
+      "kai"
+     ],
+     [
+      "ບໍ່",
+      "bor"
+     ]
+    ],
+    "zh": "学校远吗"
+   }
   },
   {
    "id": "w208",
@@ -2819,7 +5808,28 @@
      "kai"
     ]
    ],
-   "image": "images/w/w208.webp"
+   "image": "images/w/w208.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃກ້",
+      "kai"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "市场在家附近"
+   }
   },
   {
    "id": "w209",
@@ -2834,7 +5844,24 @@
      "laai"
     ]
    ],
-   "image": "images/w/w209.webp"
+   "image": "images/w/w209.webp",
+   "ex": {
+    "words": [
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ໝາກໄມ້",
+      "maak-mai"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "有很多水果"
+   }
   },
   {
    "id": "w210",
@@ -2849,7 +5876,24 @@
      "noi"
     ]
    ],
-   "image": "images/w/w210.webp"
+   "image": "images/w/w210.webp",
+   "ex": {
+    "words": [
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ເງິນ",
+      "ngoen"
+     ],
+     [
+      "ໜ້ອຍ",
+      "noi"
+     ]
+    ],
+    "zh": "钱很少"
+   }
   },
   {
    "id": "w211",
@@ -2864,7 +5908,24 @@
      "kwaang"
     ]
    ],
-   "image": "images/w/w211.webp"
+   "image": "images/w/w211.webp",
+   "ex": {
+    "words": [
+     [
+      "ຖະໜົນ",
+      "tha-non"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ກວ້າງ",
+      "kwaang"
+     ]
+    ],
+    "zh": "这条路宽"
+   }
   },
   {
    "id": "w212",
@@ -2879,7 +5940,24 @@
      "khaep"
     ]
    ],
-   "image": "images/w/w212.webp"
+   "image": "images/w/w212.webp",
+   "ex": {
+    "words": [
+     [
+      "ປະຕູ",
+      "pa-tuu"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຄບ",
+      "khaep"
+     ]
+    ],
+    "zh": "这个门窄"
+   }
   },
   {
    "id": "w213",
@@ -2894,7 +5972,24 @@
      "uan"
     ]
    ],
-   "image": "images/w/w213.webp"
+   "image": "images/w/w213.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາ",
+      "maa"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ອ້ວນ",
+      "uan"
+     ]
+    ],
+    "zh": "这只狗胖"
+   }
   },
   {
    "id": "w214",
@@ -2909,7 +6004,24 @@
      "phom"
     ]
    ],
-   "image": "images/w/w214.webp"
+   "image": "images/w/w214.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມວ",
+      "maew"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຜອມ",
+      "phom"
+     ]
+    ],
+    "zh": "这只猫瘦"
+   }
   },
   {
    "id": "w215",
@@ -2928,7 +6040,20 @@
      "aat"
     ]
    ],
-   "image": "images/w/w215.webp"
+   "image": "images/w/w215.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫ້ອງນ້ຳ",
+      "hong-nam"
+     ],
+     [
+      "ສະອາດ",
+      "sa-aat"
+     ]
+    ],
+    "zh": "厕所干净"
+   }
   },
   {
    "id": "w216",
@@ -2943,7 +6068,24 @@
      "puean"
     ]
    ],
-   "image": "images/w/w216.webp"
+   "image": "images/w/w216.webp",
+   "ex": {
+    "words": [
+     [
+      "ເສື້ອ",
+      "suea"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ເປື້ອນ",
+      "puean"
+     ]
+    ],
+    "zh": "这件衣服脏"
+   }
   },
   {
    "id": "w217",
@@ -2958,7 +6100,20 @@
      "ngaai"
     ]
    ],
-   "image": "images/w/w217.webp"
+   "image": "images/w/w217.webp",
+   "ex": {
+    "words": [
+     [
+      "ພາສາລາວ",
+      "phaa-saa-laao"
+     ],
+     [
+      "ງ່າຍ",
+      "ngaai"
+     ]
+    ],
+    "zh": "老挝语容易"
+   }
   },
   {
    "id": "w218",
@@ -2973,7 +6128,20 @@
      "nyaak"
     ]
    ],
-   "image": "images/w/w218.webp"
+   "image": "images/w/w218.webp",
+   "ex": {
+    "words": [
+     [
+      "ພາສາຈີນ",
+      "phaa-saa-jiin"
+     ],
+     [
+      "ຍາກ",
+      "nyaak"
+     ]
+    ],
+    "zh": "汉语难"
+   }
   },
   {
    "id": "w219",
@@ -2988,7 +6156,24 @@
      "khaeng"
     ]
    ],
-   "image": "images/w/w219.webp"
+   "image": "images/w/w219.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕຽງ",
+      "tiang"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຂງ",
+      "khaeng"
+     ]
+    ],
+    "zh": "这张床硬"
+   }
   },
   {
    "id": "w220",
@@ -3003,7 +6188,24 @@
      "maa"
     ]
    ],
-   "image": "images/w/w220.webp"
+   "image": "images/w/w220.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ມາ",
+      "maa"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ]
+    ],
+    "zh": "请过来这里"
+   }
   },
   {
    "id": "w221",
@@ -3018,7 +6220,24 @@
      "hen"
     ]
    ],
-   "image": "images/w/w221.webp"
+   "image": "images/w/w221.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຫັນ",
+      "hen"
+     ],
+     [
+      "ຊ້າງ",
+      "saang"
+     ]
+    ],
+    "zh": "我看见大象"
+   }
   },
   {
    "id": "w222",
@@ -3033,7 +6252,24 @@
      "fang"
     ]
    ],
-   "image": "images/w/w222.webp"
+   "image": "images/w/w222.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຟັງ",
+      "fang"
+     ],
+     [
+      "ເພງ",
+      "pheng"
+     ]
+    ],
+    "zh": "我听歌"
+   }
   },
   {
    "id": "w223",
@@ -3048,7 +6284,24 @@
      "duem"
     ]
    ],
-   "image": "images/w/w223.webp"
+   "image": "images/w/w223.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ດື່ມ",
+      "duem"
+     ],
+     [
+      "ນ້ຳ",
+      "nam"
+     ]
+    ],
+    "zh": "我喝水"
+   }
   },
   {
    "id": "w224",
@@ -3063,7 +6316,28 @@
      "nyaang"
     ]
    ],
-   "image": "images/w/w224.webp"
+   "image": "images/w/w224.webp",
+   "ex": {
+    "words": [
+     [
+      "ພວກຂ້ອຍ",
+      "phuak-khoi"
+     ],
+     [
+      "ຍ່າງ",
+      "nyaang"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "我们走路去市场"
+   }
   },
   {
    "id": "w225",
@@ -3078,7 +6352,24 @@
      "laen"
     ]
    ],
-   "image": "images/w/w225.webp"
+   "image": "images/w/w225.webp",
+   "ex": {
+    "words": [
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ແລ່ນ",
+      "laen"
+     ],
+     [
+      "ໄວ",
+      "wai"
+     ]
+    ],
+    "zh": "他跑得快"
+   }
   },
   {
    "id": "w226",
@@ -3093,7 +6384,24 @@
      "nang"
     ]
    ],
-   "image": "images/w/w226.webp"
+   "image": "images/w/w226.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ນັ່ງ",
+      "nang"
+     ],
+     [
+      "ຕັ່ງ",
+      "tang"
+     ]
+    ],
+    "zh": "请坐椅子"
+   }
   },
   {
    "id": "w227",
@@ -3108,7 +6416,24 @@
      "khian"
     ]
    ],
-   "image": "images/w/w227.webp"
+   "image": "images/w/w227.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຂຽນ",
+      "khian"
+     ],
+     [
+      "ປຶ້ມ",
+      "puem"
+     ]
+    ],
+    "zh": "我写书"
+   }
   },
   {
    "id": "w228",
@@ -3123,7 +6448,24 @@
      "aan"
     ]
    ],
-   "image": "images/w/w228.webp"
+   "image": "images/w/w228.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ອ່ານ",
+      "aan"
+     ],
+     [
+      "ປຶ້ມ",
+      "puem"
+     ]
+    ],
+    "zh": "我读书"
+   }
   },
   {
    "id": "w229",
@@ -3138,7 +6480,24 @@
      "laang"
     ]
    ],
-   "image": "images/w/w229.webp"
+   "image": "images/w/w229.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ລ້າງ",
+      "laang"
+     ],
+     [
+      "ຈານ",
+      "jaan"
+     ]
+    ],
+    "zh": "我洗盘子"
+   }
   },
   {
    "id": "w230",
@@ -3153,7 +6512,24 @@
      "het"
     ]
    ],
-   "image": "images/w/w230.webp"
+   "image": "images/w/w230.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຈົ້າ",
+      "jao"
+     ],
+     [
+      "ເຮັດ",
+      "het"
+     ],
+     [
+      "ຫຍັງ",
+      "nyang"
+     ]
+    ],
+    "zh": "你在做什么"
+   }
   },
   {
    "id": "w231",
@@ -3168,7 +6544,28 @@
      "hai"
     ]
    ],
-   "image": "images/w/w231.webp"
+   "image": "images/w/w231.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ໃຫ້",
+      "hai"
+     ],
+     [
+      "ເງິນ",
+      "ngoen"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ]
+    ],
+    "zh": "我给他钱"
+   }
   },
   {
    "id": "w232",
@@ -3183,7 +6580,28 @@
      "yuen"
     ]
    ],
-   "image": "images/w/w232.webp"
+   "image": "images/w/w232.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ຢືນ",
+      "yuen"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ]
+    ],
+    "zh": "请站在这里"
+   }
   },
   {
    "id": "w233",
@@ -3198,7 +6616,24 @@
      "yuu"
     ]
    ],
-   "image": "images/w/w233.webp"
+   "image": "images/w/w233.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "我在家"
+   }
   },
   {
    "id": "w234",
@@ -3213,7 +6648,24 @@
      "poet"
     ]
    ],
-   "image": "images/w/w234.webp"
+   "image": "images/w/w234.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ເປີດ",
+      "poet"
+     ],
+     [
+      "ປະຕູ",
+      "pa-tuu"
+     ]
+    ],
+    "zh": "请打开门"
+   }
   },
   {
    "id": "w235",
@@ -3228,7 +6680,24 @@
      "pit"
     ]
    ],
-   "image": "images/w/w235.webp"
+   "image": "images/w/w235.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ປິດ",
+      "pit"
+     ],
+     [
+      "ປະຕູ",
+      "pa-tuu"
+     ]
+    ],
+    "zh": "请关上门"
+   }
   },
   {
    "id": "w236",
@@ -3247,7 +6716,20 @@
      "pai"
     ]
    ],
-   "image": "images/w/w236.webp"
+   "image": "images/w/w236.webp",
+   "ex": {
+    "words": [
+     [
+      "ກະລຸນາ",
+      "ka-lu-naa"
+     ],
+     [
+      "ເຂົ້າໄປ",
+      "khao-pai"
+     ]
+    ],
+    "zh": "请进去"
+   }
   },
   {
    "id": "w237",
@@ -3262,7 +6744,24 @@
      "ook"
     ]
    ],
-   "image": "images/w/w237.webp"
+   "image": "images/w/w237.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ອອກ",
+      "ook"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ]
+    ],
+    "zh": "我出去"
+   }
   },
   {
    "id": "w238",
@@ -3277,7 +6776,24 @@
      "khuen"
     ]
    ],
-   "image": "images/w/w238.webp"
+   "image": "images/w/w238.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂຶ້ນ",
+      "khuen"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ເທິງ",
+      "thoeng"
+     ]
+    ],
+    "zh": "上去上面"
+   }
   },
   {
    "id": "w239",
@@ -3292,7 +6808,24 @@
      "long"
     ]
    ],
-   "image": "images/w/w239.webp"
+   "image": "images/w/w239.webp",
+   "ex": {
+    "words": [
+     [
+      "ລົງ",
+      "long"
+     ],
+     [
+      "ມາ",
+      "maa"
+     ],
+     [
+      "ຂ້າງລຸ່ມ",
+      "khaang-lum"
+     ]
+    ],
+    "zh": "下来下面"
+   }
   },
   {
    "id": "w240",
@@ -3307,7 +6840,24 @@
      "mong"
     ]
    ],
-   "image": "images/w/w240.webp"
+   "image": "images/w/w240.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມອງ",
+      "mong"
+     ],
+     [
+      "ຟ້າ",
+      "faa"
+     ]
+    ],
+    "zh": "我看天空"
+   }
   },
   {
    "id": "w241",
@@ -3326,7 +6876,20 @@
      "hai"
     ]
    ],
-   "image": "images/w/w241.webp"
+   "image": "images/w/w241.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດັກນ້ອຍ",
+      "dek-noi"
+     ],
+     [
+      "ຮ້ອງໄຫ້",
+      "hong-hai"
+     ]
+    ],
+    "zh": "小孩哭"
+   }
   },
   {
    "id": "w242",
@@ -3345,7 +6908,20 @@
      "pheng"
     ]
    ],
-   "image": "images/w/w242.webp"
+   "image": "images/w/w242.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຮ້ອງເພງ",
+      "hong-pheng"
+     ]
+    ],
+    "zh": "我唱歌"
+   }
   },
   {
    "id": "w243",
@@ -3360,7 +6936,20 @@
      "ten"
     ]
    ],
-   "image": "images/w/w243.webp"
+   "image": "images/w/w243.webp",
+   "ex": {
+    "words": [
+     [
+      "ພວກເຮົາ",
+      "phuak-hao"
+     ],
+     [
+      "ເຕັ້ນ",
+      "ten"
+     ]
+    ],
+    "zh": "我们跳舞"
+   }
   },
   {
    "id": "w244",
@@ -3375,7 +6964,20 @@
      "lin"
     ]
    ],
-   "image": "images/w/w244.webp"
+   "image": "images/w/w244.webp",
+   "ex": {
+    "words": [
+     [
+      "ເດັກນ້ອຍ",
+      "dek-noi"
+     ],
+     [
+      "ຫຼິ້ນ",
+      "lin"
+     ]
+    ],
+    "zh": "小孩玩"
+   }
   },
   {
    "id": "w245",
@@ -3394,7 +6996,24 @@
      "haa"
     ]
    ],
-   "image": "images/w/w245.webp"
+   "image": "images/w/w245.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຊອກຫາ",
+      "sok-haa"
+     ],
+     [
+      "ໝາ",
+      "maa"
+     ]
+    ],
+    "zh": "我寻找狗"
+   }
   },
   {
    "id": "w246",
@@ -3409,7 +7028,24 @@
      "phop"
     ]
    ],
-   "image": "images/w/w246.webp"
+   "image": "images/w/w246.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ພົບ",
+      "phop"
+     ],
+     [
+      "ເພື່ອນ",
+      "phuean"
+     ]
+    ],
+    "zh": "我遇见朋友"
+   }
   },
   {
    "id": "w247",
@@ -3424,7 +7060,24 @@
      "thaam"
     ]
    ],
-   "image": "images/w/w247.webp"
+   "image": "images/w/w247.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍ",
+      "khor"
+     ],
+     [
+      "ຖາມ",
+      "thaam"
+     ],
+     [
+      "ໜ້ອຍໜຶ່ງ",
+      "noi-nueng"
+     ]
+    ],
+    "zh": "我问一下"
+   }
   },
   {
    "id": "w248",
@@ -3439,7 +7092,24 @@
      "top"
     ]
    ],
-   "image": "images/w/w248.webp"
+   "image": "images/w/w248.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອບ",
+      "top"
+     ],
+     [
+      "ຄຳຖາມ",
+      "kham-thaam"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ]
+    ],
+    "zh": "回答这个问题"
+   }
   },
   {
    "id": "w249",
@@ -3454,7 +7124,28 @@
      "aai"
     ]
    ],
-   "image": "images/w/w249.webp"
+   "image": "images/w/w249.webp",
+   "ex": {
+    "words": [
+     [
+      "ອ້າຍ",
+      "aai"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ດີ",
+      "dii"
+     ]
+    ],
+    "zh": "我哥哥很好"
+   }
   },
   {
    "id": "w250",
@@ -3469,7 +7160,24 @@
      "ueai"
     ]
    ],
-   "image": "images/w/w250.webp"
+   "image": "images/w/w250.webp",
+   "ex": {
+    "words": [
+     [
+      "ເອື້ອຍ",
+      "ueai"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າໜຽວ",
+      "khao-niao"
+     ]
+    ],
+    "zh": "姐姐吃糯米饭"
+   }
   },
   {
    "id": "w251",
@@ -3484,7 +7192,28 @@
      "noong"
     ]
    ],
-   "image": "images/w/w251.webp"
+   "image": "images/w/w251.webp",
+   "ex": {
+    "words": [
+     [
+      "ນ້ອງ",
+      "noong"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "弟弟/妹妹在家睡觉"
+   }
   },
   {
    "id": "w252",
@@ -3499,7 +7228,28 @@
      "puu"
     ]
    ],
-   "image": "images/w/w252.webp"
+   "image": "images/w/w252.webp",
+   "ex": {
+    "words": [
+     [
+      "ປູ່",
+      "puu"
+     ],
+     [
+      "ຍ່າງ",
+      "nyaang"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "爷爷走去市场"
+   }
   },
   {
    "id": "w253",
@@ -3514,7 +7264,28 @@
      "nyaa"
     ]
    ],
-   "image": "images/w/w253.webp"
+   "image": "images/w/w253.webp",
+   "ex": {
+    "words": [
+     [
+      "ຍ່າ",
+      "nyaa"
+     ],
+     [
+      "ນັ່ງ",
+      "nang"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "奶奶坐在家"
+   }
   },
   {
    "id": "w254",
@@ -3529,7 +7300,28 @@
      "nyaai"
     ]
    ],
-   "image": "images/w/w254.webp"
+   "image": "images/w/w254.webp",
+   "ex": {
+    "words": [
+     [
+      "ຍາຍ",
+      "nyaai"
+     ],
+     [
+      "ມາ",
+      "maa"
+     ],
+     [
+      "ຫາ",
+      "haa"
+     ],
+     [
+      "ເຮົາ",
+      "hao"
+     ]
+    ],
+    "zh": "外婆来找我们"
+   }
   },
   {
    "id": "w255",
@@ -3544,7 +7336,28 @@
      "luuk"
     ]
    ],
-   "image": "images/w/w255.webp"
+   "image": "images/w/w255.webp",
+   "ex": {
+    "words": [
+     [
+      "ລູກ",
+      "luuk"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນ້ອຍ",
+      "noi"
+     ]
+    ],
+    "zh": "我的孩子小"
+   }
   },
   {
    "id": "w256",
@@ -3559,7 +7372,32 @@
      "phua"
     ]
    ],
-   "image": "images/w/w256.webp"
+   "image": "images/w/w256.webp",
+   "ex": {
+    "words": [
+     [
+      "ຜົວ",
+      "phua"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເປັນ",
+      "pen"
+     ],
+     [
+      "ຄູ",
+      "khuu"
+     ]
+    ],
+    "zh": "我丈夫是老师"
+   }
   },
   {
    "id": "w257",
@@ -3574,7 +7412,28 @@
      "mia"
     ]
    ],
-   "image": "images/w/w257.webp"
+   "image": "images/w/w257.webp",
+   "ex": {
+    "words": [
+     [
+      "ເມຍ",
+      "mia"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "他的妻子很美"
+   }
   },
   {
    "id": "w258",
@@ -3589,7 +7448,24 @@
      "khuu"
     ]
    ],
-   "image": "images/w/w258.webp"
+   "image": "images/w/w258.webp",
+   "ex": {
+    "words": [
+     [
+      "ຄູ",
+      "khuu"
+     ],
+     [
+      "ສອນ",
+      "son"
+     ],
+     [
+      "ພາສາລາວ",
+      "phaa-saa-laao"
+     ]
+    ],
+    "zh": "老师教老挝语"
+   }
   },
   {
    "id": "w259",
@@ -3604,7 +7480,24 @@
      "mor"
     ]
    ],
-   "image": "images/w/w259.webp"
+   "image": "images/w/w259.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝໍ",
+      "mor"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໂຮງໝໍ",
+      "hoong-mor"
+     ]
+    ],
+    "zh": "医生在医院"
+   }
   },
   {
    "id": "w260",
@@ -3623,7 +7516,24 @@
      "luat"
     ]
    ],
-   "image": "images/w/w260.webp"
+   "image": "images/w/w260.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕຳຫຼວດ",
+      "tam-luat"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຖະໜົນ",
+      "tha-non"
+     ]
+    ],
+    "zh": "警察在街上"
+   }
   },
   {
    "id": "w261",
@@ -3642,7 +7552,24 @@
      "haan"
     ]
    ],
-   "image": "images/w/w261.webp"
+   "image": "images/w/w261.webp",
+   "ex": {
+    "words": [
+     [
+      "ທະຫານ",
+      "tha-haan"
+     ],
+     [
+      "ຍິງ",
+      "nying"
+     ],
+     [
+      "ປືນ",
+      "puen"
+     ]
+    ],
+    "zh": "军人开枪"
+   }
   },
   {
    "id": "w262",
@@ -3665,7 +7592,20 @@
      "ngaan"
     ]
    ],
-   "image": "images/w/w262.webp"
+   "image": "images/w/w262.webp",
+   "ex": {
+    "words": [
+     [
+      "ພະນັກງານ",
+      "pha-nak-ngaan"
+     ],
+     [
+      "ເຮັດວຽກ",
+      "het-wiak"
+     ]
+    ],
+    "zh": "职员在工作"
+   }
   },
   {
    "id": "w263",
@@ -3688,7 +7628,24 @@
      "kon"
     ]
    ],
-   "image": "images/w/w263.webp"
+   "image": "images/w/w263.webp",
+   "ex": {
+    "words": [
+     [
+      "ກຳມະກອນ",
+      "kam-ma-kon"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຂົ້າ",
+      "khao"
+     ]
+    ],
+    "zh": "工人在吃饭"
+   }
   },
   {
    "id": "w264",
@@ -3703,7 +7660,28 @@
      "suun"
     ]
    ],
-   "image": "images/w/w264.webp"
+   "image": "images/w/w264.webp",
+   "ex": {
+    "words": [
+     [
+      "ສູນ",
+      "suun"
+     ],
+     [
+      "ບໍ່",
+      "bor"
+     ],
+     [
+      "ແມ່ນ",
+      "maen"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ]
+    ],
+    "zh": "零不是一"
+   }
   },
   {
    "id": "w265",
@@ -3718,7 +7696,28 @@
      "nueng"
     ]
    ],
-   "image": "images/w/w265.webp"
+   "image": "images/w/w265.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂໍ",
+      "khor"
+     ],
+     [
+      "ກາເຟ",
+      "kaa-fee"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ],
+     [
+      "ຈອກ",
+      "jok"
+     ]
+    ],
+    "zh": "请给我一杯咖啡"
+   }
   },
   {
    "id": "w266",
@@ -3733,7 +7732,28 @@
      "soong"
     ]
    ],
-   "image": "images/w/w266.webp"
+   "image": "images/w/w266.webp",
+   "ex": {
+    "words": [
+     [
+      "ສອງ",
+      "soong"
+     ],
+     [
+      "ຄົນ",
+      "khon"
+     ],
+     [
+      "ມາ",
+      "maa"
+     ],
+     [
+      "ນຳກັນ",
+      "nam-kan"
+     ]
+    ],
+    "zh": "两个人一起来"
+   }
   },
   {
    "id": "w267",
@@ -3748,7 +7768,24 @@
      "saam"
     ]
    ],
-   "image": "images/w/w267.webp"
+   "image": "images/w/w267.webp",
+   "ex": {
+    "words": [
+     [
+      "ສາມ",
+      "saam"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ],
+     [
+      "ກ່ອນ",
+      "kon"
+     ]
+    ],
+    "zh": "三天前"
+   }
   },
   {
    "id": "w268",
@@ -3763,7 +7800,28 @@
      "sii"
     ]
    ],
-   "image": "images/w/w268.webp"
+   "image": "images/w/w268.webp",
+   "ex": {
+    "words": [
+     [
+      "ສີ່",
+      "sii"
+     ],
+     [
+      "ຄົນ",
+      "khon"
+     ],
+     [
+      "ນັ່ງ",
+      "nang"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ]
+    ],
+    "zh": "四个人坐着"
+   }
   },
   {
    "id": "w269",
@@ -3778,7 +7836,24 @@
      "haa"
     ]
    ],
-   "image": "images/w/w269.webp"
+   "image": "images/w/w269.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫ້າ",
+      "haa"
+     ],
+     [
+      "ນາທີ",
+      "naa-thii"
+     ],
+     [
+      "ກ່ອນ",
+      "kon"
+     ]
+    ],
+    "zh": "五分钟前"
+   }
   },
   {
    "id": "w270",
@@ -3793,7 +7868,24 @@
      "hok"
     ]
    ],
-   "image": "images/w/w270.webp"
+   "image": "images/w/w270.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫົກ",
+      "hok"
+     ],
+     [
+      "ໂມງ",
+      "moong"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ]
+    ],
+    "zh": "六点了"
+   }
   },
   {
    "id": "w271",
@@ -3808,7 +7900,32 @@
      "jet"
     ]
    ],
-   "image": "images/w/w271.webp"
+   "image": "images/w/w271.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຈັດ",
+      "jet"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ],
+     [
+      "ໃນ",
+      "nai"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ],
+     [
+      "ອາທິດ",
+      "aa-thit"
+     ]
+    ],
+    "zh": "一周有七天"
+   }
   },
   {
    "id": "w272",
@@ -3823,7 +7940,28 @@
      "paet"
     ]
    ],
-   "image": "images/w/w272.webp"
+   "image": "images/w/w272.webp",
+   "ex": {
+    "words": [
+     [
+      "ແປດ",
+      "paet"
+     ],
+     [
+      "ຄົນ",
+      "khon"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "八个人在家"
+   }
   },
   {
    "id": "w273",
@@ -3838,7 +7976,24 @@
      "kao"
     ]
    ],
-   "image": "images/w/w273.webp"
+   "image": "images/w/w273.webp",
+   "ex": {
+    "words": [
+     [
+      "ເກົ້າ",
+      "kao"
+     ],
+     [
+      "ໂມງ",
+      "moong"
+     ],
+     [
+      "ແລ້ວ",
+      "laew"
+     ]
+    ],
+    "zh": "九点了"
+   }
   },
   {
    "id": "w274",
@@ -3853,7 +8008,28 @@
      "sip"
     ]
    ],
-   "image": "images/w/w274.webp"
+   "image": "images/w/w274.webp",
+   "ex": {
+    "words": [
+     [
+      "ສິບ",
+      "sip"
+     ],
+     [
+      "ຄົນ",
+      "khon"
+     ],
+     [
+      "ມາ",
+      "maa"
+     ],
+     [
+      "ຮຽນ",
+      "hian"
+     ]
+    ],
+    "zh": "十个人来学习"
+   }
   },
   {
    "id": "w275",
@@ -3868,7 +8044,28 @@
      "saao"
     ]
    ],
-   "image": "images/w/w275.webp"
+   "image": "images/w/w275.webp",
+   "ex": {
+    "words": [
+     [
+      "ຊາວ",
+      "saao"
+     ],
+     [
+      "ຄົນ",
+      "khon"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "二十人在市场"
+   }
   },
   {
    "id": "w276",
@@ -3883,7 +8080,24 @@
      "hooi"
     ]
    ],
-   "image": "images/w/w276.webp"
+   "image": "images/w/w276.webp",
+   "ex": {
+    "words": [
+     [
+      "ຮ້ອຍ",
+      "hooi"
+     ],
+     [
+      "ກີບ",
+      "kiip"
+     ],
+     [
+      "ພໍດີ",
+      "phor-dii"
+     ]
+    ],
+    "zh": "一百基普正好"
+   }
   },
   {
    "id": "w277",
@@ -3898,7 +8112,28 @@
      "phan"
     ]
    ],
-   "image": "images/w/w277.webp"
+   "image": "images/w/w277.webp",
+   "ex": {
+    "words": [
+     [
+      "ພັນ",
+      "phan"
+     ],
+     [
+      "ກີບ",
+      "kiip"
+     ],
+     [
+      "ແພງ",
+      "phaeng"
+     ],
+     [
+      "ເກີນ",
+      "koen"
+     ]
+    ],
+    "zh": "一千基普太贵"
+   }
   },
   {
    "id": "w278",
@@ -3913,7 +8148,24 @@
      "jak"
     ]
    ],
-   "image": "images/w/w278.webp"
+   "image": "images/w/w278.webp",
+   "ex": {
+    "words": [
+     [
+      "ອັນນີ້",
+      "an-nii"
+     ],
+     [
+      "ຈັກ",
+      "jak"
+     ],
+     [
+      "ກີບ",
+      "kiip"
+     ]
+    ],
+    "zh": "这个多少钱"
+   }
   },
   {
    "id": "w279",
@@ -3932,7 +8184,28 @@
      "nueng"
     ]
    ],
-   "image": "images/w/w279.webp"
+   "image": "images/w/w279.webp",
+   "ex": {
+    "words": [
+     [
+      "ທີ່ໜຶ່ງ",
+      "thii-nueng"
+     ],
+     [
+      "ແມ່ນ",
+      "maen"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ]
+    ],
+    "zh": "第一个是我的"
+   }
   },
   {
    "id": "w280",
@@ -3947,7 +8220,24 @@
      "khoeng"
     ]
    ],
-   "image": "images/w/w280.webp"
+   "image": "images/w/w280.webp",
+   "ex": {
+    "words": [
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຄິ່ງ",
+      "khoeng"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ]
+    ],
+    "zh": "吃一半"
+   }
   },
   {
    "id": "w281",
@@ -3966,7 +8256,28 @@
      "mot"
     ]
    ],
-   "image": "images/w/w281.webp"
+   "image": "images/w/w281.webp",
+   "ex": {
+    "words": [
+     [
+      "ທັງໝົດ",
+      "thang-mot"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ຈັກ",
+      "jak"
+     ],
+     [
+      "ກີບ",
+      "kiip"
+     ]
+    ],
+    "zh": "全部这些多少钱"
+   }
   },
   {
    "id": "w282",
@@ -3981,7 +8292,28 @@
      "hua"
     ]
    ],
-   "image": "images/w/w282.webp"
+   "image": "images/w/w282.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫົວ",
+      "hua"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我的头疼"
+   }
   },
   {
    "id": "w283",
@@ -3996,7 +8328,28 @@
      "taa"
     ]
    ],
-   "image": "images/w/w283.webp"
+   "image": "images/w/w283.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕາ",
+      "taa"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "她的眼睛很美"
+   }
   },
   {
    "id": "w284",
@@ -4011,7 +8364,28 @@
      "huu"
     ]
    ],
-   "image": "images/w/w284.webp"
+   "image": "images/w/w284.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫູ",
+      "huu"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我的耳朵疼"
+   }
   },
   {
    "id": "w285",
@@ -4026,7 +8400,28 @@
      "dang"
     ]
    ],
-   "image": "images/w/w285.webp"
+   "image": "images/w/w285.webp",
+   "ex": {
+    "words": [
+     [
+      "ດັງ",
+      "dang"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ໝາ",
+      "maa"
+     ],
+     [
+      "ແຫຼມ",
+      "laem"
+     ]
+    ],
+    "zh": "狗的鼻子很灵"
+   }
   },
   {
    "id": "w286",
@@ -4041,7 +8436,28 @@
      "paak"
     ]
    ],
-   "image": "images/w/w286.webp"
+   "image": "images/w/w286.webp",
+   "ex": {
+    "words": [
+     [
+      "ປາກ",
+      "paak"
+     ],
+     [
+      "ຂອງ",
+      "khong"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ຫົວ",
+      "hua"
+     ]
+    ],
+    "zh": "他的嘴在笑"
+   }
   },
   {
    "id": "w287",
@@ -4056,7 +8472,24 @@
      "khaew"
     ]
    ],
-   "image": "images/w/w287.webp"
+   "image": "images/w/w287.webp",
+   "ex": {
+    "words": [
+     [
+      "ແຂ້ວ",
+      "khaew"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我牙疼"
+   }
   },
   {
    "id": "w288",
@@ -4071,7 +8504,24 @@
      "liin"
     ]
    ],
-   "image": "images/w/w288.webp"
+   "image": "images/w/w288.webp",
+   "ex": {
+    "words": [
+     [
+      "ລີ້ນ",
+      "liin"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຮ້ອນ",
+      "hon"
+     ]
+    ],
+    "zh": "我舌头很烫"
+   }
   },
   {
    "id": "w289",
@@ -4086,7 +8536,24 @@
      "khor"
     ]
    ],
-   "image": "images/w/w289.webp"
+   "image": "images/w/w289.webp",
+   "ex": {
+    "words": [
+     [
+      "ຄໍ",
+      "khor"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我脖子疼"
+   }
   },
   {
    "id": "w290",
@@ -4101,7 +8568,28 @@
      "mue"
     ]
    ],
-   "image": "images/w/w290.webp"
+   "image": "images/w/w290.webp",
+   "ex": {
+    "words": [
+     [
+      "ລ້າງ",
+      "laang"
+     ],
+     [
+      "ມື",
+      "mue"
+     ],
+     [
+      "ກ່ອນ",
+      "kon"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ]
+    ],
+    "zh": "吃饭前洗手"
+   }
   },
   {
    "id": "w291",
@@ -4120,7 +8608,24 @@
      "mue"
     ]
    ],
-   "image": "images/w/w291.webp"
+   "image": "images/w/w291.webp",
+   "ex": {
+    "words": [
+     [
+      "ນິ້ວມື",
+      "niu-mue"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我手指疼"
+   }
   },
   {
    "id": "w292",
@@ -4135,7 +8640,24 @@
      "khaen"
     ]
    ],
-   "image": "images/w/w292.webp"
+   "image": "images/w/w292.webp",
+   "ex": {
+    "words": [
+     [
+      "ແຂນ",
+      "khaen"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我胳膊疼"
+   }
   },
   {
    "id": "w293",
@@ -4150,7 +8672,24 @@
      "tiin"
     ]
    ],
-   "image": "images/w/w293.webp"
+   "image": "images/w/w293.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕີນ",
+      "tiin"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຢັນ",
+      "yen"
+     ]
+    ],
+    "zh": "我脚冷"
+   }
   },
   {
    "id": "w294",
@@ -4165,7 +8704,24 @@
      "khaa"
     ]
    ],
-   "image": "images/w/w294.webp"
+   "image": "images/w/w294.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂາ",
+      "khaa"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຍາວ",
+      "nyaao"
+     ]
+    ],
+    "zh": "我腿长"
+   }
   },
   {
    "id": "w295",
@@ -4180,7 +8736,24 @@
      "khao"
     ]
    ],
-   "image": "images/w/w295.webp"
+   "image": "images/w/w295.webp",
+   "ex": {
+    "words": [
+     [
+      "ເຂົ່າ",
+      "khao"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我膝盖疼"
+   }
   },
   {
    "id": "w296",
@@ -4195,7 +8768,24 @@
      "lang"
     ]
    ],
-   "image": "images/w/w296.webp"
+   "image": "images/w/w296.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫຼັງ",
+      "lang"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຈັບ",
+      "jep"
+     ]
+    ],
+    "zh": "我背疼"
+   }
   },
   {
    "id": "w297",
@@ -4210,7 +8800,24 @@
      "thong"
     ]
    ],
-   "image": "images/w/w297.webp"
+   "image": "images/w/w297.webp",
+   "ex": {
+    "words": [
+     [
+      "ທ້ອງ",
+      "thong"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຫິວ",
+      "hiu"
+     ]
+    ],
+    "zh": "我肚子饿"
+   }
   },
   {
    "id": "w298",
@@ -4225,7 +8832,28 @@
      "jai"
     ]
    ],
-   "image": "images/w/w298.webp"
+   "image": "images/w/w298.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃຈ",
+      "jai"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ເຕັ້ນ",
+      "ten"
+     ],
+     [
+      "ໄວ",
+      "wai"
+     ]
+    ],
+    "zh": "我心跳得快"
+   }
   },
   {
    "id": "w299",
@@ -4240,7 +8868,24 @@
      "phom"
     ]
    ],
-   "image": "images/w/w299.webp"
+   "image": "images/w/w299.webp",
+   "ex": {
+    "words": [
+     [
+      "ຜົມ",
+      "phom"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ],
+     [
+      "ຍາວ",
+      "nyaao"
+     ]
+    ],
+    "zh": "他头发长"
+   }
   },
   {
    "id": "w300",
@@ -4259,7 +8904,24 @@
      "daeng"
     ]
    ],
-   "image": "images/w/w300.webp"
+   "image": "images/w/w300.webp",
+   "ex": {
+    "words": [
+     [
+      "ເສື້ອ",
+      "suea"
+     ],
+     [
+      "ສີແດງ",
+      "sii-daeng"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "红色衣服好看"
+   }
   },
   {
    "id": "w301",
@@ -4278,7 +8940,20 @@
      "khiao"
     ]
    ],
-   "image": "images/w/w301.webp"
+   "image": "images/w/w301.webp",
+   "ex": {
+    "words": [
+     [
+      "ໃບໄມ້",
+      "bai-mai"
+     ],
+     [
+      "ສີຂຽວ",
+      "sii-khiao"
+     ]
+    ],
+    "zh": "树叶是绿色的"
+   }
   },
   {
    "id": "w302",
@@ -4297,7 +8972,20 @@
      "lueang"
     ]
    ],
-   "image": "images/w/w302.webp"
+   "image": "images/w/w302.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກກ້ວຍ",
+      "maak-kuai"
+     ],
+     [
+      "ສີເຫຼືອງ",
+      "sii-lueang"
+     ]
+    ],
+    "zh": "香蕉是黄色的"
+   }
   },
   {
    "id": "w303",
@@ -4316,7 +9004,24 @@
      "faa"
     ]
    ],
-   "image": "images/w/w303.webp"
+   "image": "images/w/w303.webp",
+   "ex": {
+    "words": [
+     [
+      "ຟ້າ",
+      "faa"
+     ],
+     [
+      "ສີຟ້າ",
+      "sii-faa"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "天空蓝色很美"
+   }
   },
   {
    "id": "w304",
@@ -4335,7 +9040,20 @@
      "dam"
     ]
    ],
-   "image": "images/w/w304.webp"
+   "image": "images/w/w304.webp",
+   "ex": {
+    "words": [
+     [
+      "ແມວ",
+      "maew"
+     ],
+     [
+      "ສີດຳ",
+      "sii-dam"
+     ]
+    ],
+    "zh": "黑猫"
+   }
   },
   {
    "id": "w305",
@@ -4354,7 +9072,28 @@
      "khaao"
     ]
    ],
-   "image": "images/w/w305.webp"
+   "image": "images/w/w305.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ເສື້ອ",
+      "suea"
+     ],
+     [
+      "ສີຂາວ",
+      "sii-khaao"
+     ]
+    ],
+    "zh": "我有一件白衣服"
+   }
   },
   {
    "id": "w306",
@@ -4373,7 +9112,24 @@
      "bua"
     ]
    ],
-   "image": "images/w/w306.webp"
+   "image": "images/w/w306.webp",
+   "ex": {
+    "words": [
+     [
+      "ດອກໄມ້",
+      "dok-mai"
+     ],
+     [
+      "ສີບົວ",
+      "sii-bua"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ]
+    ],
+    "zh": "粉色的花很美"
+   }
   },
   {
    "id": "w307",
@@ -4392,7 +9148,20 @@
      "som"
     ]
    ],
-   "image": "images/w/w307.webp"
+   "image": "images/w/w307.webp",
+   "ex": {
+    "words": [
+     [
+      "ໝາກສົ້ມ",
+      "maak-som"
+     ],
+     [
+      "ສີສົ້ມ",
+      "sii-som"
+     ]
+    ],
+    "zh": "橙子是橙色的"
+   }
   },
   {
    "id": "w308",
@@ -4411,7 +9180,24 @@
      "muang"
     ]
    ],
-   "image": "images/w/w308.webp"
+   "image": "images/w/w308.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ມັກ",
+      "mak"
+     ],
+     [
+      "ສີມ່ວງ",
+      "sii-muang"
+     ]
+    ],
+    "zh": "我喜欢紫色"
+   }
   },
   {
    "id": "w309",
@@ -4434,7 +9220,20 @@
      "taan"
     ]
    ],
-   "image": "images/w/w309.webp"
+   "image": "images/w/w309.webp",
+   "ex": {
+    "words": [
+     [
+      "ເກີບ",
+      "koep"
+     ],
+     [
+      "ສີນ້ຳຕານ",
+      "sii-nam-taan"
+     ]
+    ],
+    "zh": "棕色的鞋子"
+   }
   },
   {
    "id": "w310",
@@ -4453,7 +9252,24 @@
      "uen"
     ]
    ],
-   "image": "images/w/w310.webp"
+   "image": "images/w/w310.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ອື່ນ",
+      "mue-uen"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ຕະຫຼາດ",
+      "ta-laat"
+     ]
+    ],
+    "zh": "明天去市场"
+   }
   },
   {
    "id": "w311",
@@ -4472,7 +9288,20 @@
      "waan"
     ]
    ],
-   "image": "images/w/w311.webp"
+   "image": "images/w/w311.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ວານ",
+      "mue-waan"
+     ],
+     [
+      "ຝົນຕົກ",
+      "fon-tok"
+     ]
+    ],
+    "zh": "昨天下雨了"
+   }
   },
   {
    "id": "w312",
@@ -4491,7 +9320,24 @@
      "sao"
     ]
    ],
-   "image": "images/w/w312.webp"
+   "image": "images/w/w312.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອນເຊົ້າ",
+      "ton-sao"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນເຂົ້າ",
+      "kin-khao"
+     ]
+    ],
+    "zh": "早上我吃饭"
+   }
   },
   {
    "id": "w313",
@@ -4510,7 +9356,24 @@
      "laeng"
     ]
    ],
-   "image": "images/w/w313.webp"
+   "image": "images/w/w313.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອນແລງ",
+      "ton-laeng"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ]
+    ],
+    "zh": "晚上我睡觉"
+   }
   },
   {
    "id": "w314",
@@ -4529,7 +9392,32 @@
      "thit"
     ]
    ],
-   "image": "images/w/w314.webp"
+   "image": "images/w/w314.webp",
+   "ex": {
+    "words": [
+     [
+      "ອາທິດ",
+      "aa-thit"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ເຈັດ",
+      "jet"
+     ],
+     [
+      "ມື້",
+      "mue"
+     ]
+    ],
+    "zh": "一周有七天"
+   }
   },
   {
    "id": "w315",
@@ -4544,7 +9432,32 @@
      "pii"
     ]
    ],
-   "image": "images/w/w315.webp"
+   "image": "images/w/w315.webp",
+   "ex": {
+    "words": [
+     [
+      "ປີ",
+      "pii"
+     ],
+     [
+      "ໜຶ່ງ",
+      "nueng"
+     ],
+     [
+      "ມີ",
+      "mii"
+     ],
+     [
+      "ສິບສອງ",
+      "sip-song"
+     ],
+     [
+      "ເດືອນ",
+      "duean"
+     ]
+    ],
+    "zh": "一年有十二个月"
+   }
   },
   {
    "id": "w316",
@@ -4563,7 +9476,28 @@
      "nii"
     ]
    ],
-   "image": "images/w/w316.webp"
+   "image": "images/w/w316.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອນນີ້",
+      "ton-nii"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ເຮືອນ",
+      "huean"
+     ]
+    ],
+    "zh": "现在我在家"
+   }
   },
   {
    "id": "w317",
@@ -4582,7 +9516,28 @@
      "moong"
     ]
    ],
-   "image": "images/w/w317.webp"
+   "image": "images/w/w317.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ສອງ",
+      "soong"
+     ],
+     [
+      "ຊົ່ວໂມງ",
+      "sua-moong"
+     ]
+    ],
+    "zh": "我睡了两个小时"
+   }
   },
   {
    "id": "w318",
@@ -4601,7 +9556,28 @@
      "khuen"
     ]
    ],
-   "image": "images/w/w318.webp"
+   "image": "images/w/w318.webp",
+   "ex": {
+    "words": [
+     [
+      "ມື້ຄືນ",
+      "mue-khuen"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ດີ",
+      "dii"
+     ]
+    ],
+    "zh": "昨晚我睡得好"
+   }
   },
   {
    "id": "w319",
@@ -4620,7 +9596,24 @@
      "baai"
     ]
    ],
-   "image": "images/w/w319.webp"
+   "image": "images/w/w319.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອນບ່າຍ",
+      "ton-baai"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຮຽນ",
+      "hian"
+     ]
+    ],
+    "zh": "下午我学习"
+   }
   },
   {
    "id": "w320",
@@ -4639,7 +9632,28 @@
      "thiang"
     ]
    ],
-   "image": "images/w/w320.webp"
+   "image": "images/w/w320.webp",
+   "ex": {
+    "words": [
+     [
+      "ຕອນທ່ຽງ",
+      "ton-thiang"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ກິນ",
+      "kin"
+     ],
+     [
+      "ເຝີ",
+      "foe"
+     ]
+    ],
+    "zh": "中午我吃米粉"
+   }
   },
   {
    "id": "w321",
@@ -4662,7 +9676,28 @@
      "naa"
     ]
    ],
-   "image": "images/w/w321.webp"
+   "image": "images/w/w321.webp",
+   "ex": {
+    "words": [
+     [
+      "ອາທິດໜ້າ",
+      "aa-thit-naa"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ວັດ",
+      "wat"
+     ]
+    ],
+    "zh": "下周我去寺庙"
+   }
   },
   {
    "id": "w322",
@@ -4681,7 +9716,32 @@
      "naa"
     ]
    ],
-   "image": "images/w/w322.webp"
+   "image": "images/w/w322.webp",
+   "ex": {
+    "words": [
+     [
+      "ປີໜ້າ",
+      "pii-naa"
+     ],
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ຈະ",
+      "ja"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ລາວ",
+      "laao"
+     ]
+    ],
+    "zh": "明年我要去老挝"
+   }
   },
   {
    "id": "w323",
@@ -4704,7 +9764,24 @@
      "bin"
     ]
    ],
-   "image": "images/w/w323.webp"
+   "image": "images/w/w323.webp",
+   "ex": {
+    "words": [
+     [
+      "ສະໜາມບິນ",
+      "sa-naam-bin"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃກ້",
+      "kai"
+     ]
+    ],
+    "zh": "机场在附近"
+   }
   },
   {
    "id": "w324",
@@ -4727,7 +9804,24 @@
      "khaan"
     ]
    ],
-   "image": "images/w/w324.webp"
+   "image": "images/w/w324.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ໄປ",
+      "pai"
+     ],
+     [
+      "ທະນາຄານ",
+      "tha-naa-khaan"
+     ]
+    ],
+    "zh": "我去银行"
+   }
   },
   {
    "id": "w325",
@@ -4750,7 +9844,24 @@
      "haan"
     ]
    ],
-   "image": "images/w/w325.webp"
+   "image": "images/w/w325.webp",
+   "ex": {
+    "words": [
+     [
+      "ຮ້ານອາຫານ",
+      "haan-aa-haan"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ແຊບ",
+      "saep"
+     ]
+    ],
+    "zh": "这家餐厅好吃"
+   }
   },
   {
    "id": "w326",
@@ -4765,7 +9876,28 @@
      "wat"
     ]
    ],
-   "image": "images/w/w326.webp"
+   "image": "images/w/w326.webp",
+   "ex": {
+    "words": [
+     [
+      "ວັດ",
+      "wat"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ງາມ",
+      "ngaam"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这座寺庙很美"
+   }
   },
   {
    "id": "w327",
@@ -4784,7 +9916,28 @@
      "haem"
     ]
    ],
-   "image": "images/w/w327.webp"
+   "image": "images/w/w327.webp",
+   "ex": {
+    "words": [
+     [
+      "ຂ້ອຍ",
+      "khoi"
+     ],
+     [
+      "ນອນ",
+      "non"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໂຮງແຮມ",
+      "hoong-haem"
+     ]
+    ],
+    "zh": "我住在酒店"
+   }
   },
   {
    "id": "w328",
@@ -4803,7 +9956,24 @@
      "nam"
     ]
    ],
-   "image": "images/w/w328.webp"
+   "image": "images/w/w328.webp",
+   "ex": {
+    "words": [
+     [
+      "ຫ້ອງນ້ຳ",
+      "hong-nam"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃສ",
+      "sai"
+     ]
+    ],
+    "zh": "厕所在哪里"
+   }
   },
   {
    "id": "w329",
@@ -4822,7 +9992,28 @@
      "non"
     ]
    ],
-   "image": "images/w/w329.webp"
+   "image": "images/w/w329.webp",
+   "ex": {
+    "words": [
+     [
+      "ຖະໜົນ",
+      "tha-non"
+     ],
+     [
+      "ນີ້",
+      "nii"
+     ],
+     [
+      "ກວ້າງ",
+      "kwaang"
+     ],
+     [
+      "ຫຼາຍ",
+      "laai"
+     ]
+    ],
+    "zh": "这条路很宽"
+   }
   },
   {
    "id": "w330",
@@ -4845,7 +10036,28 @@
      "fee"
     ]
    ],
-   "image": "images/w/w330.webp"
+   "image": "images/w/w330.webp",
+   "ex": {
+    "words": [
+     [
+      "ພົບ",
+      "phop"
+     ],
+     [
+      "ກັນ",
+      "kan"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ຮ້ານກາເຟ",
+      "haan-kaa-fee"
+     ]
+    ],
+    "zh": "在咖啡馆见"
+   }
   },
   {
    "id": "w331",
@@ -4868,7 +10080,24 @@
      "nii"
     ]
    ],
-   "image": "images/w/w331.webp"
+   "image": "images/w/w331.webp",
+   "ex": {
+    "words": [
+     [
+      "ສະຖານີ",
+      "sa-thaa-nii"
+     ],
+     [
+      "ຢູ່",
+      "yuu"
+     ],
+     [
+      "ໃກ້ນີ້",
+      "kai-nii"
+     ]
+    ],
+    "zh": "车站就在这附近"
+   }
   }
  ]
 }

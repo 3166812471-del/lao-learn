@@ -10,6 +10,7 @@ Output layout (read by js/audio.js):
     audio/l/<letterId>_kw.mp3     keyword, e.g. ໄກ່
     audio/w/<wordId>.mp3          whole word
     audio/w/<wordId>_s<n>.mp3     n-th syllable (0-based)
+    audio/w/<wordId>_ex.mp3       example sentence (re-run with --force after editing a sentence)
 """
 import argparse
 import asyncio
@@ -34,6 +35,8 @@ def jobs():
         if len(w.get("syllables", [])) > 1:
             for i, (syl, _) in enumerate(w["syllables"]):
                 yield AUDIO / "w" / f"{w['id']}_s{i}.mp3", syl
+        if w.get("ex"):  # example sentence, read without the learner word-spacing
+            yield AUDIO / "w" / f"{w['id']}_ex.mp3", "".join(l for l, _ in w["ex"]["words"])
 
 
 async def main():

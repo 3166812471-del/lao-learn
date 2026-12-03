@@ -7,6 +7,7 @@ export const letterUrl = (id) => `audio/l/${id}.mp3`;
 export const letterKwUrl = (id) => `audio/l/${id}_kw.mp3`;
 export const wordUrl = (id) => `audio/w/${id}.mp3`;
 export const sylUrl = (id, i) => `audio/w/${id}_s${i}.mp3`;
+export const exUrl = (id) => `audio/w/${id}_ex.mp3`;
 
 /** Play a file; resolves when it ends (or fails). `slow` overrides the setting. */
 export function play(url, { slow } = {}) {

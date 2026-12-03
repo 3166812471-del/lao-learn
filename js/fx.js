@@ -84,12 +84,13 @@ export function onSwipe(el, { onLeft, onRight }) {
 }
 
 /** Bottom feedback sheet. Resolves when the button is pressed. */
-export function sheet({ tone, title, glyphHtml = "", bodyHtml = "", button = "继续", onShow }) {
+export function sheet({ tone, title, glyphHtml = "", bodyHtml = "", extraHtml = "", button = "继续", onShow }) {
   return new Promise((resolve) => {
     const scrim = h(`<div class="scrim"></div>`);
     const el = h(`<div class="sheet ${tone}" role="dialog">
       <div class="s-title">${title}</div>
       <div class="s-body">${glyphHtml}<div class="s-text">${bodyHtml}</div></div>
+      ${extraHtml}
       <button class="btn block ${tone === "ok" ? "ok" : tone === "bad" ? "bad" : ""}">${button}</button>
     </div>`);
     document.body.append(scrim, el);

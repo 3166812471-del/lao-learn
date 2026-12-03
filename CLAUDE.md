@@ -17,6 +17,7 @@ python3 -m http.server 5173
 - `audio/l/<id>.mp3`、`<id>_kw.mp3`，`audio/w/<id>.mp3`、`<id>_s<n>.mp3`：由 `tools/gen_audio.py`（edge-tts，lo-LA-KeomanyNeural）生成。加了新字母/单词后运行 `tools/.venv/bin/python tools/gen_audio.py`，只会补缺的文件。
 - `images/w/<id>.webp`（256px）：单词场景图，由 `tools/gen_images.py`（Gemini 图像模型）生成：每 16 个词画一张 4×4 网格图再自动切片（省钱），提示词用 `tools/visual_hints.json` 里的英文画面描述（不能放中文，否则模型会把答案写进图里）。只补缺图；`--sheets <名字>` 重画某张网格。生成后要人工过一遍网格（`tools/out/sheets/`）。
 - `tools/gen_words.py`：用 DeepSeek 起草新词到 `tools/out/words_raw.json`，Claude 校验（拼写、音节拼接、重复、转写风格）并可用 Gemini 交叉核对后再合并。罗马音风格：长元音双写，ອ 短读 o（ຕອນ→ton），ື→ue，ເ-ິ→oe。
+- 例句：每个词的 `ex = {words: [[老挝词, 罗马音], …], zh}`（给学习者看时词间留空；词库里有的词罗马音以词库为准）。`tools/gen_examples.py` 用 DeepSeek 起草缺例句的词 → Gemini 分词并核对 → Claude 检查后合并。音频 `audio/w/<id>_ex.mp3`（朗读时去掉空格）；改了已有例句要 `gen_audio.py --force`。
 - `js/storage.js` 存储适配层（移植小程序时只换这里）；`js/srs.js` 简化艾宾浩斯；`js/store.js` 状态与数据，无 DOM。
 - `js/views/*` 页面；`css/tokens.css` 设计变量；`css/app.css` 全部样式。
 
