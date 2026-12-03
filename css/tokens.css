@@ -1,0 +1,94 @@
+/* ============================================================
+   Design tokens — 老挝语学习 App
+   视觉主题：“纸本 + 寺庙金”。暖白纸底、墨蓝文字、塔銮金点缀。
+   辅音分类配色（金/珊瑚/青）同时承担教学功能：颜色 = 声调类别。
+   ============================================================ */
+:root {
+  /* 基础色 */
+  --paper: #f7f2e8;
+  --paper-2: #efe7d7;
+  --card: #fffdf8;
+  --ink: #1e1b2e;
+  --ink-2: #4a4660;
+  --ink-3: #8a8597;
+  --line: rgba(30, 27, 46, 0.09);
+  --line-2: rgba(30, 27, 46, 0.16);
+
+  /* 品牌 */
+  --gold: #c8922a;
+  --gold-soft: #f6e6c4;
+  --gold-deep: #9a6a12;
+  --brand: #2b3480;        /* 墨蓝 */
+  --brand-soft: #e3e5f6;
+
+  /* 字母分类色（文字色 / 浅底色） */
+  --c-mid: #c8922a;      --c-mid-bg: #fbf0d9;
+  --c-high: #d9573f;     --c-high-bg: #fde5df;
+  --c-low: #1f8a7d;      --c-low-bg: #d9f1ec;
+  --c-vowel: #4b55b8;    --c-vowel-bg: #e4e6fa;
+  --c-compound: #9a4c9e; --c-compound-bg: #f4e2f4;
+
+  /* 反馈 */
+  --ok: #2f9e6b;   --ok-bg: #dcf3e7;
+  --bad: #e0503f;  --bad-bg: #fde3df;
+
+  /* 字体 */
+  --f-lao: "Noto Sans Lao Looped", "Noto Sans Lao", "Phetsarath OT", sans-serif;
+  --f-lao-ui: "Noto Sans Lao", "Noto Sans Lao Looped", sans-serif;
+  --f-ui: "Nunito", -apple-system, "PingFang SC", "MiSans", "HarmonyOS Sans SC", "Noto Sans SC", sans-serif;
+
+  /* 尺寸 */
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-xl: 34px;
+  --pad: 20px;
+  --tabbar-h: 68px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+
+  /* 阴影 */
+  --sh-1: 0 1px 2px rgba(30, 27, 46, 0.06), 0 2px 8px rgba(30, 27, 46, 0.05);
+  --sh-2: 0 2px 4px rgba(30, 27, 46, 0.05), 0 10px 28px rgba(30, 27, 46, 0.09);
+  --sh-press: 0 1px 1px rgba(30, 27, 46, 0.08);
+
+  /* 动效曲线 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 140ms;
+  --t-med: 280ms;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15131f;
+    --paper-2: #1d1a2a;
+    --card: #231f33;
+    --ink: #f3eee4;
+    --ink-2: #c3bdd0;
+    --ink-3: #847e95;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-2: rgba(255, 255, 255, 0.15);
+
+    --gold: #e2ac46;
+    --gold-soft: #3a2f1a;
+    --gold-deep: #f0c46c;
+    --brand: #8e98f0;
+    --brand-soft: #2a2b4a;
+
+    --c-mid: #e8b24c;      --c-mid-bg: #3a2f1a;
+    --c-high: #f07a63;     --c-high-bg: #3d2320;
+    --c-low: #4cc2b1;      --c-low-bg: #173632;
+    --c-vowel: #8e98f0;    --c-vowel-bg: #262a4d;
+    --c-compound: #d38bd6; --c-compound-bg: #3a2240;
+
+    --ok: #4cc58b;  --ok-bg: #173b2b;
+    --bad: #f2705f; --bad-bg: #3f201c;
+
+    --sh-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --sh-2: 0 10px 30px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "greet",  "title": "问候" },
+    { "id": "food",   "title": "吃喝" },
+    { "id": "animal", "title": "动物" },
+    { "id": "life",   "title": "生活" },
+    { "id": "nature", "title": "自然" },
+    { "id": "adj",    "title": "形容" },
+    { "id": "verb",   "title": "动作" },
+    { "id": "family", "title": "家人" }
+  ],
+  "items": [
+    { "id": "w001", "lao": "ສະບາຍດີ", "roman": "sa-baai-dii", "zh": "你好", "emoji": "👋", "cat": "greet", "syllables": [["ສະ","sa"],["ບາຍ","baai"],["ດີ","dii"]] },
+    { "id": "w002", "lao": "ຂອບໃຈ", "roman": "khop-jai", "zh": "谢谢", "emoji": "🙏", "cat": "greet", "syllables": [["ຂອບ","khop"],["ໃຈ","jai"]] },
+    { "id": "w003", "lao": "ລາກ່ອນ", "roman": "laa-kon", "zh": "再见", "emoji": "🫡", "cat": "greet", "syllables": [["ລາ","laa"],["ກ່ອນ","kon"]] },
+    { "id": "w004", "lao": "ຂໍໂທດ", "roman": "khor-thot", "zh": "对不起", "emoji": "🙇", "cat": "greet", "syllables": [["ຂໍ","khor"],["ໂທດ","thot"]] },
+    { "id": "w005", "lao": "ແມ່ນ", "roman": "maen", "zh": "是", "emoji": "✅", "cat": "greet", "syllables": [["ແມ່ນ","maen"]] },
+    { "id": "w006", "lao": "ບໍ່", "roman": "bor", "zh": "不", "emoji": "❌", "cat": "greet", "syllables": [["ບໍ່","bor"]] },
+
+    { "id": "w010", "lao": "ນ້ຳ", "roman": "nam", "zh": "水", "emoji": "💧", "cat": "food", "syllables": [["ນ້ຳ","nam"]] },
+    { "id": "w011", "lao": "ເຂົ້າ", "roman": "khao", "zh": "米饭", "emoji": "🍚", "cat": "food", "syllables": [["ເຂົ້າ","khao"]] },
+    { "id": "w012", "lao": "ເຂົ້າໜຽວ", "roman": "khao-niao", "zh": "糯米饭", "emoji": "🍙", "cat": "food", "syllables": [["ເຂົ້າ","khao"],["ໜຽວ","niao"]] },
+    { "id": "w013", "lao": "ເຝີ", "roman": "foe", "zh": "米粉（汤粉）", "emoji": "🍜", "cat": "food", "syllables": [["ເຝີ","foe"]] },
+    { "id": "w014", "lao": "ກາເຟ", "roman": "kaa-fee", "zh": "咖啡", "emoji": "☕", "cat": "food", "syllables": [["ກາ","kaa"],["ເຟ","fee"]] },
+    { "id": "w015", "lao": "ເບຍ", "roman": "bia", "zh": "啤酒", "emoji": "🍺", "cat": "food", "syllables": [["ເບຍ","bia"]] },
+    { "id": "w016", "lao": "ໝາກໄມ້", "roman": "maak-mai", "zh": "水果", "emoji": "🍎", "cat": "food", "syllables": [["ໝາກ","maak"],["ໄມ້","mai"]] },
+    { "id": "w017", "lao": "ໄຂ່", "roman": "khai", "zh": "鸡蛋", "emoji": "🥚", "cat": "food", "syllables": [["ໄຂ່","khai"]] },
+
+    { "id": "w020", "lao": "ໝາ", "roman": "maa", "zh": "狗", "emoji": "🐕", "cat": "animal", "syllables": [["ໝາ","maa"]] },
+    { "id": "w021", "lao": "ແມວ", "roman": "maew", "zh": "猫", "emoji": "🐈", "cat": "animal", "syllables": [["ແມວ","maew"]] },
+    { "id": "w022", "lao": "ໄກ່", "roman": "kai", "zh": "鸡", "emoji": "🐔", "cat": "animal", "syllables": [["ໄກ່","kai"]] },
+    { "id": "w023", "lao": "ປາ", "roman": "paa", "zh": "鱼", "emoji": "🐟", "cat": "animal", "syllables": [["ປາ","paa"]] },
+    { "id": "w024", "lao": "ຊ້າງ", "roman": "saang", "zh": "大象", "emoji": "🐘", "cat": "animal", "syllables": [["ຊ້າງ","saang"]] },
+    { "id": "w025", "lao": "ນົກ", "roman": "nok", "zh": "鸟", "emoji": "🐦", "cat": "animal", "syllables": [["ນົກ","nok"]] },
+
+    { "id": "w030", "lao": "ເຮືອນ", "roman": "huean", "zh": "房子 / 家", "emoji": "🏠", "cat": "life", "syllables": [["ເຮືອນ","huean"]] },
+    { "id": "w031", "lao": "ລົດ", "roman": "lot", "zh": "车", "emoji": "🚗", "cat": "life", "syllables": [["ລົດ","lot"]] },
+    { "id": "w032", "lao": "ເງິນ", "roman": "ngoen", "zh": "钱", "emoji": "💰", "cat": "life", "syllables": [["ເງິນ","ngoen"]] },
+    { "id": "w033", "lao": "ຕະຫຼາດ", "roman": "ta-laat", "zh": "市场", "emoji": "🏪", "cat": "life", "syllables": [["ຕະ","ta"],["ຫຼາດ","laat"]] },
+    { "id": "w034", "lao": "ໂຮງຮຽນ", "roman": "hoong-hian", "zh": "学校", "emoji": "🏫", "cat": "life", "syllables": [["ໂຮງ","hoong"],["ຮຽນ","hian"]] },
+    { "id": "w035", "lao": "ໂຮງໝໍ", "roman": "hoong-mor", "zh": "医院", "emoji": "🏥", "cat": "life", "syllables": [["ໂຮງ","hoong"],["ໝໍ","mor"]] },
+    { "id": "w036", "lao": "ປຶ້ມ", "roman": "puem", "zh": "书", "emoji": "📖", "cat": "life", "syllables": [["ປຶ້ມ","puem"]] },
+    { "id": "w037", "lao": "ໂທລະສັບ", "roman": "thoo-la-sap", "zh": "电话 / 手机", "emoji": "📱", "cat": "life", "syllables": [["ໂທ","thoo"],["ລະ","la"],["ສັບ","sap"]] },
+    { "id": "w038", "lao": "ມື້ນີ້", "roman": "mue-nii", "zh": "今天", "emoji": "📅", "cat": "life", "syllables": [["ມື້","mue"],["ນີ້","nii"]] },
+
+    { "id": "w040", "lao": "ຕາເວັນ", "roman": "taa-wen", "zh": "太阳", "emoji": "☀️", "cat": "nature", "syllables": [["ຕາ","taa"],["ເວັນ","wen"]] },
+    { "id": "w041", "lao": "ເດືອນ", "roman": "duean", "zh": "月亮 / 月份", "emoji": "🌙", "cat": "nature", "syllables": [["ເດືອນ","duean"]] },
+    { "id": "w042", "lao": "ຝົນ", "roman": "fon", "zh": "雨", "emoji": "🌧️", "cat": "nature", "syllables": [["ຝົນ","fon"]] },
+    { "id": "w043", "lao": "ດອກໄມ້", "roman": "dok-mai", "zh": "花", "emoji": "🌺", "cat": "nature", "syllables": [["ດອກ","dok"],["ໄມ້","mai"]] },
+    { "id": "w044", "lao": "ຕົ້ນໄມ້", "roman": "ton-mai", "zh": "树", "emoji": "🌳", "cat": "nature", "syllables": [["ຕົ້ນ","ton"],["ໄມ້","mai"]] },
+    { "id": "w045", "lao": "ແມ່ນ້ຳ", "roman": "mae-nam", "zh": "河", "emoji": "🏞️", "cat": "nature", "syllables": [["ແມ່","mae"],["ນ້ຳ","nam"]] },
+    { "id": "w046", "lao": "ພູ", "roman": "phuu", "zh": "山", "emoji": "⛰️", "cat": "nature", "syllables": [["ພູ","phuu"]] },
+
+    { "id": "w050", "lao": "ໃຫຍ່", "roman": "nyai", "zh": "大", "emoji": "🐋", "cat": "adj", "syllables": [["ໃຫຍ່","nyai"]] },
+    { "id": "w051", "lao": "ນ້ອຍ", "roman": "noi", "zh": "小", "emoji": "🐜", "cat": "adj", "syllables": [["ນ້ອຍ","noi"]] },
+    { "id": "w052", "lao": "ຮ້ອນ", "roman": "hon", "zh": "热", "emoji": "🥵", "cat": "adj", "syllables": [["ຮ້ອນ","hon"]] },
+    { "id": "w053", "lao": "ໜາວ", "roman": "nao", "zh": "冷", "emoji": "🥶", "cat": "adj", "syllables": [["ໜາວ","nao"]] },
+    { "id": "w054", "lao": "ດີ", "roman": "dii", "zh": "好", "emoji": "👍", "cat": "adj", "syllables": [["ດີ","dii"]] },
+    { "id": "w055", "lao": "ງາມ", "roman": "ngaam", "zh": "美丽", "emoji": "🌸", "cat": "adj", "syllables": [["ງາມ","ngaam"]] },
+    { "id": "w056", "lao": "ແຊບ", "roman": "saep", "zh": "好吃", "emoji": "😋", "cat": "adj", "syllables": [["ແຊບ","saep"]] },
+
+    { "id": "w060", "lao": "ກິນ", "roman": "kin", "zh": "吃", "emoji": "🍽️", "cat": "verb", "syllables": [["ກິນ","kin"]] },
+    { "id": "w061", "lao": "ນອນ", "roman": "non", "zh": "睡觉", "emoji": "😴", "cat": "verb", "syllables": [["ນອນ","non"]] },
+    { "id": "w062", "lao": "ໄປ", "roman": "pai", "zh": "去", "emoji": "🚶", "cat": "verb", "syllables": [["ໄປ","pai"]] },
+    { "id": "w063", "lao": "ຮຽນ", "roman": "hian", "zh": "学习", "emoji": "✍️", "cat": "verb", "syllables": [["ຮຽນ","hian"]] },
+    { "id": "w064", "lao": "ຊື້", "roman": "sue", "zh": "买", "emoji": "🛒", "cat": "verb", "syllables": [["ຊື້","sue"]] },
+    { "id": "w065", "lao": "ເວົ້າ", "roman": "wao", "zh": "说", "emoji": "🗣️", "cat": "verb", "syllables": [["ເວົ້າ","wao"]] },
+
+    { "id": "w070", "lao": "ແມ່", "roman": "mae", "zh": "妈妈", "emoji": "👩", "cat": "family", "syllables": [["ແມ່","mae"]] },
+    { "id": "w071", "lao": "ພໍ່", "roman": "phor", "zh": "爸爸", "emoji": "👨", "cat": "family", "syllables": [["ພໍ່","phor"]] },
+    { "id": "w072", "lao": "ເພື່ອນ", "roman": "phuean", "zh": "朋友", "emoji": "🤝", "cat": "family", "syllables": [["ເພື່ອນ","phuean"]] },
+    { "id": "w073", "lao": "ເດັກນ້ອຍ", "roman": "dek-noi", "zh": "小孩", "emoji": "🧒", "cat": "family", "syllables": [["ເດັກ","dek"],["ນ້ອຍ","noi"]] }
+  ]
+}

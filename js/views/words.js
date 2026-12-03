@@ -1,0 +1,192 @@
+import { content, state, card, answer, killWord, dueCards, wrongBook, newWordsLeftToday, unseenWords, today } from "../store.js";
+import { MASTERED_LEVEL } from "../srs.js";
+import { play, wordUrl, sylUrl, sfx } from "../audio.js";
+import { h, esc, shuffle, sample, wait, haptic, toast, confetti, sheet } from "../fx.js";
+import { go } from "../router.js";
+import { resultView } from "./letters.js";
+
+const W = (id) => content.wordById[id];
+const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪" };
+
+/* ============================================================
+   单词首页
+   ============================================================ */
+export function wordsHome() {
+  const due = dueCards("w").length;
+  const newLeft = Math.min(newWordsLeftToday(), unseenWords().length);
+  const wrong = wrongBook("w").length;
+  const total = due + newLeft;
+  const t = today();
+
+  const cats = content.words.categories.map((c) => {
+    const ws = content.words.items.filter((w) => w.cat === c.id);
+    const m = ws.filter((w) => (card("w", w.id)?.lv || 0) >= MASTERED_LEVEL).length;
+    const seen = ws.filter((w) => card("w", w.id)).length;
+    return `<div class="cat"><div class="e">${CAT_EMOJI[c.id] || "📚"}</div><div class="n">${esc(c.title)}</div><div class="c">${seen}/${ws.length}</div><div class="ring"><i style="width:${(m / ws.length) * 100}%"></i></div></div>`;
+  }).join("");
+
+  const el = h(`<div>
+    <header class="page-head">
+      <div><div class="lao-title">ຄຳສັບ</div><h1>图文背单词</h1></div>
+      <div class="sub">今日已练 ${t.done} 次</div>
+    </header>
+    <div class="study-stats">
+      <div class="stat-pill new"><div class="n">${newLeft}</div><div class="l">今日新词</div></div>
+      <div class="stat-pill rev"><div class="n">${due}</div><div class="l">待复习</div></div>
+      <div class="stat-pill bad"><div class="n">${wrong}</div><div class="l">错题</div></div>
+    </div>
+    <div style="margin:18px 0 8px">
+      ${total
+        ? `<button class="btn gold block" data-go="#/study/daily">开始背单词 · ${total}</button>`
+        : `<div class="card empty"><div class="e">🌙</div><b>今天的任务完成啦</b>新词额度用完、复习也清空了。可以去“我的”里调高每日新词数。</div>`}
+      ${wrong ? `<button class="btn ghost block" style="margin-top:12px" data-go="#/study/wrong">专攻错题 · ${wrong}</button>` : ""}
+    </div>
+    <div class="group-title">词库 · ${content.words.items.length} 词</div>
+    <div class="cat-grid">${cats}</div>
+  </div>`);
+  return { el };
+}
+
+/* ============================================================
+   背单词会话
+   ============================================================ */
+export function studyView({ mode }) {
+  let queue;
+  if (mode === "wrong") queue = wrongBook("w").map((x) => x.id).slice(0, 20);
+  else {
+    const due = dueCards("w").slice(0, 40);
+    const fresh = unseenWords().slice(0, newWordsLeftToday());
+    // Interleave: two reviews, one new — keeps sessions from front-loading new words.
+    queue = [];
+    while (due.length || fresh.length) {
+      if (due.length) queue.push(due.shift());
+      if (due.length) queue.push(due.shift());
+      if (fresh.length) queue.push(fresh.shift());
+    }
+  }
+  if (!queue.length) { toast("没有需要学习的单词"); return go("#/words"); }
+
+  const total = queue.length;
+  const requeued = new Set();
+  const missed = new Set();
+  let done = 0, firstTry = 0, combo = 0;
+
+  const el = h(`<div>
+    <div class="topbar">
+      <button class="icon-btn" data-go="#/words" aria-label="退出">✕</button>
+      <div class="progress"><i></i></div>
+      <span class="combo"></span>
+    </div>
+    <div class="stage" style="position:relative"></div>
+  </div>`);
+  const stage = el.querySelector(".stage");
+  const comboEl = el.querySelector(".combo");
+
+  function finish() {
+    const score = total ? firstTry / total : 1;
+    sfx.win(); confetti({ count: 90 });
+    const v = resultView({
+      score, right: firstTry, total, passed: true,
+      stars: score >= 0.95 ? 3 : score >= 0.8 ? 2 : 1,
+      title: mode === "wrong" ? "错题清理完成" : "今日单词完成",
+      primary: { label: "完成", href: "#/words" },
+    });
+    // Words shouldn't render as Lao letters in the miss list.
+    if (missed.size) v.el.querySelector(".actions").insertAdjacentHTML("beforebegin",
+      `<div class="quiz-sub" style="margin-bottom:10px">已加入错题本</div><div class="miss-list">${[...missed].map((id) => `<span>${esc(W(id).lao)}</span>`).join("")}</div>`);
+    el.replaceChildren(v.el);
+  }
+
+  function next() {
+    el.querySelector(".progress i").style.width = `${(done / total) * 100}%`;
+    if (!queue.length) return finish();
+    show(queue.shift());
+  }
+
+  function show(id) {
+    const w = W(id);
+    const isNew = !card("w", id);
+    const opts = shuffle([id, ...pickDistractors(w)]);
+    const node = h(`<div class="view-enter">
+      ${isNew ? `<button class="zhan" data-zhan title="已经会了，直接斩掉">⚔️ 斩</button>` : ""}
+      <div class="word-head">
+        <div class="quiz-kind">${isNew ? "新词" : card("w", id).inWrong ? "错题" : "复习"}</div>
+        <div class="word-lao">${esc(w.lao)}</div>
+        <div class="word-roman">${esc(w.roman)}</div>
+        ${w.syllables.length > 1 ? `<div class="syls">${w.syllables.map(([s, r], i) => `<button class="syl" data-syl="${i}"><span class="s1">${esc(s)}</span><span class="s2">${esc(r)}</span></button>`).join("")}</div>` : ""}
+        <div class="word-tools">
+          <button class="speak" data-say aria-label="播放">🔊</button>
+          <button class="speak sm slow" data-slow aria-label="慢速">🐢</button>
+        </div>
+      </div>
+      <div class="options">${opts.map((o) => `<button class="opt" data-id="${o}"><span class="emo">${W(o).emoji}</span><span class="t1">${esc(W(o).zh)}</span><span class="mark"></span></button>`).join("")}</div>
+    </div>`);
+    stage.replaceChildren(node);
+    if (state.settings.autoplay) setTimeout(() => play(wordUrl(id)), 250);
+
+    node.querySelector("[data-say]").onclick = () => play(wordUrl(id));
+    node.querySelector("[data-slow]").onclick = () => play(wordUrl(id), { slow: true });
+    node.querySelectorAll("[data-syl]").forEach((b) => (b.onclick = async () => {
+      b.classList.add("playing"); await play(sylUrl(id, b.dataset.syl)); b.classList.remove("playing");
+    }));
+
+    node.querySelector("[data-zhan]")?.addEventListener("click", async () => {
+      sfx.slash(); haptic.right();
+      const s = h(`<div class="slash"></div>`); document.body.append(s);
+      node.classList.add("word-card-out");
+      killWord(id);
+      done++; firstTry++;
+      await wait(480); s.remove();
+      next();
+    });
+
+    const box = node.querySelector(".options");
+    box.onclick = async (e) => {
+      const b = e.target.closest(".opt");
+      if (!b) return;
+      box.classList.add("locked");
+      node.querySelector("[data-zhan]")?.remove();
+      const ok = b.dataset.id === id;
+      answer("w", id, ok);
+      const right = box.querySelector(`[data-id="${id}"]`);
+      right.classList.add("right"); right.querySelector(".mark").textContent = "✓";
+      if (ok) {
+        sfx.right(); haptic.right();
+        box.querySelectorAll(".opt:not(.right)").forEach((x) => x.classList.add("dim"));
+        if (!requeued.has(id)) firstTry++;
+        done++; combo++;
+        comboEl.textContent = combo >= 2 ? `🔥${combo}` : "";
+        comboEl.classList.remove("bump"); void comboEl.offsetWidth; comboEl.classList.add("bump");
+      } else {
+        b.classList.add("wrong"); b.querySelector(".mark").textContent = "✕";
+        sfx.wrong(); haptic.wrong();
+        combo = 0; comboEl.textContent = "";
+        missed.add(id);
+        // Bring it back a few cards later in this session (once).
+        if (!requeued.has(id)) { requeued.add(id); queue.splice(Math.min(3, queue.length), 0, id); }
+        else done++;
+      }
+      play(wordUrl(id));
+      await wait(ok ? 350 : 600);
+      await sheet({
+        tone: ok ? "ok" : "bad",
+        title: ok ? "✓ 答对了" : "✕ 已加入错题本",
+        glyphHtml: `<span class="s-glyph" style="font-family:inherit">${w.emoji}</span>`,
+        bodyHtml: `<b class="lao" style="font-size:24px">${esc(w.lao)}</b><br>${esc(w.roman)} · <b>${esc(w.zh)}</b>${ok ? "" : `<br><span class="muted">你选的是“${esc(W(b.dataset.id).zh)}”</span>`}`,
+        button: queue.length ? "下一个" : "查看结果",
+      });
+      next();
+    };
+  }
+
+  next();
+  return { el, immersive: true };
+}
+
+function pickDistractors(w) {
+  const others = content.words.items.filter((x) => x.id !== w.id && x.zh !== w.zh);
+  const same = others.filter((x) => x.cat === w.cat);
+  const diff = others.filter((x) => x.cat !== w.cat);
+  const a = sample(same, 2);
+  return [...a, ...sample(diff, 3 - a.length)].map((x) => x.id);
+}

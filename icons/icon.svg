@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="0.85" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#c8922a" stop-opacity=".55"/>
+      <stop offset="0.6" stop-color="#1e1b2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#1e1b2e"/>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <text x="256" y="300" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans Lao Looped, Noto Sans Lao, sans-serif" font-size="300" font-weight="700" fill="#e8b24c">ກ</text>
+</svg>

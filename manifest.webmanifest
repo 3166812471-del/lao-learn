@@ -1,0 +1,13 @@
+{
+  "name": "老挝语 · ຮຽນລາວ",
+  "short_name": "老挝语",
+  "start_url": "./#/letters",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f2e8",
+  "theme_color": "#f7f2e8",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

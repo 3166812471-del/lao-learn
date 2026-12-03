@@ -1,0 +1,1071 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "mid",
+   "title": "中辅音",
+   "lao": "ອັກສອນກາງ",
+   "desc": "8 个，声调最规律，先学它们",
+   "color": "gold"
+  },
+  {
+   "id": "high",
+   "title": "高辅音",
+   "lao": "ອັກສອນສູງ",
+   "desc": "6 个 + ຫ 组合字，带“升调”味道",
+   "color": "coral"
+  },
+  {
+   "id": "low",
+   "title": "低辅音",
+   "lao": "ອັກສອນຕ່ຳ",
+   "desc": "13 个，很多和高辅音同音不同调",
+   "color": "teal"
+  },
+  {
+   "id": "vowel",
+   "title": "单元音",
+   "lao": "ສະຫຼະດ່ຽວ",
+   "desc": "9 对长短元音，用 ອ 做载体",
+   "color": "indigo"
+  },
+  {
+   "id": "compound",
+   "title": "复合元音",
+   "lao": "ສະຫຼະປະສົມ",
+   "desc": "双元音与特殊元音",
+   "color": "plum"
+  }
+ ],
+ "levels": [
+  {
+   "id": "mid-1",
+   "group": "mid",
+   "title": "中辅音 · 上",
+   "items": [
+    "ko",
+    "jo",
+    "do",
+    "to"
+   ]
+  },
+  {
+   "id": "mid-2",
+   "group": "mid",
+   "title": "中辅音 · 下",
+   "items": [
+    "bo",
+    "po",
+    "yo",
+    "o"
+   ]
+  },
+  {
+   "id": "high-1",
+   "group": "high",
+   "title": "高辅音 · 上",
+   "items": [
+    "kho_h",
+    "so_h",
+    "tho_h"
+   ]
+  },
+  {
+   "id": "high-2",
+   "group": "high",
+   "title": "高辅音 · 下",
+   "items": [
+    "pho_h",
+    "fo_h",
+    "ho_h"
+   ]
+  },
+  {
+   "id": "high-3",
+   "group": "high",
+   "title": "ຫ 组合字",
+   "items": [
+    "no_h",
+    "mo_h",
+    "nyo_h",
+    "lo_h",
+    "wo_h"
+   ]
+  },
+  {
+   "id": "low-1",
+   "group": "low",
+   "title": "低辅音 · 一",
+   "items": [
+    "kho_l",
+    "ngo",
+    "so_l",
+    "nyo"
+   ]
+  },
+  {
+   "id": "low-2",
+   "group": "low",
+   "title": "低辅音 · 二",
+   "items": [
+    "tho_l",
+    "no",
+    "pho_l",
+    "fo_l"
+   ]
+  },
+  {
+   "id": "low-3",
+   "group": "low",
+   "title": "低辅音 · 三",
+   "items": [
+    "mo",
+    "ro",
+    "lo",
+    "wo",
+    "ho_l"
+   ]
+  },
+  {
+   "id": "vowel-1",
+   "group": "vowel",
+   "title": "a · i · ue",
+   "items": [
+    "v_a",
+    "v_aa",
+    "v_i",
+    "v_ii",
+    "v_ue",
+    "v_uee"
+   ]
+  },
+  {
+   "id": "vowel-2",
+   "group": "vowel",
+   "title": "u · e · ae",
+   "items": [
+    "v_u",
+    "v_uu",
+    "v_e",
+    "v_ee",
+    "v_ae",
+    "v_aae"
+   ]
+  },
+  {
+   "id": "vowel-3",
+   "group": "vowel",
+   "title": "o · ɔ · ɤ",
+   "items": [
+    "v_o",
+    "v_oo",
+    "v_aw",
+    "v_aaw",
+    "v_oe",
+    "v_ooe"
+   ]
+  },
+  {
+   "id": "compound-1",
+   "group": "compound",
+   "title": "ia · uea · ua",
+   "items": [
+    "v_ia",
+    "v_iia",
+    "v_uea",
+    "v_ua"
+   ]
+  },
+  {
+   "id": "compound-2",
+   "group": "compound",
+   "title": "ai · ao · am",
+   "items": [
+    "v_ai",
+    "v_ai2",
+    "v_ao",
+    "v_am"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "ko",
+   "char": "ກ",
+   "group": "mid",
+   "roman": "k",
+   "name": "ກໍ",
+   "nameRoman": "gɔ̄",
+   "hint": "像“哥”的 g，不送气",
+   "keyword": {
+    "lao": "ໄກ່",
+    "roman": "kai",
+    "zh": "鸡",
+    "emoji": "🐔"
+   },
+   "mnemonic": "一只昂着头的鸡：左上卷起的小钩是鸡头，拱起的背像字母 n。",
+   "stroke": "从左上的小卷起笔，向右画拱，右边直落到底。"
+  },
+  {
+   "id": "jo",
+   "char": "ຈ",
+   "group": "mid",
+   "roman": "j",
+   "name": "ຈໍ",
+   "nameRoman": "jɔ̄",
+   "hint": "像“鸡”的 j，不送气",
+   "keyword": {
+    "lao": "ຈອກ",
+    "roman": "jok",
+    "zh": "杯子",
+    "emoji": "🥛"
+   },
+   "mnemonic": "像一只侧放的杯子：中间的小圈是杯底，外面的大弧是杯身。",
+   "stroke": "从中间小圈起笔，向上、向右绕一个大弧，收在左下。"
+  },
+  {
+   "id": "do",
+   "char": "ດ",
+   "group": "mid",
+   "roman": "d",
+   "name": "ດໍ",
+   "nameRoman": "dɔ̄",
+   "hint": "浊音 d，比“多”更沉（声带振动）",
+   "keyword": {
+    "lao": "ເດັກ",
+    "roman": "dek",
+    "zh": "小孩",
+    "emoji": "👶"
+   },
+   "mnemonic": "小孩弯着腰像一道拱门 n：左下的小圈是小脚丫。",
+   "stroke": "从左下小圈起笔，向上画拱，右边竖直落下。"
+  },
+  {
+   "id": "to",
+   "char": "ຕ",
+   "group": "mid",
+   "roman": "t",
+   "name": "ຕໍ",
+   "nameRoman": "tɔ̄",
+   "hint": "像“多”的 d，不送气的 t",
+   "keyword": {
+    "lao": "ຕາ",
+    "roman": "ta",
+    "zh": "眼睛",
+    "emoji": "👁️"
+   },
+   "mnemonic": "一对弯弯的眉毛压在眼睛上：顶部中间凹下去。",
+   "stroke": "从左下小圈起笔，向上画两个连着的小拱，右边落下。"
+  },
+  {
+   "id": "bo",
+   "char": "ບ",
+   "group": "mid",
+   "roman": "b",
+   "name": "ບໍ",
+   "nameRoman": "bɔ̄",
+   "hint": "浊音 b，双唇先闭紧再弹开",
+   "keyword": {
+    "lao": "ແບ້",
+    "roman": "bae",
+    "zh": "山羊",
+    "emoji": "🐐"
+   },
+   "mnemonic": "山羊的大肚子 U 形：左上的小圈是羊头。",
+   "stroke": "从左上小圈起笔，向下兜成 U 形，右边向上收。"
+  },
+  {
+   "id": "po",
+   "char": "ປ",
+   "group": "mid",
+   "roman": "p",
+   "name": "ປໍ",
+   "nameRoman": "pɔ̄",
+   "hint": "像“波”的 b，不送气的 p",
+   "keyword": {
+    "lao": "ປາ",
+    "roman": "pa",
+    "zh": "鱼",
+    "emoji": "🐟"
+   },
+   "mnemonic": "ບ 长出一根高高的鱼尾巴 → ປ（鱼）。",
+   "stroke": "写法同 ບ，最后右边竖线向上拉高。"
+  },
+  {
+   "id": "yo",
+   "char": "ຢ",
+   "group": "mid",
+   "roman": "y",
+   "name": "ຢໍ",
+   "nameRoman": "yɔ̄",
+   "hint": "像“哟”的 y，开头带一点喉塞",
+   "keyword": {
+    "lao": "ຢາ",
+    "roman": "ya",
+    "zh": "药",
+    "emoji": "💊"
+   },
+   "mnemonic": "ປ 的左上角多了一个小钩：吃药前先“哟”一声。",
+   "stroke": "写法同 ປ，左上角起笔处多一个小钩。"
+  },
+  {
+   "id": "o",
+   "char": "ອ",
+   "group": "mid",
+   "roman": "ʔ / o",
+   "name": "ອໍ",
+   "nameRoman": "ɔ̄",
+   "hint": "零声母，直接发“噢”",
+   "keyword": {
+    "lao": "ໂອ",
+    "roman": "o",
+    "zh": "碗",
+    "emoji": "🥣"
+   },
+   "mnemonic": "一只圆圆的碗，中间有个小圈。它也是元音的“载体”。",
+   "stroke": "从中间小圈起笔，向上绕一个大圆，收在下方。"
+  },
+  {
+   "id": "kho_h",
+   "char": "ຂ",
+   "group": "high",
+   "roman": "kh",
+   "name": "ຂໍ",
+   "nameRoman": "khɔ̌",
+   "hint": "送气的“科”，声调往上扬",
+   "keyword": {
+    "lao": "ໄຂ່",
+    "roman": "khai",
+    "zh": "鸡蛋",
+    "emoji": "🥚"
+   },
+   "mnemonic": "像卧倒的数字 2：左边小圈起笔，上面一道波浪，底部平平的。鸡蛋滚了一下。",
+   "stroke": "从左边小圈起笔，向上画一道波浪，再拉一条平底。"
+  },
+  {
+   "id": "so_h",
+   "char": "ສ",
+   "group": "high",
+   "roman": "s",
+   "name": "ສໍ",
+   "nameRoman": "sɔ̌",
+   "hint": "“梭”的 s，声调往上扬",
+   "keyword": {
+    "lao": "ເສືອ",
+    "roman": "suea",
+    "zh": "老虎",
+    "emoji": "🐅"
+   },
+   "mnemonic": "ຂ 的右上角竖起一根尾巴 → ສ（老虎翘尾巴）。",
+   "stroke": "先按 ຂ 写，最后在右上竖起尾巴。"
+  },
+  {
+   "id": "tho_h",
+   "char": "ຖ",
+   "group": "high",
+   "roman": "th",
+   "name": "ຖໍ",
+   "nameRoman": "thɔ̌",
+   "hint": "送气的“拖”，声调往上扬",
+   "keyword": {
+    "lao": "ຖົງ",
+    "roman": "thong",
+    "zh": "袋子",
+    "emoji": "👜"
+   },
+   "mnemonic": "一道拱门，右脚伸到线下面：拎着袋子往下坠。",
+   "stroke": "从左下小圈起笔，向上画拱，右边一直落到线下。"
+  },
+  {
+   "id": "pho_h",
+   "char": "ຜ",
+   "group": "high",
+   "roman": "ph",
+   "name": "ຜໍ",
+   "nameRoman": "phɔ̌",
+   "hint": "送气的“坡”，声调往上扬",
+   "keyword": {
+    "lao": "ເຜິ້ງ",
+    "roman": "phueng",
+    "zh": "蜜蜂",
+    "emoji": "🐝"
+   },
+   "mnemonic": "蜜蜂扇动的 W 形翅膀：底部是尖的。",
+   "stroke": "从左上小圈起笔，画 W 形，收在右上。"
+  },
+  {
+   "id": "fo_h",
+   "char": "ຝ",
+   "group": "high",
+   "roman": "f",
+   "name": "ຝໍ",
+   "nameRoman": "fɔ̌",
+   "hint": "“佛”的 f，声调往上扬",
+   "keyword": {
+    "lao": "ຝົນ",
+    "roman": "fon",
+    "zh": "雨",
+    "emoji": "🌧️"
+   },
+   "mnemonic": "ຜ 右边伸出一根长竖线：雨从天上落下来。",
+   "stroke": "写法同 ຜ，最后右边竖线向上拉高。"
+  },
+  {
+   "id": "ho_h",
+   "char": "ຫ",
+   "group": "high",
+   "roman": "h",
+   "name": "ຫໍ",
+   "nameRoman": "hɔ̌",
+   "hint": "“喝”的 h，声调往上扬",
+   "keyword": {
+    "lao": "ຫ່ານ",
+    "roman": "han",
+    "zh": "鹅",
+    "emoji": "🪿"
+   },
+   "mnemonic": "像 ທ 旁边又多了一根竖：鹅伸长了脖子。ຫ 还能放在低辅音前把它“变高”。",
+   "stroke": "从左下小圈起笔，画拱和波浪，右边再加一笔竖。"
+  },
+  {
+   "id": "no_h",
+   "char": "ໜ",
+   "group": "high",
+   "roman": "n",
+   "name": "ໜໍ",
+   "nameRoman": "nɔ̌",
+   "hint": "ຫ + ນ：n 音，但按高辅音读（上扬）",
+   "keyword": {
+    "lao": "ໜູ",
+    "roman": "nu",
+    "zh": "老鼠",
+    "emoji": "🐭"
+   },
+   "mnemonic": "ຫ 和 ນ 合体成一个字：ຫ 戴了顶帽子。",
+   "stroke": "先按 ຫ 写，尾部接一个向右的勾。"
+  },
+  {
+   "id": "mo_h",
+   "char": "ໝ",
+   "group": "high",
+   "roman": "m",
+   "name": "ໝໍ",
+   "nameRoman": "mɔ̌",
+   "hint": "ຫ + ມ：m 音，按高辅音读（上扬）",
+   "keyword": {
+    "lao": "ໝາ",
+    "roman": "ma",
+    "zh": "狗",
+    "emoji": "🐕"
+   },
+   "mnemonic": "ມ（猫）前面加了 ຫ 就变成狗了 ໝ。",
+   "stroke": "先按 ຫ 写，再连写 ມ 的尾巴。"
+  },
+  {
+   "id": "nyo_h",
+   "char": "ຫຍ",
+   "group": "high",
+   "roman": "ny",
+   "name": "ຫຍໍ",
+   "nameRoman": "nyɔ̌",
+   "hint": "ຫ + ຍ：ny 音（像“妞”的开头），上扬",
+   "keyword": {
+    "lao": "ຫຍ້າ",
+    "roman": "nya",
+    "zh": "草",
+    "emoji": "🌿"
+   },
+   "mnemonic": "ຫ 牵着 ຍ（蚊子）走进草丛。",
+   "stroke": "两个字母分开写：先 ຫ 后 ຍ。"
+  },
+  {
+   "id": "lo_h",
+   "char": "ຫຼ",
+   "group": "high",
+   "roman": "l",
+   "name": "ຫຼໍ",
+   "nameRoman": "lɔ̌",
+   "hint": "ຫ + ລ：l 音，上扬。ລ 写成 ຫ 下面的小尾巴",
+   "keyword": {
+    "lao": "ຫຼານ",
+    "roman": "lan",
+    "zh": "孙子",
+    "emoji": "🧒"
+   },
+   "mnemonic": "ຫ 底下拖着一条小尾巴 ຼ（就是缩小的 ລ）。",
+   "stroke": "先写 ຫ，再在下方加小尾巴。"
+  },
+  {
+   "id": "wo_h",
+   "char": "ຫວ",
+   "group": "high",
+   "roman": "w",
+   "name": "ຫວໍ",
+   "nameRoman": "wɔ̌",
+   "hint": "ຫ + ວ：w 音，上扬",
+   "keyword": {
+    "lao": "ຫວີ",
+    "roman": "wi",
+    "zh": "梳子",
+    "emoji": "🪮"
+   },
+   "mnemonic": "ຫ 拿着 ວ（扇子）当梳子。",
+   "stroke": "两个字母分开写：先 ຫ 后 ວ。"
+  },
+  {
+   "id": "kho_l",
+   "char": "ຄ",
+   "group": "low",
+   "roman": "kh",
+   "name": "ຄໍ",
+   "nameRoman": "khɔ́",
+   "hint": "送气的“科”，声调高平/略降（对比 ຂ 的上扬）",
+   "keyword": {
+    "lao": "ຄວາຍ",
+    "roman": "khwai",
+    "zh": "水牛",
+    "emoji": "🐃"
+   },
+   "mnemonic": "水牛的头：一个圆圆的拱，左下小圈起笔。和 ຂ 比：ຄ 是圆拱，ຂ 是波浪平底。",
+   "stroke": "从左下小圈起笔，向上画圆拱，右边落下。"
+  },
+  {
+   "id": "ngo",
+   "char": "ງ",
+   "group": "low",
+   "roman": "ng",
+   "name": "ງໍ",
+   "nameRoman": "ngɔ́",
+   "hint": "后鼻音 ng 开头，像“鹅”前面加“嗯”",
+   "keyword": {
+    "lao": "ງົວ",
+    "roman": "ngua",
+    "zh": "黄牛",
+    "emoji": "🐄"
+   },
+   "mnemonic": "像一个钩子 J，左上卷一个小圈：拴牛的鼻环。",
+   "stroke": "从左上小圈起笔，向右再一直向下，底部向左勾。"
+  },
+  {
+   "id": "so_l",
+   "char": "ຊ",
+   "group": "low",
+   "roman": "s",
+   "name": "ຊໍ",
+   "nameRoman": "sɔ́",
+   "hint": "“梭”的 s，低辅音调（对比 ສ 的上扬）",
+   "keyword": {
+    "lao": "ຊ້າງ",
+    "roman": "xang",
+    "zh": "大象",
+    "emoji": "🐘"
+   },
+   "mnemonic": "和 ສ 很像，但右边的尾巴向下甩：大象的鼻子垂下来。",
+   "stroke": "先按 ຂ 写，最后在右边把尾巴往下甩。"
+  },
+  {
+   "id": "nyo",
+   "char": "ຍ",
+   "group": "low",
+   "roman": "ny",
+   "name": "ຍໍ",
+   "nameRoman": "nyɔ́",
+   "hint": "ny 音，像“妞”的开头",
+   "keyword": {
+    "lao": "ຍຸງ",
+    "roman": "nyung",
+    "zh": "蚊子",
+    "emoji": "🦟"
+   },
+   "mnemonic": "像 ບ，但左下多了一根小刺：蚊子的针。",
+   "stroke": "从左上小圈起笔，向下兜 U 形，左下加一根小刺。"
+  },
+  {
+   "id": "tho_l",
+   "char": "ທ",
+   "group": "low",
+   "roman": "th",
+   "name": "ທໍ",
+   "nameRoman": "thɔ́",
+   "hint": "送气的“拖”，低辅音调（对比 ຖ）",
+   "keyword": {
+    "lao": "ທຸງ",
+    "roman": "thung",
+    "zh": "旗子",
+    "emoji": "🚩"
+   },
+   "mnemonic": "飘扬的旗子：顶上是起伏的两道波，左下小圈是旗杆脚。",
+   "stroke": "从左下小圈起笔，向上画两道波，右边落下。"
+  },
+  {
+   "id": "no",
+   "char": "ນ",
+   "group": "low",
+   "roman": "n",
+   "name": "ນໍ",
+   "nameRoman": "nɔ́",
+   "hint": "“挪”的 n",
+   "keyword": {
+    "lao": "ນົກ",
+    "roman": "nok",
+    "zh": "鸟",
+    "emoji": "🐦"
+   },
+   "mnemonic": "像 ບ，但右边的尾巴向外翘：小鸟翘尾巴。",
+   "stroke": "从左上小圈起笔，向下兜 U 形，右边向外翘起。"
+  },
+  {
+   "id": "pho_l",
+   "char": "ພ",
+   "group": "low",
+   "roman": "ph",
+   "name": "ພໍ",
+   "nameRoman": "phɔ́",
+   "hint": "送气的“坡”，低辅音调（对比 ຜ）",
+   "keyword": {
+    "lao": "ພູ",
+    "roman": "phu",
+    "zh": "山",
+    "emoji": "⛰️"
+   },
+   "mnemonic": "连绵的山峰 W：和 ຜ 相比，ພ 的底部是圆的。",
+   "stroke": "从左上小圈起笔，画圆底的 W，收在右上。"
+  },
+  {
+   "id": "fo_l",
+   "char": "ຟ",
+   "group": "low",
+   "roman": "f",
+   "name": "ຟໍ",
+   "nameRoman": "fɔ́",
+   "hint": "“佛”的 f，低辅音调（对比 ຝ）",
+   "keyword": {
+    "lao": "ໄຟ",
+    "roman": "fai",
+    "zh": "火",
+    "emoji": "🔥"
+   },
+   "mnemonic": "ພ 右边窜出一道火苗 → ຟ。",
+   "stroke": "写法同 ພ，最后右边竖线向上拉高。"
+  },
+  {
+   "id": "mo",
+   "char": "ມ",
+   "group": "low",
+   "roman": "m",
+   "name": "ມໍ",
+   "nameRoman": "mɔ́",
+   "hint": "“摸”的 m",
+   "keyword": {
+    "lao": "ແມວ",
+    "roman": "maeo",
+    "zh": "猫",
+    "emoji": "🐈"
+   },
+   "mnemonic": "像 ນ，右下多了一个小圈：猫把尾巴卷起来。",
+   "stroke": "从左上小圈起笔，向下兜，右下绕出一个小圈。"
+  },
+  {
+   "id": "ro",
+   "char": "ຣ",
+   "group": "low",
+   "roman": "r",
+   "name": "ຣໍ",
+   "nameRoman": "rɔ́",
+   "hint": "r 音，日常口语里常读成 l",
+   "keyword": {
+    "lao": "ຣົຖ",
+    "roman": "rot",
+    "zh": "车（旧写法）",
+    "emoji": "🚗"
+   },
+   "mnemonic": "像一个弯弯的 S：车在山路上转弯。多见于外来词和人名。",
+   "stroke": "从上方小圈起笔，画 S 形的弯。"
+  },
+  {
+   "id": "lo",
+   "char": "ລ",
+   "group": "low",
+   "roman": "l",
+   "name": "ລໍ",
+   "nameRoman": "lɔ́",
+   "hint": "“罗”的 l",
+   "keyword": {
+    "lao": "ລີງ",
+    "roman": "ling",
+    "zh": "猴子",
+    "emoji": "🐒"
+   },
+   "mnemonic": "一只蹲着的猴子：左下小圈是起笔，右上翘起的是尾巴。",
+   "stroke": "从左下小圈起笔，绕一个圆，向右上翘出尾巴。"
+  },
+  {
+   "id": "wo",
+   "char": "ວ",
+   "group": "low",
+   "roman": "w",
+   "name": "ວໍ",
+   "nameRoman": "wɔ́",
+   "hint": "“窝”的 w",
+   "keyword": {
+    "lao": "ວີ",
+    "roman": "wi",
+    "zh": "扇子",
+    "emoji": "🪭"
+   },
+   "mnemonic": "一把半开的扇子，像反过来的 C（ɔ）。",
+   "stroke": "从左下小圈起笔，向上、向右绕一个半圆。"
+  },
+  {
+   "id": "ho_l",
+   "char": "ຮ",
+   "group": "low",
+   "roman": "h",
+   "name": "ຮໍ",
+   "nameRoman": "hɔ́",
+   "hint": "“喝”的 h，低辅音调（对比 ຫ）",
+   "keyword": {
+    "lao": "ເຮືອນ",
+    "roman": "huean",
+    "zh": "房子",
+    "emoji": "🏠"
+   },
+   "mnemonic": "像 ຣ 的底部再多一个弯：房子的地基。",
+   "stroke": "先按 ຣ 写，底部再加一个弯。"
+  },
+  {
+   "id": "v_a",
+   "char": "ະ",
+   "display": "ອະ",
+   "group": "vowel",
+   "roman": "a",
+   "name": "ອະ",
+   "nameRoman": "a",
+   "hint": "短促的“啊”，一出口就收",
+   "pair": "v_aa",
+   "mnemonic": "两个小点像“冒号”：立刻停下 → 短音。写在辅音后面。",
+   "stroke": "写在辅音右侧：先上点，后下点（都带小圈）。"
+  },
+  {
+   "id": "v_aa",
+   "char": "າ",
+   "display": "ອາ",
+   "group": "vowel",
+   "roman": "aa",
+   "name": "ອາ",
+   "nameRoman": "aa",
+   "hint": "拉长的“啊——”",
+   "pair": "v_a",
+   "mnemonic": "像一根拐杖：撑着慢慢走 → 长音。写在辅音后面。",
+   "stroke": "从左上起笔，向右横再向下竖直落下。"
+  },
+  {
+   "id": "v_i",
+   "char": "ິ",
+   "display": "ອິ",
+   "group": "vowel",
+   "roman": "i",
+   "name": "ອິ",
+   "nameRoman": "i",
+   "hint": "短促的“衣”",
+   "pair": "v_ii",
+   "mnemonic": "头顶一顶小帽子（一道弧）→ 短 i。写在辅音上方。",
+   "stroke": "在辅音上方从左往右画一道弧。"
+  },
+  {
+   "id": "v_ii",
+   "char": "ີ",
+   "display": "ອີ",
+   "group": "vowel",
+   "roman": "ii",
+   "name": "ອີ",
+   "nameRoman": "ii",
+   "hint": "拉长的“衣——”",
+   "pair": "v_i",
+   "mnemonic": "帽子多了一根竖线（像天线）→ 拉长的 ii。",
+   "stroke": "先画弧，右端再向上加一笔短竖。"
+  },
+  {
+   "id": "v_ue",
+   "char": "ຶ",
+   "display": "ອຶ",
+   "group": "vowel",
+   "roman": "ue",
+   "name": "ອຶ",
+   "nameRoman": "ɯ",
+   "hint": "嘴角向两边咧开说“呃”，短 [ɯ]",
+   "pair": "v_uee",
+   "mnemonic": "帽子上有一个小圈（像个小疙瘩）→ 短 ue。",
+   "stroke": "画弧后在中间加一个小圈。"
+  },
+  {
+   "id": "v_uee",
+   "char": "ື",
+   "display": "ອື",
+   "group": "vowel",
+   "roman": "uee",
+   "name": "ອື",
+   "nameRoman": "ɯɯ",
+   "hint": "咧嘴的“呃——”，拉长 [ɯː]",
+   "pair": "v_ue",
+   "mnemonic": "帽子上立着两根竖线（两根天线）→ 长音。",
+   "stroke": "画弧后在上面加两根短竖。"
+  },
+  {
+   "id": "v_u",
+   "char": "ຸ",
+   "display": "ອຸ",
+   "group": "vowel",
+   "roman": "u",
+   "name": "ອຸ",
+   "nameRoman": "u",
+   "hint": "短促的“乌”",
+   "pair": "v_uu",
+   "mnemonic": "脚底一个小钩（一只脚）→ 短 u。写在辅音下方。",
+   "stroke": "在辅音正下方，从小圈起笔向下勾。"
+  },
+  {
+   "id": "v_uu",
+   "char": "ູ",
+   "display": "ອູ",
+   "group": "vowel",
+   "roman": "uu",
+   "name": "ອູ",
+   "nameRoman": "uu",
+   "hint": "拉长的“乌——”",
+   "pair": "v_u",
+   "mnemonic": "脚底两个钩（两只脚）→ 走得久 → 长 uu。",
+   "stroke": "在辅音下方，从小圈起笔画出双钩。"
+  },
+  {
+   "id": "v_e",
+   "char": "ເະ",
+   "display": "ເອະ",
+   "group": "vowel",
+   "roman": "e",
+   "name": "ເອະ",
+   "nameRoman": "e",
+   "hint": "短促的“诶”",
+   "pair": "v_ee",
+   "mnemonic": "前面一个 ເ（像一根小竖钩），后面加 ະ 冒号 → 短。",
+   "stroke": "ເ 写在辅音前，ະ 写在辅音后。"
+  },
+  {
+   "id": "v_ee",
+   "char": "ເ",
+   "display": "ເອ",
+   "group": "vowel",
+   "roman": "ee",
+   "name": "ເອ",
+   "nameRoman": "ee",
+   "hint": "拉长的“诶——”",
+   "pair": "v_e",
+   "mnemonic": "只有一个 ເ 站在辅音前面 → 长 ee。",
+   "stroke": "从底部小圈起笔，向上竖直拉起。"
+  },
+  {
+   "id": "v_ae",
+   "char": "ແະ",
+   "display": "ແອະ",
+   "group": "vowel",
+   "roman": "ae",
+   "name": "ແອະ",
+   "nameRoman": "ɛ",
+   "hint": "嘴张大的短“哎”[ɛ]，像英语 cat",
+   "pair": "v_aae",
+   "mnemonic": "两个 ເ 并排 = ແ（嘴张得更大），加 ະ → 短。",
+   "stroke": "ແ 写在辅音前（两笔竖钩），ະ 写在后。"
+  },
+  {
+   "id": "v_aae",
+   "char": "ແ",
+   "display": "ແອ",
+   "group": "vowel",
+   "roman": "aae",
+   "name": "ແອ",
+   "nameRoman": "ɛɛ",
+   "hint": "嘴张大的长“哎——”[ɛː]",
+   "pair": "v_ae",
+   "mnemonic": "两根并排的竖钩 ແ 站在辅音前 → 长 ae。",
+   "stroke": "从底部起笔连写两道竖钩。"
+  },
+  {
+   "id": "v_o",
+   "char": "ໂະ",
+   "display": "ໂອະ",
+   "group": "vowel",
+   "roman": "o",
+   "name": "ໂອະ",
+   "nameRoman": "o",
+   "hint": "圆唇的短“欧”[o]",
+   "pair": "v_oo",
+   "mnemonic": "高高的 ໂ（像戴了一顶高帽子）+ ະ → 短 o。",
+   "stroke": "ໂ 写在辅音前：顶部先画小帽，再向下竖。"
+  },
+  {
+   "id": "v_oo",
+   "char": "ໂ",
+   "display": "ໂອ",
+   "group": "vowel",
+   "roman": "oo",
+   "name": "ໂອ",
+   "nameRoman": "oo",
+   "hint": "圆唇的长“欧——”[oː]",
+   "pair": "v_o",
+   "mnemonic": "高帽子 ໂ 单独站在辅音前 → 长 oo。",
+   "stroke": "顶部先画小帽，再向下竖到底。"
+  },
+  {
+   "id": "v_aw",
+   "char": "ເາະ",
+   "display": "ເອາະ",
+   "group": "vowel",
+   "roman": "aw",
+   "name": "ເອາະ",
+   "nameRoman": "ɔ",
+   "hint": "嘴张圆的短“奥”[ɔ]",
+   "pair": "v_aaw",
+   "mnemonic": "前 ເ + 后 າ + ະ：三件套包住辅音 → 短 ɔ。",
+   "stroke": "依次写 ເ（前）、າ 与 ະ（后）。"
+  },
+  {
+   "id": "v_aaw",
+   "char": "ໍ",
+   "display": "ອໍ",
+   "group": "vowel",
+   "roman": "aw",
+   "name": "ອໍ",
+   "nameRoman": "ɔɔ",
+   "hint": "嘴张圆的长“奥——”[ɔː]",
+   "pair": "v_aw",
+   "mnemonic": "头顶一个小圆圈 ໍ（嘴巴张圆）→ 长 ɔɔ。",
+   "stroke": "在辅音正上方画一个小圆圈。"
+  },
+  {
+   "id": "v_oe",
+   "char": "ເິ",
+   "display": "ເອິ",
+   "group": "vowel",
+   "roman": "oe",
+   "name": "ເອິ",
+   "nameRoman": "ɤ",
+   "hint": "像普通话“鹅”，短 [ɤ]",
+   "pair": "v_ooe",
+   "mnemonic": "前面 ເ + 头顶小帽 ິ → 短“鹅”。",
+   "stroke": "先写 ເ，再在辅音上方画弧。"
+  },
+  {
+   "id": "v_ooe",
+   "char": "ເີ",
+   "display": "ເອີ",
+   "group": "vowel",
+   "roman": "oe",
+   "name": "ເອີ",
+   "nameRoman": "ɤɤ",
+   "hint": "像普通话“鹅——”，拉长 [ɤː]",
+   "pair": "v_oe",
+   "mnemonic": "前面 ເ + 带天线的帽子 ີ → 长“鹅”。",
+   "stroke": "先写 ເ，再在辅音上方画弧加短竖。"
+  },
+  {
+   "id": "v_ia",
+   "char": "ເັຍ",
+   "display": "ເອັຍ",
+   "group": "compound",
+   "roman": "ia",
+   "name": "ເອັຍ",
+   "nameRoman": "ia",
+   "hint": "短“衣阿”，快速滑过",
+   "pair": "v_iia",
+   "mnemonic": "ເ + 头顶小弯 ັ（缩短符）+ ຍ → 短 ia。",
+   "stroke": "先 ເ，再在辅音上加 ັ，最后写 ຍ。"
+  },
+  {
+   "id": "v_iia",
+   "char": "ເຍ",
+   "display": "ເອຍ",
+   "group": "compound",
+   "roman": "ia",
+   "name": "ເອຍ",
+   "nameRoman": "iia",
+   "hint": "长“衣——阿”，重音在“衣”",
+   "pair": "v_ia",
+   "mnemonic": "前 ເ 后 ຍ 把辅音夹在中间 → ia。",
+   "stroke": "先写 ເ，再写辅音，最后写 ຍ。"
+  },
+  {
+   "id": "v_uea",
+   "char": "ເືອ",
+   "display": "ເອືອ",
+   "group": "compound",
+   "roman": "uea",
+   "name": "ເອືອ",
+   "nameRoman": "ɯa",
+   "hint": "咧嘴“呃”滑向“阿”[ɯa]",
+   "mnemonic": "ເ + 带两根天线的帽子 ື + ອ：三件套 → uea。",
+   "stroke": "依次写 ເ、辅音、ື、ອ。"
+  },
+  {
+   "id": "v_ua",
+   "char": "ົວ",
+   "display": "ອົວ",
+   "group": "compound",
+   "roman": "ua",
+   "name": "ອົວ",
+   "nameRoman": "ua",
+   "hint": "“乌阿”[ua]，像“哇”",
+   "mnemonic": "头顶小碗 ົ + 后面一把扇子 ວ → ua。",
+   "stroke": "辅音上方画 ົ，后面写 ວ。"
+  },
+  {
+   "id": "v_ai",
+   "char": "ໄ",
+   "display": "ໄອ",
+   "group": "compound",
+   "roman": "ai",
+   "name": "ໄອ",
+   "nameRoman": "ai",
+   "hint": "“爱”[ai]",
+   "pair": "v_ai2",
+   "mnemonic": "ໄ 像一根“弹簧”顶部打卷 → 最常用的 ai。",
+   "stroke": "顶部从左往右卷一下，再向下竖。"
+  },
+  {
+   "id": "v_ai2",
+   "char": "ໃ",
+   "display": "ໃອ",
+   "group": "compound",
+   "roman": "ai",
+   "name": "ໃອ",
+   "nameRoman": "ai",
+   "hint": "也读“爱”，只用于约 20 个固定词",
+   "pair": "v_ai",
+   "mnemonic": "ໃ 顶部是一个圈（像一颗糖）：只出现在少数常用词里，如 ໃຈ（心）、ໃຫຍ່（大）。",
+   "stroke": "顶部画一个圈，再向下竖。"
+  },
+  {
+   "id": "v_ao",
+   "char": "ເົາ",
+   "display": "ເອົາ",
+   "group": "compound",
+   "roman": "ao",
+   "name": "ເອົາ",
+   "nameRoman": "ao",
+   "hint": "“奥”[ao]",
+   "mnemonic": "ເ + 头顶小碗 ົ + າ 拐杖 → ao。",
+   "stroke": "依次写 ເ、辅音、ົ、າ。"
+  },
+  {
+   "id": "v_am",
+   "char": "ຳ",
+   "display": "ອຳ",
+   "group": "compound",
+   "roman": "am",
+   "name": "ອຳ",
+   "nameRoman": "am",
+   "hint": "“阿姆”[am]，闭嘴收尾",
+   "mnemonic": "າ 拐杖头上顶着一个小圆圈 ໍ → 嘴巴闭上 m。",
+   "stroke": "先在辅音上方画小圆圈，再写 າ。"
+  }
+ ]
+}
