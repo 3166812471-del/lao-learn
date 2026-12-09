@@ -133,7 +133,10 @@ export function levelState(levelId) { return state.levels[levelId]; }
 export function isUnlocked(levelId) {
   const lv = content.letters.levels;
   const i = lv.findIndex((l) => l.id === levelId);
-  return i <= 0 || !!state.levels[lv[i - 1].id]?.passedAt;
+  if (i <= 0) return true;
+  // A group marked "open" starts unlocked; its later levels still unlock in order.
+  if (lv[i - 1].group !== lv[i].group && content.groupById[lv[i].group]?.open) return true;
+  return !!state.levels[lv[i - 1].id]?.passedAt;
 }
 
 export function recordLevel(levelId, score) {
