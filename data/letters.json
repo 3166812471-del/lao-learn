@@ -35,6 +35,36 @@
    "lao": "ສະຫຼະປະສົມ",
    "desc": "双元音与特殊元音",
    "color": "plum"
+  },
+  {
+   "id": "final",
+   "title": "尾辅音",
+   "lao": "ພະຍັນຊະນະສະກົດ",
+   "desc": "8 个字母能放在音节末尾，分活音尾和死音尾",
+   "color": "green",
+   "guide": [
+    "尾辅音写在元音后面，只有 8 个字母能当尾巴。",
+    "活音尾（5 个）：ນ -n · ມ -m · ງ -ng · ຍ -i · ວ -o/u。声音能拖长，和“长元音无尾”一样算活音节。",
+    "死音尾（3 个）：ກ -k · ດ -t · ບ -p。只做口型不爆破，声音戛然而止（像粤语“鸭、压、握”的结尾）。",
+    "死音节的声调规则和活音节不同，下一组“声调”会用到。"
+   ]
+  },
+  {
+   "id": "tone",
+   "title": "声调",
+   "lao": "ວັນນະຍຸດ",
+   "desc": "辅音类别 + 活/死音节 + 声调符号 → 决定声调",
+   "color": "rose",
+   "guide": [
+    "看三样东西：① 首辅音是高/中/低哪类 ② 活音节还是死音节 ③ 有没有声调符号。",
+    "活音节（长元音，或带 ນ ມ ງ ຍ ວ 尾）无符号：高辅音 → 升调；中辅音 → 低升调；低辅音 → 高调。",
+    "加 ອ່（ໄມ້ເອກ）：三类辅音都读中调。",
+    "加 ອ້（ໄມ້ໂທ）：高辅音 → 低降调；中、低辅音 → 高降调。",
+    "死音节·短元音（带 ກ ດ ບ 尾或短元音结尾）：高、中辅音 → 高调；低辅音 → 中调。",
+    "死音节·长元音+ກ ດ ບ：高、中辅音 → 低降调；低辅音 → 高降调。",
+    "ຫ 放在 ງ ນ ມ ຍ ລ ວ 前不发音（ໜ ໝ ຫຼ），把它们变成高辅音。",
+    "另有 ອ໊ ອ໋ 两个符号，只用于少数外来词和拟声词。"
+   ]
   }
  ],
  "levels": [
@@ -185,6 +215,62 @@
     "v_ai2",
     "v_ao",
     "v_am"
+   ]
+  },
+  {
+   "id": "final-1",
+   "group": "final",
+   "title": "活音尾",
+   "items": [
+    "f_n",
+    "f_m",
+    "f_ng",
+    "f_y",
+    "f_w"
+   ]
+  },
+  {
+   "id": "final-2",
+   "group": "final",
+   "title": "死音尾",
+   "items": [
+    "f_k",
+    "f_t",
+    "f_p"
+   ]
+  },
+  {
+   "id": "tone-1",
+   "group": "tone",
+   "title": "无符号 · 三类辅音",
+   "items": [
+    "t_kaa",
+    "t_khaa",
+    "t_maa",
+    "t_hmaa"
+   ]
+  },
+  {
+   "id": "tone-2",
+   "group": "tone",
+   "title": "两个声调符号",
+   "items": [
+    "t_khaa1",
+    "t_khaa2",
+    "t_khaa3",
+    "t_khaa4",
+    "t_maa2"
+   ]
+  },
+  {
+   "id": "tone-3",
+   "group": "tone",
+   "title": "死音节",
+   "items": [
+    "t_hok",
+    "t_nok",
+    "t_paak",
+    "t_laak"
    ]
   }
  ],
@@ -1066,6 +1152,392 @@
    "hint": "“阿姆”[am]，闭嘴收尾",
    "mnemonic": "າ 拐杖头上顶着一个小圆圈 ໍ → 嘴巴闭上 m。",
    "stroke": "先在辅音上方画小圆圈，再写 າ。"
+  },
+  {
+   "id": "f_n",
+   "char": "ນ",
+   "display": "ອັນ",
+   "group": "final",
+   "roman": "-n",
+   "name": "ອັນ",
+   "nameRoman": "an",
+   "hint": "收 n，舌尖抵上齿龈，像“安”",
+   "keyword": {
+    "lao": "ບ້ານ",
+    "roman": "baan",
+    "zh": "家",
+    "emoji": "🏠"
+   },
+   "mnemonic": "活音尾：声音可以拖长。和中文前鼻音 -n 一样。",
+   "stroke": "ນ 写在元音后面做尾巴：ບ + ອ້ + າ + ນ = ບ້ານ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_m",
+   "char": "ມ",
+   "display": "ອົມ",
+   "group": "final",
+   "roman": "-m",
+   "name": "ອົມ",
+   "nameRoman": "om",
+   "hint": "收 m，双唇闭上，像“喔姆”",
+   "keyword": {
+    "lao": "ຜົມ",
+    "roman": "phom",
+    "zh": "头发",
+    "emoji": "💇"
+   },
+   "mnemonic": "活音尾：声音可以拖长。中文没有 -m 尾，记得最后闭嘴。",
+   "stroke": "ມ 写在最后：ຜ + ົ + ມ = ຜົມ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_ng",
+   "char": "ງ",
+   "display": "ອັງ",
+   "group": "final",
+   "roman": "-ng",
+   "name": "ອັງ",
+   "nameRoman": "ang",
+   "hint": "收 ng，舌根抬起，像“昂”",
+   "keyword": {
+    "lao": "ຊ້າງ",
+    "roman": "saang",
+    "zh": "大象",
+    "emoji": "🐘"
+   },
+   "mnemonic": "活音尾：声音可以拖长。和中文后鼻音 -ng 一样。",
+   "stroke": "ງ 写在最后：ຊ + ອ້ + າ + ງ = ຊ້າງ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_y",
+   "char": "ຍ",
+   "display": "ອາຍ",
+   "group": "final",
+   "roman": "-i",
+   "name": "ອາຍ",
+   "nameRoman": "aai",
+   "hint": "收 i 音，像“爱”拉长",
+   "keyword": {
+    "lao": "ຄວາຍ",
+    "roman": "khwaai",
+    "zh": "水牛",
+    "emoji": "🐃"
+   },
+   "mnemonic": "活音尾：声音可以拖长。ຍ 在尾巴上不读 ny，只是一个 i 的滑音。",
+   "stroke": "ຍ 写在最后：ຄ + ວ + າ + ຍ = ຄວາຍ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_w",
+   "char": "ວ",
+   "display": "ອາວ",
+   "group": "final",
+   "roman": "-o",
+   "name": "ອາວ",
+   "nameRoman": "aao",
+   "hint": "收 u 音，像“奥”",
+   "keyword": {
+    "lao": "ແມວ",
+    "roman": "maew",
+    "zh": "猫",
+    "emoji": "🐈"
+   },
+   "mnemonic": "活音尾：声音可以拖长。ວ 在尾巴上不读 w，只是一个 u 的滑音。",
+   "stroke": "ວ 写在最后：ແ + ມ + ວ = ແມວ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_k",
+   "char": "ກ",
+   "display": "ອັກ",
+   "group": "final",
+   "roman": "-k",
+   "name": "ອັກ",
+   "nameRoman": "ak",
+   "hint": "k 只做口型不出声，像粤语“握”",
+   "keyword": {
+    "lao": "ນົກ",
+    "roman": "nok",
+    "zh": "鸟",
+    "emoji": "🐦"
+   },
+   "mnemonic": "死音尾：不爆破，声音突然停住，音节变成“死音节”。舌根顶住就停。",
+   "stroke": "ກ 写在最后：ນ + ົ + ກ = ນົກ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_t",
+   "char": "ດ",
+   "display": "ອັດ",
+   "group": "final",
+   "roman": "-t",
+   "name": "ອັດ",
+   "nameRoman": "at",
+   "hint": "t 不爆破，舌尖顶住就停，像粤语“压”",
+   "keyword": {
+    "lao": "ມີດ",
+    "roman": "miit",
+    "zh": "刀",
+    "emoji": "🔪"
+   },
+   "mnemonic": "死音尾：不爆破，声音突然停住，音节变成“死音节”。ດ 在开头读 d，在尾巴读不爆破的 t。",
+   "stroke": "ດ 写在最后：ມ + ີ + ດ = ມີດ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "f_p",
+   "char": "ບ",
+   "display": "ອັບ",
+   "group": "final",
+   "roman": "-p",
+   "name": "ອັບ",
+   "nameRoman": "ap",
+   "hint": "p 不爆破，双唇闭住就停，像粤语“鸭”",
+   "keyword": {
+    "lao": "ກົບ",
+    "roman": "kop",
+    "zh": "青蛙",
+    "emoji": "🐸"
+   },
+   "mnemonic": "死音尾：不爆破，声音突然停住，音节变成“死音节”。ບ 在开头读 b，在尾巴读不爆破的 p。",
+   "stroke": "ບ 写在最后：ກ + ົ + ບ = ກົບ。",
+   "strokeTitle": "写在哪里"
+  },
+  {
+   "id": "t_kaa",
+   "char": "ກາ",
+   "group": "tone",
+   "roman": "ka",
+   "name": "ກາ",
+   "nameRoman": "kaa",
+   "hint": "低升调，先低后微升",
+   "keyword": {
+    "lao": "ກາ",
+    "roman": "kaa",
+    "zh": "乌鸦",
+    "emoji": "🐦‍⬛"
+   },
+   "mnemonic": "中辅音的活音节，不加符号就是低升调。",
+   "stroke": "ກ 是中辅音 · າ 长元音（活音节）· 无符号 → 低升调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_khaa",
+   "char": "ຂາ",
+   "group": "tone",
+   "roman": "kha",
+   "name": "ຂາ",
+   "nameRoman": "khǎa",
+   "hint": "升调，从低往上扬",
+   "keyword": {
+    "lao": "ຂາ",
+    "roman": "khǎa",
+    "zh": "腿",
+    "emoji": "🦵"
+   },
+   "mnemonic": "高辅音的活音节不加符号 → 升调，像普通话第三声后半段往上扬。",
+   "stroke": "ຂ 是高辅音 · 活音节 · 无符号 → 升调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_maa",
+   "char": "ມາ",
+   "group": "tone",
+   "roman": "ma",
+   "name": "ມາ",
+   "nameRoman": "máa",
+   "hint": "高调，又高又平稍升",
+   "keyword": {
+    "lao": "ມາ",
+    "roman": "máa",
+    "zh": "来",
+    "emoji": "🫱"
+   },
+   "mnemonic": "低辅音的活音节不加符号 → 高调。",
+   "stroke": "ມ 是低辅音 · 活音节 · 无符号 → 高调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_hmaa",
+   "char": "ໝາ",
+   "group": "tone",
+   "roman": "ma",
+   "name": "ໝາ",
+   "nameRoman": "mǎa",
+   "hint": "升调，从低往上扬",
+   "keyword": {
+    "lao": "ໝາ",
+    "roman": "mǎa",
+    "zh": "狗",
+    "emoji": "🐕"
+   },
+   "mnemonic": "ໝ = ຫ + ມ：前面的 ຫ 不发音，把 ມ 变成高辅音，所以和“来 ມາ”声调不同。",
+   "stroke": "ໝ 算高辅音 · 活音节 · 无符号 → 升调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_khaa1",
+   "char": "ຂ່າ",
+   "group": "tone",
+   "roman": "kha",
+   "name": "ຂ່າ",
+   "nameRoman": "khàa",
+   "hint": "中调，平平的",
+   "keyword": {
+    "lao": "ຂ່າ",
+    "roman": "khàa",
+    "zh": "南姜",
+    "emoji": "🫚"
+   },
+   "mnemonic": "高辅音加 ອ່ → 中调。三类辅音加 ອ່ 都读中调，最好记。",
+   "stroke": "ຂ 高辅音 + ອ່ → 中调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_khaa2",
+   "char": "ຂ້າ",
+   "group": "tone",
+   "roman": "kha",
+   "name": "ຂ້າ",
+   "nameRoman": "khâa",
+   "hint": "低降调，往下掉",
+   "keyword": {
+    "lao": "ຂ້າ",
+    "roman": "khâa",
+    "zh": "杀",
+    "emoji": "🗡️"
+   },
+   "mnemonic": "高辅音加 ອ້ → 低降调。和 ຂາ（腿）、ຂ່າ（南姜）只差声调。",
+   "stroke": "ຂ 高辅音 + ອ້ → 低降调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_khaa3",
+   "char": "ຄ່າ",
+   "group": "tone",
+   "roman": "kha",
+   "name": "ຄ່າ",
+   "nameRoman": "khàa",
+   "hint": "中调，平平的",
+   "keyword": {
+    "lao": "ຄ່າ",
+    "roman": "khàa",
+    "zh": "价值",
+    "emoji": "💰"
+   },
+   "mnemonic": "低辅音加 ອ່ → 中调，和 ຂ່າ 读音一样。",
+   "stroke": "ຄ 低辅音 + ອ່ → 中调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_khaa4",
+   "char": "ຄ້າ",
+   "group": "tone",
+   "roman": "kha",
+   "name": "ຄ້າ",
+   "nameRoman": "khâa",
+   "hint": "高降调，从高处落下",
+   "keyword": {
+    "lao": "ຄ້າ",
+    "roman": "khâa",
+    "zh": "做买卖",
+    "emoji": "🏪"
+   },
+   "mnemonic": "低辅音加 ອ້ → 高降调，比 ຂ້າ 起得高。",
+   "stroke": "ຄ 低辅音 + ອ້ → 高降调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_maa2",
+   "char": "ມ້າ",
+   "group": "tone",
+   "roman": "ma",
+   "name": "ມ້າ",
+   "nameRoman": "mâa",
+   "hint": "高降调，从高处落下",
+   "keyword": {
+    "lao": "ມ້າ",
+    "roman": "mâa",
+    "zh": "马",
+    "emoji": "🐴"
+   },
+   "mnemonic": "ມາ（来）加 ອ້ 就变成 ມ້າ（马）。",
+   "stroke": "ມ 低辅音 + ອ້ → 高降调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_hok",
+   "char": "ຫົກ",
+   "group": "tone",
+   "roman": "hok",
+   "name": "ຫົກ",
+   "nameRoman": "hók",
+   "hint": "高调，短促",
+   "keyword": {
+    "lao": "ຫົກ",
+    "roman": "hók",
+    "zh": "六",
+    "emoji": "6️⃣"
+   },
+   "mnemonic": "死音节·短元音：高、中辅音读高调。",
+   "stroke": "ຫ 高辅音 · ົ 短元音 + ກ 死音尾 → 高调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_nok",
+   "char": "ນົກ",
+   "group": "tone",
+   "roman": "nok",
+   "name": "ນົກ",
+   "nameRoman": "nòk",
+   "hint": "中调，短促",
+   "keyword": {
+    "lao": "ນົກ",
+    "roman": "nòk",
+    "zh": "鸟",
+    "emoji": "🐦"
+   },
+   "mnemonic": "死音节·短元音：低辅音读中调。",
+   "stroke": "ນ 低辅音 · 短元音 + ກ 死音尾 → 中调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_paak",
+   "char": "ປາກ",
+   "group": "tone",
+   "roman": "paak",
+   "name": "ປາກ",
+   "nameRoman": "pàak",
+   "hint": "低降调，往下掉",
+   "keyword": {
+    "lao": "ປາກ",
+    "roman": "pàak",
+    "zh": "嘴",
+    "emoji": "👄"
+   },
+   "mnemonic": "死音节·长元音：高、中辅音读低降调。",
+   "stroke": "ປ 中辅音 · າ 长元音 + ກ 死音尾 → 低降调",
+   "strokeTitle": "怎么判断"
+  },
+  {
+   "id": "t_laak",
+   "char": "ລາກ",
+   "group": "tone",
+   "roman": "laak",
+   "name": "ລາກ",
+   "nameRoman": "lâak",
+   "hint": "高降调，从高处落下",
+   "keyword": {
+    "lao": "ລາກ",
+    "roman": "lâak",
+    "zh": "拖",
+    "emoji": "🪢"
+   },
+   "mnemonic": "死音节·长元音：低辅音读高降调。",
+   "stroke": "ລ 低辅音 · າ 长元音 + ກ 死音尾 → 高降调",
+   "strokeTitle": "怎么判断"
   }
  ]
 }

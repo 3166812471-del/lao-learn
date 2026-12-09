@@ -6,7 +6,11 @@ import { go } from "../router.js";
 const L = (id) => content.letterById[id];
 const glyph = (it) => it.display || it.char;
 const groupTitle = (g) => content.groupById[g]?.title || "";
-const isVowel = (it) => it.group === "vowel" || it.group === "compound";
+/** Letters quiz against their own family: consonants, vowels, finals or tones. */
+const FAMILY = { mid: "c", high: "c", low: "c", vowel: "v", compound: "v" };
+const family = (g) => FAMILY[g] || g;
+/** Escape text and set its Lao runs in the looped teaching font. */
+const laoText = (t) => esc(t).replace(/[\u0E80-\u0EFF]+/g, (m) => `<span class="lao-t">${m}</span>`);
 
 /* ============================================================
    地图（首页）
@@ -40,6 +44,7 @@ export function lettersHome() {
       <div class="section-head">
         <div class="dot">${esc(glyph(L(gl[0].items[0])))}</div>
         <div><h3>${esc(g.title)} <span class="lao-sub">${esc(g.lao)}</span></h3><div class="desc">${esc(g.desc)}</div></div>
+        ${g.guide ? `<button class="guide-btn" data-guide="${g.id}">📖 规则</button>` : ""}
       </div>
       <div class="path"></div>
     </section>`);
@@ -59,6 +64,12 @@ export function lettersHome() {
     }
     map.append(sec);
   }
+  map.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-guide]");
+    if (!b) return;
+    const g = content.groupById[b.dataset.guide];
+    sheet({ title: `${esc(g.title)} · 规则`, bodyHtml: `<ul class="guide-list">${g.guide.map((x) => `<li>${laoText(x)}</li>`).join("")}</ul>`, button: "知道了" });
+  });
   requestAnimationFrame(() => el.querySelector(".node.current")?.scrollIntoView({ block: "center", behavior: "smooth" }));
   return { el };
 }
@@ -92,7 +103,7 @@ export function learnView({ levelId }) {
     const kwHtml = it.keyword
       ? `<button class="kw" data-act="kw">
           <span class="emo">${it.keyword.emoji}</span>
-          <span><div class="w">${highlight(it.keyword.lao, it.char)}</div><div class="m">${esc(it.keyword.roman)} · ${esc(it.keyword.zh)}</div></span>
+          <span><div class="w">${highlight(it.keyword.lao, it.char, it.group === "final")}</div><div class="m">${esc(it.keyword.roman)} · ${esc(it.keyword.zh)}</div></span>
           <span class="play">🔊</span>
         </button>`
       : pairHtml(it);
@@ -108,10 +119,10 @@ export function learnView({ levelId }) {
         <button class="speak" data-act="say" aria-label="播放">🔊</button>
         <button class="speak sm slow" data-act="slow" aria-label="慢速">🐢</button>
       </div>
-      <div class="hint-line">谐音：<b>${esc(it.hint)}</b></div>
+      <div class="hint-line">${it.group === "tone" ? "听感" : "谐音"}：<b>${esc(it.hint)}</b></div>
       ${kwHtml}
-      <div class="tip"><div class="t">记忆口诀</div>${esc(it.mnemonic)}</div>
-      <div class="tip"><div class="t">笔顺 · 起笔<button data-act="trace">✍️ 再描一遍</button></div>${esc(it.stroke)}</div>
+      <div class="tip"><div class="t">${it.group === "tone" ? "规则" : "记忆口诀"}</div>${laoText(it.mnemonic)}</div>
+      <div class="tip"><div class="t">${esc(it.strokeTitle || "笔顺 · 起笔")}${it.strokeTitle ? "" : `<button data-act="trace">✍️ 再描一遍</button>`}</div>${laoText(it.stroke)}</div>
       <div class="learn-nav">
         <button class="btn ghost" data-act="prev" ${i === 0 ? "disabled" : ""} aria-label="上一个">←</button>
         <button class="btn ${last ? "gold" : ""}" data-act="next">${last ? "开始闯关测试 →" : "下一个 →"}</button>
@@ -156,8 +167,8 @@ function glyphSvg(text) {
   return `<svg viewBox="0 0 300 240" aria-hidden="true"><text class="glyph-text trace" x="150" y="128" text-anchor="middle" dominant-baseline="central" font-size="${size}">${esc(text)}</text></svg>`;
 }
 
-function highlight(word, ch) {
-  const i = word.indexOf(ch);
+function highlight(word, ch, fromEnd) {
+  const i = fromEnd ? word.lastIndexOf(ch) : word.indexOf(ch);
   if (i < 0 || ch.length > 1) return esc(word);
   return esc(word.slice(0, i)) + `<em>${esc(ch)}</em>` + esc(word.slice(i + ch.length));
 }
@@ -221,16 +232,20 @@ export function letterReviewView({ mode }) {
 function poolFor(level) {
   const lvls = content.letters.levels;
   const upto = lvls.slice(0, lvls.indexOf(level) + 1);
-  const vowel = level.group === "vowel" || level.group === "compound";
-  const ids = upto.filter((l) => (l.group === "vowel" || l.group === "compound") === vowel).flatMap((l) => l.items);
+  const fam = family(level.group);
+  const ids = upto.filter((l) => family(l.group) === fam).flatMap((l) => l.items);
   // Early levels have too few items — borrow from the whole family.
   if (ids.length >= 8) return ids;
-  return content.letters.items.filter((it) => isVowel(it) === vowel).map((it) => it.id).slice(0, 12);
+  return content.letters.items.filter((it) => family(it.group) === fam).map((it) => it.id).slice(0, 12);
 }
 
 function distractors(id, pool) {
   const it = L(id);
-  const others = pool.filter((x) => x !== id && L(x).char !== it.char);
+  // Homophones (e.g. ຂ່າ / ຄ່າ, both khàa) would make two options right.
+  const ok = (x) => x !== id && L(x).char !== it.char && !(it.group === "tone" && L(x).nameRoman === it.nameRoman);
+  const same = pool.filter((x) => ok(x) && family(L(x).group) === family(it.group));
+  // A review mixing families falls back to anything learned if a family is too small.
+  const others = same.length >= 3 ? same : pool.filter(ok);
   // Confusables first: same romanisation (e.g. ຂ/ຄ, ສ/ຊ) or the long/short pair.
   const tricky = others.filter((x) => L(x).roman === it.roman || x === it.pair);
   const rest = shuffle(others.filter((x) => !tricky.includes(x)));

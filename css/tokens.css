@@ -27,6 +27,8 @@
   --c-low: #1f8a7d;      --c-low-bg: #d9f1ec;
   --c-vowel: #4b55b8;    --c-vowel-bg: #e4e6fa;
   --c-compound: #9a4c9e; --c-compound-bg: #f4e2f4;
+  --c-final: #3d8a4f;    --c-final-bg: #e0f2e4;
+  --c-tone: #c2477a;     --c-tone-bg: #fbe3ec;
 
   /* 反馈 */
   --ok: #2f9e6b;   --ok-bg: #dcf3e7;
@@ -83,6 +85,8 @@
     --c-low: #4cc2b1;      --c-low-bg: #173632;
     --c-vowel: #8e98f0;    --c-vowel-bg: #262a4d;
     --c-compound: #d38bd6; --c-compound-bg: #3a2240;
+    --c-final: #7fcf8f;    --c-final-bg: #1f3a26;
+    --c-tone: #f08ab3;     --c-tone-bg: #44202f;
 
     --ok: #4cc58b;  --ok-bg: #173b2b;
     --bad: #f2705f; --bad-bg: #3f201c;
