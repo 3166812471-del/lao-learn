@@ -5,12 +5,10 @@ Usage:
     tools/.venv/bin/python tools/gen_audio.py --force    # regenerate all
     tools/.venv/bin/python tools/gen_audio.py --voice lo-LA-ChanthavongNeural
 
-Output layout (read by js/audio.js):
-    tools/letters_raw/<letterId>.mp3     letter name, e.g. ກໍ
-    tools/letters_raw/<letterId>_kw.mp3  keyword, e.g. ໄກ່
-    audio/w/<wordId>.mp3          whole word
-    audio/w/<wordId>_s<n>.mp3     n-th syllable (0-based)
-    audio/w/<wordId>_ex.mp3       example sentence (re-run with --force after editing a sentence)
+Output: raw recordings, which the fix_*_tones.py tools turn into the app's .m4a files with Vientiane tones:
+    tools/letters_raw/<letterId>.mp3, <letterId>_kw.mp3
+    tools/words_raw/<wordId>.mp3, <wordId>_ex.mp3      (--force after editing a sentence)
+    tools/syl_raw/<hex>.mp3                            one clip per distinct syllable
 """
 import argparse
 import asyncio
@@ -20,7 +18,8 @@ from pathlib import Path
 import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIO = ROOT / "audio"
+WORDS = ROOT / "tools/words_raw"      # fix_word_tones.py (one syllable) / fix_long_tones.py -> audio/w/*.m4a
+SYLS = ROOT / "tools/syl_raw"         # fix_long_tones.py -> audio/s/*.m4a
 LETTERS = ROOT / "tools/letters_raw"  # fix_letter_tones.py turns these into audio/l/*.m4a
 
 
@@ -30,14 +29,15 @@ def jobs():
         yield LETTERS / f"{it['id']}.mp3", it["name"]
         if it.get("keyword"):
             yield LETTERS / f"{it['id']}_kw.mp3", it["keyword"]["lao"]
+    syls = {}
     words = json.loads((ROOT / "data/words.json").read_text("utf-8"))
     for w in words["items"]:
-        yield AUDIO / "w" / f"{w['id']}.mp3", w["lao"]
-        if len(w.get("syllables", [])) > 1:
-            for i, (syl, _) in enumerate(w["syllables"]):
-                yield AUDIO / "w" / f"{w['id']}_s{i}.mp3", syl
+        yield WORDS / f"{w['id']}.mp3", w["lao"]
+        for syl, _ in w.get("syllables", []):
+            if syl != "ໆ": syls[syl] = SYLS / ("".join(f"{ord(c) - 0x0E80:02x}" for c in syl) + ".mp3")
         if w.get("ex"):  # example sentence, read without the learner word-spacing
-            yield AUDIO / "w" / f"{w['id']}_ex.mp3", "".join(l for l, _ in w["ex"]["words"])
+            yield WORDS / f"{w['id']}_ex.mp3", "".join(l for l, _ in w["ex"]["words"])
+    for syl, path in syls.items(): yield path, syl
 
 
 async def main():

@@ -13,9 +13,9 @@ PROMPT = ("This clip is one isolated Lao (Vientiane) syllable. Transcribe exactl
           'Return JSON {"ipa":"","lao":"","onset":"","vowel":"","length":"short|long","coda":"","clear":true}.')
 
 
-def wav(p):
+def wav(p, sr=16000):
     with tempfile.NamedTemporaryFile(suffix=".wav") as t:
-        subprocess.run(["afconvert", "-f", "WAVE", "-d", "LEI16@16000", "-c", "1", str(p), t.name], check=True, capture_output=True)
+        subprocess.run(["afconvert", "-f", "WAVE", "-d", f"LEI16@{sr}", "-c", "1", str(p), t.name], check=True, capture_output=True)
         return Path(t.name).read_bytes()
 
 

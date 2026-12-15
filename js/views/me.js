@@ -38,7 +38,7 @@ export function meView() {
       <label class="set-row"><span class="k">导入备份<small>会覆盖当前进度</small></span><span class="v">↑</span><input type="file" accept="application/json,.json" hidden data-import></label>
       <button class="set-row danger" data-act="reset"><span class="k">清空所有进度</span><span class="v">⚠︎</span></button>
     </div>
-    <p class="muted" style="text-align:center;font-size:12px;margin-top:22px">发音：Microsoft Edge 神经语音（Keomany）</p>
+    <p class="muted" style="text-align:center;font-size:12px;margin-top:22px">发音：Microsoft Edge 神经语音（Keomany），声调已按万象标准音调整</p>
   </div>`);
 
   el.querySelectorAll("[data-step]").forEach((b) => (b.onclick = () => {

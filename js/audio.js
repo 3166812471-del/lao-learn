@@ -1,13 +1,18 @@
 /** Audio playback for pre-generated TTS files + tiny synthesized UI sounds. */
-import { state } from "./store.js";
+import { state, content } from "./store.js";
 
 let current = null;
 
 export const letterUrl = (id) => `audio/l/${id}.m4a`;
 export const letterKwUrl = (id) => `audio/l/${id}_kw.m4a`;
-export const wordUrl = (id) => `audio/w/${id}.mp3`;
-export const sylUrl = (id, i) => `audio/w/${id}_s${i}.mp3`;
-export const exUrl = (id) => `audio/w/${id}_ex.mp3`;
+export const wordUrl = (id) => `audio/w/${id}.m4a`;
+export const exUrl = (id) => `audio/w/${id}_ex.m4a`;
+/** Syllable clips are shared between words; the file is named after the Lao characters (offset from U+0E80, hex). */
+export function sylUrl(id, i) {
+  const syls = content.wordById[id].syllables;
+  while (i > 0 && syls[i][0] === "ໆ") i--; // repeat mark: say the syllable before it
+  return `audio/s/${[...syls[i][0]].map((c) => (c.charCodeAt(0) - 0x0e80).toString(16).padStart(2, "0")).join("")}.m4a`;
+}
 
 /** Play a file; resolves when it ends (or fails). `slow` overrides the setting. */
 export function play(url, { slow } = {}) {
