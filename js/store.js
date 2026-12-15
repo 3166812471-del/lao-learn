@@ -4,7 +4,7 @@
  * Persisted shape (version 1):
  * {
  *   version: 1,
- *   settings: { dailyNew, autoplay, slow, voice },
+ *   settings: { dailyNew, autoplay, slow, order }   order: "tier" | "random",
  *   levels:   { [levelId]: { stars, best, plays, passedAt } },
  *   cards:    { "l:<letterId>" | "w:<wordId>": SRS card (see srs.js) },
  *   days:     { "YYYY-MM-DD": { done, right, newWords } },
@@ -16,7 +16,7 @@ import { newCard, grade, kill, isDue, priority, MASTERED_LEVEL } from "./srs.js"
 
 const DEFAULTS = {
   version: 1,
-  settings: { dailyNew: 10, autoplay: true, slow: false },
+  settings: { dailyNew: 10, autoplay: true, slow: false, order: "tier" },
   levels: {},
   cards: {},
   days: {},
@@ -156,9 +156,10 @@ export function recordLevel(levelId, score) {
 export function newWordsLeftToday() {
   return Math.max(0, state.settings.dailyNew - today().newWords);
 }
-export function unseenWords() {
+/** Words not studied yet, optionally from one category. */
+export function unseenWords(cat) {
   // Most useful words first: tier 1 (core) → 2 → 3, keeping file order within a tier.
-  return content.words.items.filter((w) => !state.cards[key("w", w.id)])
+  return content.words.items.filter((w) => (!cat || w.cat === cat) && !state.cards[key("w", w.id)])
     .sort((a, b) => (a.tier || 1) - (b.tier || 1)).map((w) => w.id);
 }
 

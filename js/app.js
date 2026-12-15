@@ -15,6 +15,7 @@ route("#/quiz/:levelId", quizView);
 route("#/lreview/:mode", letterReviewView);
 route("#/words", wordsHome, { tab: "words" });
 route("#/study/:mode", studyView);
+route("#/catstudy/:cat", studyView);
 route("#/cat/:id", categoryView, { tab: "words" });
 route("#/wrong", wrongView, { tab: "wrong" });
 route("#/me", meView, { tab: "me" });

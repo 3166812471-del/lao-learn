@@ -1,4 +1,4 @@
-import { content, state, card, answer, killWord, dueCards, wrongBook, newWordsLeftToday, unseenWords, today } from "../store.js";
+import { content, state, persist, card, answer, killWord, dueCards, wrongBook, newWordsLeftToday, unseenWords, today } from "../store.js";
 import { MASTERED_LEVEL } from "../srs.js";
 import { play, wordUrl, sylUrl, exUrl, sfx } from "../audio.js";
 import { h, esc, shuffle, sample, wait, haptic, toast, confetti, sheet } from "../fx.js";
@@ -12,6 +12,19 @@ const pic = (w, cls) => w.image
   : `<span class="emo">${w.emoji}</span>`;
 const CAT_EMOJI = { greet: "👋", food: "🍜", animal: "🐘", life: "🏠", nature: "🌳", adj: "✨", verb: "🏃", family: "👪", num: "🔢", body: "🖐️", color: "🎨", time: "⏰", place: "📍",
   pron: "❓", clothes: "👕", trans: "🚌", work: "💼", feel: "💗", society: "🏛️", tech: "💻", sport: "⚽", adv: "🔗" };
+
+/* ---------- 学习顺序：按难度 / 随机，首页和分类页共用 ---------- */
+const orderHtml = () => `<div class="seg" role="group" aria-label="学习顺序">${[["tier", "📶 由易到难"], ["random", "🔀 随机打乱"]]
+  .map(([v, t]) => `<button data-order="${v}" aria-pressed="${state.settings.order === v}">${t}</button>`).join("")}</div>`;
+function wireOrder(root) {
+  const bs = root.querySelectorAll("[data-order]");
+  bs.forEach((b) => (b.onclick = () => {
+    state.settings.order = b.dataset.order;
+    persist(); haptic.tap();
+    bs.forEach((x) => x.setAttribute("aria-pressed", x === b));
+  }));
+}
+const inOrder = (ids) => (state.settings.order === "random" ? shuffle(ids) : ids);
 
 /* ---------- 例句：词与词之间留空，词库里的词可点读 ---------- */
 let idByLao;
@@ -64,15 +77,17 @@ export function wordsHome() {
       <div class="stat-pill rev"><div class="n">${due}</div><div class="l">待复习</div></div>
       <div class="stat-pill bad"><div class="n">${wrong}</div><div class="l">错题</div></div>
     </div>
-    <div style="margin:18px 0 8px">
+    ${orderHtml()}
+    <div style="margin:14px 0 8px">
       ${total
         ? `<button class="btn gold block" data-go="#/study/daily">开始背单词 · ${total}</button>`
-        : `<div class="card empty"><div class="e">🌙</div><b>今天的任务完成啦</b>新词额度用完、复习也清空了。可以去“我的”里调高每日新词数。</div>`}
+        : `<div class="card empty"><div class="e">🌙</div><b>今天的任务完成啦</b>新词额度用完、复习也清空了。想继续的话，点下面任意板块接着学。</div>`}
       ${wrong ? `<button class="btn ghost block" style="margin-top:12px" data-go="#/study/wrong">专攻错题 · ${wrong}</button>` : ""}
     </div>
-    <div class="group-title">词库 · ${content.words.items.length} 词</div>
+    <div class="group-title">词库 · ${content.words.items.length} 词 · 点板块可单独学</div>
     <div class="cat-grid">${cats}</div>
   </div>`);
+  wireOrder(el);
   return { el };
 }
 
@@ -89,11 +104,16 @@ export function categoryView({ id }) {
     if (k.inWrong) return ["bad", "错题"];
     return k.lv >= MASTERED_LEVEL ? ["ok", "已掌握"] : ["mid", "学习中"];
   };
+  const fresh = unseenWords(id).length;
+  const due = dueCards("w").filter((x) => W(x).cat === id).length;
+  const label = fresh ? `学这个板块 · 未学 ${fresh}${due ? ` · 待复习 ${due}` : ""}` : due ? `复习这个板块 · ${due}` : "再练一遍这个板块";
   const el = h(`<div>
     <header class="page-head">
       <div><button class="icon-btn" data-go="#/words" aria-label="返回">←</button></div>
       <div style="text-align:right"><h1>${CAT_EMOJI[id] || "📚"} ${esc(c.title)}</h1><div class="sub">${ws.length} 词 · 点卡片听发音</div></div>
     </header>
+    ${orderHtml()}
+    <button class="btn gold block" style="margin:14px 0 18px" data-go="#/catstudy/${id}">${label}</button>
     <div class="word-grid">${ws.map((w) => {
       const [cls, label] = status(w);
       return `<button class="wtile" data-id="${w.id}">
@@ -105,6 +125,7 @@ export function categoryView({ id }) {
       </button>`;
     }).join("")}</div>
   </div>`);
+  wireOrder(el);
   el.querySelector(".word-grid").onclick = (e) => {
     const t = e.target.closest(".wtile");
     if (!t) return;
@@ -125,12 +146,14 @@ export function categoryView({ id }) {
 /* ============================================================
    背单词会话
    ============================================================ */
-export function studyView({ mode }) {
+export function studyView({ mode, cat }) {
+  const home = cat ? `#/cat/${cat}` : "#/words";
   let queue;
   if (mode === "wrong") queue = wrongBook("w").map((x) => x.id).slice(0, 20);
   else {
-    const due = dueCards("w").slice(0, 40);
-    const fresh = unseenWords().slice(0, newWordsLeftToday());
+    // A category the user picked is always available: one batch at a time, even past the daily quota.
+    const due = inOrder(dueCards("w").filter((id) => !cat || W(id).cat === cat).slice(0, cat ? 20 : 40));
+    const fresh = inOrder(unseenWords(cat)).slice(0, cat ? state.settings.dailyNew : newWordsLeftToday());
     // Interleave: two reviews, one new — keeps sessions from front-loading new words.
     queue = [];
     while (due.length || fresh.length) {
@@ -138,8 +161,9 @@ export function studyView({ mode }) {
       if (due.length) queue.push(due.shift());
       if (fresh.length) queue.push(fresh.shift());
     }
+    if (cat && !queue.length) queue = sample(content.words.items.filter((w) => w.cat === cat), 20).map((w) => w.id);
   }
-  if (!queue.length) { toast("没有需要学习的单词"); return go("#/words"); }
+  if (!queue.length) { toast("没有需要学习的单词"); return go(home); }
 
   const total = queue.length;
   const requeued = new Set();
@@ -148,7 +172,7 @@ export function studyView({ mode }) {
 
   const el = h(`<div>
     <div class="topbar">
-      <button class="icon-btn" data-go="#/words" aria-label="退出">✕</button>
+      <button class="icon-btn" data-go="${home}" aria-label="退出">✕</button>
       <div class="progress"><i></i></div>
       <span class="combo"></span>
     </div>
@@ -163,8 +187,9 @@ export function studyView({ mode }) {
     const v = resultView({
       score, right: firstTry, total, passed: true,
       stars: score >= 0.95 ? 3 : score >= 0.8 ? 2 : 1,
-      title: mode === "wrong" ? "错题清理完成" : "今日单词完成",
-      primary: { label: "完成", href: "#/words" },
+      title: cat ? "这一组完成" : mode === "wrong" ? "错题清理完成" : "今日单词完成",
+      primary: cat ? { label: "再来一组", href: `#/catstudy/${cat}?r=${Date.now()}` } : { label: "完成", href: "#/words" },
+      secondary: cat ? { label: "返回板块", href: home } : null,
     });
     // Words shouldn't render as Lao letters in the miss list.
     if (missed.size) v.el.querySelector(".actions").insertAdjacentHTML("beforebegin",

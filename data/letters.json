@@ -64,9 +64,11 @@
     "死音节·短元音（带 ກ ດ ບ 尾或短元音结尾）：高、中辅音 → 高调；低辅音 → 中调。",
     "死音节·长元音+ກ ດ ບ：高、中辅音 → 低降调；低辅音 → 高降调。",
     "ຫ 放在 ງ ນ ມ ຍ ລ ວ 前不发音（ໜ ໝ ຫຼ），把它们变成高辅音。",
-    "另有 ອ໊ ອ໋ 两个符号，只用于少数外来词和拟声词。"
+    "另有 ອ໊ ອ໋ 两个符号，只用于少数外来词和拟声词。",
+    "注音上的记号：kāa 中调 · káa 高调 · kǎa 升调 · kàa 低降调 · kâa 高降调 · 不标 = 低升调。"
    ],
-   "open": true
+   "open": true,
+   "listen": false
   }
  ],
  "levels": [
@@ -283,7 +285,7 @@
    "group": "mid",
    "roman": "k",
    "name": "ກໍ",
-   "nameRoman": "gɔ̄",
+   "nameRoman": "kɔ",
    "hint": "像“哥”的 g，不送气",
    "keyword": {
     "lao": "ໄກ່",
@@ -300,7 +302,7 @@
    "group": "mid",
    "roman": "j",
    "name": "ຈໍ",
-   "nameRoman": "jɔ̄",
+   "nameRoman": "jɔ",
    "hint": "像“鸡”的 j，不送气",
    "keyword": {
     "lao": "ຈອກ",
@@ -317,7 +319,7 @@
    "group": "mid",
    "roman": "d",
    "name": "ດໍ",
-   "nameRoman": "dɔ̄",
+   "nameRoman": "dɔ",
    "hint": "浊音 d，比“多”更沉（声带振动）",
    "keyword": {
     "lao": "ເດັກ",
@@ -334,11 +336,11 @@
    "group": "mid",
    "roman": "t",
    "name": "ຕໍ",
-   "nameRoman": "tɔ̄",
+   "nameRoman": "tɔ",
    "hint": "像“多”的 d，不送气的 t",
    "keyword": {
     "lao": "ຕາ",
-    "roman": "ta",
+    "roman": "taa",
     "zh": "眼睛",
     "emoji": "👁️"
    },
@@ -351,7 +353,7 @@
    "group": "mid",
    "roman": "b",
    "name": "ບໍ",
-   "nameRoman": "bɔ̄",
+   "nameRoman": "bɔ",
    "hint": "浊音 b，双唇先闭紧再弹开",
    "keyword": {
     "lao": "ແບ້",
@@ -368,11 +370,11 @@
    "group": "mid",
    "roman": "p",
    "name": "ປໍ",
-   "nameRoman": "pɔ̄",
+   "nameRoman": "pɔ",
    "hint": "像“波”的 b，不送气的 p",
    "keyword": {
     "lao": "ປາ",
-    "roman": "pa",
+    "roman": "paa",
     "zh": "鱼",
     "emoji": "🐟"
    },
@@ -385,11 +387,11 @@
    "group": "mid",
    "roman": "y",
    "name": "ຢໍ",
-   "nameRoman": "yɔ̄",
+   "nameRoman": "yɔ",
    "hint": "像“哟”的 y，开头带一点喉塞",
    "keyword": {
     "lao": "ຢາ",
-    "roman": "ya",
+    "roman": "yaa",
     "zh": "药",
     "emoji": "💊"
    },
@@ -402,11 +404,11 @@
    "group": "mid",
    "roman": "ʔ / o",
    "name": "ອໍ",
-   "nameRoman": "ɔ̄",
+   "nameRoman": "ɔ",
    "hint": "零声母，直接发“噢”",
    "keyword": {
     "lao": "ໂອ",
-    "roman": "o",
+    "roman": "oo",
     "zh": "碗",
     "emoji": "🥣"
    },
@@ -474,7 +476,7 @@
    "hint": "送气的“坡”，声调往上扬",
    "keyword": {
     "lao": "ເຜິ້ງ",
-    "roman": "phueng",
+    "roman": "phoeng",
     "zh": "蜜蜂",
     "emoji": "🐝"
    },
@@ -508,7 +510,7 @@
    "hint": "“喝”的 h，声调往上扬",
    "keyword": {
     "lao": "ຫ່ານ",
-    "roman": "han",
+    "roman": "haan",
     "zh": "鹅",
     "emoji": "🪿"
    },
@@ -525,7 +527,7 @@
    "hint": "ຫ + ນ：n 音，但按高辅音读（上扬）",
    "keyword": {
     "lao": "ໜູ",
-    "roman": "nu",
+    "roman": "nuu",
     "zh": "老鼠",
     "emoji": "🐭"
    },
@@ -542,7 +544,7 @@
    "hint": "ຫ + ມ：m 音，按高辅音读（上扬）",
    "keyword": {
     "lao": "ໝາ",
-    "roman": "ma",
+    "roman": "maa",
     "zh": "狗",
     "emoji": "🐕"
    },
@@ -559,7 +561,7 @@
    "hint": "ຫ + ຍ：ny 音（像“妞”的开头），上扬",
    "keyword": {
     "lao": "ຫຍ້າ",
-    "roman": "nya",
+    "roman": "nyaa",
     "zh": "草",
     "emoji": "🌿"
    },
@@ -576,7 +578,7 @@
    "hint": "ຫ + ລ：l 音，上扬。ລ 写成 ຫ 下面的小尾巴",
    "keyword": {
     "lao": "ຫຼານ",
-    "roman": "lan",
+    "roman": "laan",
     "zh": "孙子",
     "emoji": "🧒"
    },
@@ -593,7 +595,7 @@
    "hint": "ຫ + ວ：w 音，上扬",
    "keyword": {
     "lao": "ຫວີ",
-    "roman": "wi",
+    "roman": "wii",
     "zh": "梳子",
     "emoji": "🪮"
    },
@@ -610,7 +612,7 @@
    "hint": "送气的“科”，声调高平/略降（对比 ຂ 的上扬）",
    "keyword": {
     "lao": "ຄວາຍ",
-    "roman": "khwai",
+    "roman": "khwaai",
     "zh": "水牛",
     "emoji": "🐃"
    },
@@ -644,7 +646,7 @@
    "hint": "“梭”的 s，低辅音调（对比 ສ 的上扬）",
    "keyword": {
     "lao": "ຊ້າງ",
-    "roman": "xang",
+    "roman": "saang",
     "zh": "大象",
     "emoji": "🐘"
    },
@@ -712,7 +714,7 @@
    "hint": "送气的“坡”，低辅音调（对比 ຜ）",
    "keyword": {
     "lao": "ພູ",
-    "roman": "phu",
+    "roman": "phuu",
     "zh": "山",
     "emoji": "⛰️"
    },
@@ -746,7 +748,7 @@
    "hint": "“摸”的 m",
    "keyword": {
     "lao": "ແມວ",
-    "roman": "maeo",
+    "roman": "maew",
     "zh": "猫",
     "emoji": "🐈"
    },
@@ -797,7 +799,7 @@
    "hint": "“窝”的 w",
    "keyword": {
     "lao": "ວີ",
-    "roman": "wi",
+    "roman": "wii",
     "zh": "扇子",
     "emoji": "🪭"
    },
@@ -1385,11 +1387,11 @@
    "group": "tone",
    "roman": "kha",
    "name": "ຂ່າ",
-   "nameRoman": "khàa",
+   "nameRoman": "khāa",
    "hint": "中调，平平的",
    "keyword": {
     "lao": "ຂ່າ",
-    "roman": "khàa",
+    "roman": "khāa",
     "zh": "南姜",
     "emoji": "🫚"
    },
@@ -1403,11 +1405,11 @@
    "group": "tone",
    "roman": "kha",
    "name": "ຂ້າ",
-   "nameRoman": "khâa",
+   "nameRoman": "khàa",
    "hint": "低降调，往下掉",
    "keyword": {
     "lao": "ຂ້າ",
-    "roman": "khâa",
+    "roman": "khàa",
     "zh": "杀",
     "emoji": "🗡️"
    },
@@ -1421,11 +1423,11 @@
    "group": "tone",
    "roman": "kha",
    "name": "ຄ່າ",
-   "nameRoman": "khàa",
+   "nameRoman": "khāa",
    "hint": "中调，平平的",
    "keyword": {
     "lao": "ຄ່າ",
-    "roman": "khàa",
+    "roman": "khāa",
     "zh": "价值",
     "emoji": "💰"
    },
@@ -1493,11 +1495,11 @@
    "group": "tone",
    "roman": "nok",
    "name": "ນົກ",
-   "nameRoman": "nòk",
+   "nameRoman": "nōk",
    "hint": "中调，短促",
    "keyword": {
     "lao": "ນົກ",
-    "roman": "nòk",
+    "roman": "nōk",
     "zh": "鸟",
     "emoji": "🐦"
    },
