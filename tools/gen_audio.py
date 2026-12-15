@@ -6,8 +6,8 @@ Usage:
     tools/.venv/bin/python tools/gen_audio.py --voice lo-LA-ChanthavongNeural
 
 Output layout (read by js/audio.js):
-    audio/l/<letterId>.mp3        letter name, e.g. ກໍ
-    audio/l/<letterId>_kw.mp3     keyword, e.g. ໄກ່
+    tools/letters_raw/<letterId>.mp3     letter name, e.g. ກໍ
+    tools/letters_raw/<letterId>_kw.mp3  keyword, e.g. ໄກ່
     audio/w/<wordId>.mp3          whole word
     audio/w/<wordId>_s<n>.mp3     n-th syllable (0-based)
     audio/w/<wordId>_ex.mp3       example sentence (re-run with --force after editing a sentence)
@@ -21,14 +21,15 @@ import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
 AUDIO = ROOT / "audio"
+LETTERS = ROOT / "tools/letters_raw"  # fix_letter_tones.py turns these into audio/l/*.m4a
 
 
 def jobs():
     letters = json.loads((ROOT / "data/letters.json").read_text("utf-8"))
     for it in letters["items"]:
-        yield AUDIO / "l" / f"{it['id']}.mp3", it["name"]
+        yield LETTERS / f"{it['id']}.mp3", it["name"]
         if it.get("keyword"):
-            yield AUDIO / "l" / f"{it['id']}_kw.mp3", it["keyword"]["lao"]
+            yield LETTERS / f"{it['id']}_kw.mp3", it["keyword"]["lao"]
     words = json.loads((ROOT / "data/words.json").read_text("utf-8"))
     for w in words["items"]:
         yield AUDIO / "w" / f"{w['id']}.mp3", w["lao"]

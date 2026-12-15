@@ -5,8 +5,6 @@ import { go } from "../router.js";
 
 const L = (id) => content.letterById[id];
 const glyph = (it) => it.display || it.char;
-/** Groups with "listen": false have recordings too alike to be quizzed by ear. */
-const canListen = (id) => content.groupById[L(id).group]?.listen !== false;
 const groupTitle = (g) => content.groupById[g]?.title || "";
 /** Letters quiz against their own family: consonants, vowels, finals or tones. */
 const FAMILY = { mid: "c", high: "c", low: "c", vowel: "v", compound: "v" };
@@ -193,7 +191,7 @@ export function quizView({ levelId }) {
   const level = content.letters.levels.find((l) => l.id === levelId);
   if (!level) return go("#/letters");
   const pool = poolFor(level);
-  const qs = shuffle(level.items.flatMap((id) => (canListen(id) ? ["listen", "look"] : ["look"]).map((type) => ({ id, type }))));
+  const qs = shuffle(level.items.flatMap((id) => [{ id, type: "listen" }, { id, type: "look" }]));
   return runQuiz({
     questions: qs,
     pool,
@@ -218,7 +216,7 @@ export function letterReviewView({ mode }) {
   const pick = ids.slice(0, 12);
   if (!pick.length) { toast(mode === "wrong" ? "错题本是空的 🎉" : "暂时没有要复习的字母"); return go(mode === "wrong" ? "#/wrong" : "#/letters"); }
   const pool = content.letters.items.filter((it) => card("l", it.id)).map((it) => it.id);
-  const qs = shuffle(pick.map((id, k) => ({ id, type: k % 2 || !canListen(id) ? "look" : "listen" })));
+  const qs = shuffle(pick.map((id, k) => ({ id, type: k % 2 ? "look" : "listen" })));
   return runQuiz({
     questions: qs,
     pool,

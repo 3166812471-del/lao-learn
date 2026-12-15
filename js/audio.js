@@ -3,8 +3,8 @@ import { state } from "./store.js";
 
 let current = null;
 
-export const letterUrl = (id) => `audio/l/${id}.mp3`;
-export const letterKwUrl = (id) => `audio/l/${id}_kw.mp3`;
+export const letterUrl = (id) => `audio/l/${id}.m4a`;
+export const letterKwUrl = (id) => `audio/l/${id}_kw.m4a`;
 export const wordUrl = (id) => `audio/w/${id}.mp3`;
 export const sylUrl = (id, i) => `audio/w/${id}_s${i}.mp3`;
 export const exUrl = (id) => `audio/w/${id}_ex.mp3`;

@@ -2,7 +2,7 @@
 
 Usage: tools/.venv/bin/python tools/check_letter_audio.py [dir] [id ...]     # default dir: audio/l
 """
-import base64, json, os, subprocess, sys, tempfile, urllib.request, wave
+import base64, json, os, subprocess, sys, tempfile, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
@@ -13,8 +13,14 @@ PROMPT = ("This clip is one isolated Lao (Vientiane) syllable. Transcribe exactl
           'Return JSON {"ipa":"","lao":"","onset":"","vowel":"","length":"short|long","coda":"","clear":true}.')
 
 
+def wav(p):
+    with tempfile.NamedTemporaryFile(suffix=".wav") as t:
+        subprocess.run(["afconvert", "-f", "WAVE", "-d", "LEI16@16000", "-c", "1", str(p), t.name], check=True, capture_output=True)
+        return Path(t.name).read_bytes()
+
+
 def hear(p):
-    body = json.dumps({"contents": [{"parts": [{"text": PROMPT}, {"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(p.read_bytes()).decode()}}]}],
+    body = json.dumps({"contents": [{"parts": [{"text": PROMPT}, {"inlineData": {"mimeType": "audio/wav", "data": base64.b64encode(wav(p)).decode()}}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}).encode()
     err = None
     for _ in range(4):
@@ -31,9 +37,8 @@ def hear(p):
 
 def measure(p):
     """Voiced length (ms) and pitch contour (Hz at 5 points) from autocorrelation."""
-    with tempfile.NamedTemporaryFile(suffix=".wav") as t:
-        subprocess.run(["afconvert", "-f", "WAVE", "-d", "LEI16@16000", "-c", "1", str(p), t.name], check=True, capture_output=True)
-        w = wave.open(t.name); x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
+    raw = wav(p)  # skip to the PCM data; afconvert may write an "extensible" header that wave.py rejects
+    x = np.frombuffer(raw[raw.index(b"data") + 8:][: (len(raw) - raw.index(b"data") - 8) // 2 * 2], np.int16) / 32768
     f0 = []
     for i in range(0, len(x) - 640, 160):
         f = x[i:i + 640]; f = f - f.mean()
@@ -46,9 +51,9 @@ def measure(p):
 
 if __name__ == "__main__":
     items = [i for i in json.loads((ROOT / "data/letters.json").read_text())["items"] if not sys.argv[2:] or i["id"] in sys.argv[2:]]
-    items = [i for i in items if (DIR / f"{i['id']}.mp3").exists()]
+    items = [i for i in items if (DIR / f"{i['id']}.m4a").exists()]
     with ThreadPoolExecutor(6) as ex:
-        heard = list(ex.map(lambda i: hear(DIR / f"{i['id']}.mp3"), items))
+        heard = list(ex.map(lambda i: hear(DIR / f"{i['id']}.m4a"), items))
     for i, g in zip(items, heard):
-        ms, f0 = measure(DIR / f"{i['id']}.mp3")
+        ms, f0 = measure(DIR / f"{i['id']}.m4a")
         print(f"{i['id']:8} {i['name']:6} want {i['nameRoman']:6} | heard {g.get('ipa', g.get('error'))} {g.get('lao','')} {g.get('length','')} | {ms}ms {f0}")

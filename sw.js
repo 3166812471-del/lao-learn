@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION whenever app files change. */
-const VERSION = "v9";
+const VERSION = "v10";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "icons/icon.svg",
   "css/tokens.css", "css/app.css",
